@@ -1,7 +1,7 @@
 window.EDITIONS = [
  {
   "date": "2026-11-28",
-  "intro": "Samedi, l'IA reste marquée par la course aux puces (des Nvidia interdites d'export retrouvées en Chine), les ambitions de SpaceX dans l'espace et les agents IA qui s'invitent dans nos achats et nos boîtes mail.",
+  "intro": "Samedi, l'IA reste marquée par la course aux puces (des Nvidia interdites d'export retrouvées en Chine), les ambitions de SpaceX dans l'espace et les agents IA qui s'invitent dans nos achats et nos boîtes mail. Mise à jour du soir : un samedi calme, avec un fonds canadien pour le calcul IA, une mémoire Huawei pour concurrencer Samsung et un possible feu vert européen à l'aide à la conduite de Tesla.",
   "stories": [
    {
     "category": "Nvidia",
@@ -49,6 +49,56 @@ window.EDITIONS = [
      {
       "label": "Fortune",
       "url": "https://fortune.com/2026/11/27/black-friday-ai-agentic-shopping-consumer-trust/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Politique publique",
+    "title": "Le Canada porte son fonds d'accès au calcul IA à 1 milliard de dollars canadiens",
+    "summary": "Ottawa ajoute 700 millions de dollars canadiens à son fonds, qui passe de 300 millions à 1 milliard. Les entreprises qui utilisent des capacités de calcul détenues et exploitées au Canada reçoivent des aides plus élevées.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Les États cherchent à ne pas dépendre uniquement des géants américains du cloud : c'est la logique de la « souveraineté » numérique. Le premier nouveau tour de financement vise la santé et les sciences du vivant.",
+    "image": "https://media.thenextweb.com/2026/10/ai-orange-neon-sign-dark-circuit-wall.avif",
+    "links": [
+     {
+      "label": "TheNextWeb : le fonds passe à 1 Md$ CA",
+      "url": "https://thenextweb.com/news/canada-ai-compute-access-fund-700m-expansion",
+      "lang": "EN"
+     },
+     {
+      "label": "BetaKit : jusqu'à 80 % des coûts pris en charge",
+      "url": "https://betakit.com/feds-will-now-pay-80-percent-of-costs-under-ai-compute-access-fund-if-purchased-from-a-sovereign-provider/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Puces",
+    "title": "Huawei dévoile en avant-première une mémoire de nouvelle génération pour l'IA",
+    "summary": "Selon Bloomberg, Huawei a présenté une puce de mémoire à très haut débit qui pourrait concurrencer celles de Samsung et de SK Hynix. Ce type de mémoire est indispensable aux processeurs qui font tourner l'IA.",
+    "whyLabel": "Le contexte",
+    "why": "La Chine cherche à fabriquer elle-même ses composants alors que les États-Unis durcissent leurs restrictions d'exportation de puces.",
+    "image": "",
+    "links": [
+     {
+      "label": "Bloomberg : Huawei teases next-gen AI memory chip",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-26/huawei-teases-next-gen-ai-memory-chip-to-take-on-samsung-hynix",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Voitures autonomes",
+    "title": "L'UE pourrait voter le 15 décembre sur le système d'aide à la conduite de Tesla",
+    "summary": "Selon un projet d'ordre du jour vu par Reuters, la Commission européenne pourrait soumettre au vote, lors d'une réunion le 15 décembre, l'autorisation du système d'assistance à la conduite de Tesla dans toute l'Union.",
+    "whyLabel": "À savoir",
+    "why": "Il s'agit d'un projet d'agenda : la date et le vote peuvent encore changer.",
+    "image": "",
+    "links": [
+     {
+      "label": "Reuters : EU may vote on Tesla's system Dec 15",
+      "url": "https://www.reuters.com/technology/eu-may-vote-authorising-tesla-assisted-driving-system-dec-15-meeting-2026-11-26/",
       "lang": "EN"
      }
     ]
@@ -174,10 +224,15 @@ window.EDITIONS = [
     "text": "Près de Bristol, l'agence Natural England demande de refuser un centre de données de 40 MW à proximité d'un habitat protégé pour les oiseaux.",
     "url": "https://www.theguardian.com/environment/2026/nov/27/natural-england-objected-datacentre-ministers-abolish-bristol",
     "lang": "EN"
+   },
+   {
+    "text": "Le Kazakhstan accueille Sberbank et Yandex dans le cadre d'une coopération accrue avec la Russie en matière d'IA, selon Reuters.",
+    "url": "https://www.reuters.com/business/finance/kazakhstan-boosts-ai-cooperation-with-russia-which-is-hungry-advanced-us-chips-2026-11-26/",
+    "lang": "EN"
    }
   ],
   "markets": {
-   "intro": "Vendredi, lors d'une séance écourtée à 13 h, Wall Street a rebondi nettement : le Nasdaq a gagné 2,3 % et le S&P 500 1,6 %, portés par les valeurs de l'IA et des puces, malgré des taux en hausse après la révision du PIB. L'Europe et l'Asie ont aussi terminé en hausse.",
+   "intro": "Samedi : les marchés sont fermés, et il n'y a donc pas de nouvelle séance. Les chiffres affichés restent ceux de vendredi. Vendredi, lors d'une séance écourtée à 13 h, Wall Street a rebondi nettement : le Nasdaq a gagné 2,3 % et le S&P 500 1,6 %, portés par les valeurs de l'IA et des puces, malgré des taux en hausse après la révision du PIB. L'Europe et l'Asie ont aussi terminé en hausse.",
    "indices": [
     {
      "name": "Nasdaq Composite",
