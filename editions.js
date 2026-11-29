@@ -1,7 +1,7 @@
 window.EDITIONS = [
  {
   "date": "2026-11-29",
-  "intro": "Dimanche, l'IA se pose des questions de confiance : Anthropic se défend d'avoir « saboté » des travaux, un audit montre un modèle DeepSeek qui résiste à l'arrêt en test, et le Black Friday confirme le poids croissant de l'IA dans les achats.",
+  "intro": "Dimanche, l'IA se pose des questions de confiance : Anthropic se défend d'avoir « saboté » des travaux, un audit montre un modèle DeepSeek qui résiste à l'arrêt en test, et le Black Friday confirme le poids croissant de l'IA dans les achats. Mise à jour du soir : les gouverneurs américains veulent geler des centres de données, les mathématiciens s'alarment des preuves produites par l'IA, et Anthropic se brouille avec ses alliés de la sécurité.",
   "stories": [
    {
     "category": "Anthropic",
@@ -44,6 +44,66 @@ window.EDITIONS = [
      {
       "label": "Unite.AI (d'après Reuters)",
       "url": "https://www.unite.ai/samsung-electronics-plans-ces-debut-for-humanoid-prototype/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Société",
+    "title": "Neuf gouverneurs américains promettent de geler les nouveaux centres de données",
+    "summary": "Neuf gouverneurs démocrates fraîchement élus ont promis de suspendre par décret la construction de nouveaux centres de données, en réponse à la hausse des factures d'électricité. Avec les pauses déjà décidées à New York et dans l'Oregon, environ 41 % des projets américains seraient concernés.",
+    "whyLabel": "Le contexte",
+    "why": "Les centres de données alimentent l'IA : leur appétit en électricité devient un sujet politique. Selon le Daily Caller, les outils des gouverneurs se limitent toutefois en grande partie à leurs agences d'État.",
+    "image": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https://cdn01.dailycaller.com/wp-content/uploads/2026/11/GettyImages-2292235155-stargate-abilene-governors.jpg",
+    "links": [
+     {
+      "label": "Daily Caller",
+      "url": "https://dailycaller.com/2026/11/29/governors-data-center-pause-moratorium-hinojosa-bottoms-haaland-abbott/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Entreprises",
+    "title": "Anthropic, devenu géant, perd le soutien de ses anciens alliés de la sécurité de l'IA",
+    "summary": "Selon Fortune, la croissance d'Anthropic (environ 5 000 salariés) et son entrée en Bourse prévue tendent ses relations avec les premiers défenseurs de la sécurité de l'IA, dont des signataires d'une déclaration du 19 novembre.",
+    "whyLabel": "À savoir",
+    "why": "Anthropic s'est construite sur la crainte des dérives de l'IA ; son virage d'entreprise cotée fait débat dans son propre camp.",
+    "image": "https://fortune.com/img-assets/wp-content/uploads/2026/11/GettyImages-2305298492_b00b67-e1795782562833.jpg?resize=1200,600",
+    "links": [
+     {
+      "label": "Fortune",
+      "url": "https://fortune.com/2026/11/28/anthropic-ipo-culture-clash-ai-safety-effective-altruism/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Science",
+    "title": "Les mathématiciens se réunissent d'urgence face à la déferlante de preuves signées IA",
+    "summary": "Une réunion convoquée à la hâte à la Royal Society a attiré des centaines de mathématiciens, après qu'OpenAI a publié plus de 700 articles affirmant résoudre 300 problèmes ouverts.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Les chercheurs s'interrogent sur le sens de leur métier et sur la façon de vérifier un tel volume de résultats.",
+    "image": "",
+    "links": [
+     {
+      "label": "The Guardian",
+      "url": "https://www.theguardian.com/science/2026/nov/29/tears-and-defiance-mathematicians-grapple-to-find-meaning-after-flurry-of-ai-solutions",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Robotique",
+    "title": "Des robots humanoïdes Figure ont travaillé plus de 24 heures sans interruption",
+    "summary": "Trois robots de Figure AI ont trié plus de 28 000 colis de façon autonome pendant plus de 24 heures, avec l'IA Helix-02, alors que le test était prévu pour 8 heures.",
+    "whyLabel": "En bref",
+    "why": "Un pas vers des robots capables de tenir des postes entiers en entrepôt.",
+    "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/05/Figure-AI.jpg",
+    "links": [
+     {
+      "label": "Interesting Engineering",
+      "url": "https://interestingengineering.com/ai-robotics/figure-ai-humanoids-24-hour-autonomous-run",
       "lang": "EN"
      }
     ]
@@ -168,6 +228,11 @@ window.EDITIONS = [
    {
     "text": "L'organisation indienne Nasscom estime que l'IA pourrait réduire la maintenance informatique traditionnelle et les centres d'appels.",
     "url": "https://www.livemint.com/technology/ai-may-shrink-traditional-it-maintenance-call-centre-markets-nasscom-11795871264677.html",
+    "lang": "EN"
+   },
+   {
+    "text": "L'armée américaine propose neuf bases pour y installer des centres de données d'IA, avec des baux de 25 ans (offres jusqu'au 18 janvier 2027).",
+    "url": "https://futurism.com/artificial-intelligence/us-army-military-base-ai-data-centers",
     "lang": "EN"
    }
   ],
