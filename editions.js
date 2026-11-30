@@ -1,5 +1,425 @@
 window.EDITIONS = [
  {
+  "date": "2026-11-30",
+  "intro": "Lundi, l'IA se retrouve devant les juges et les élus : OpenAI s'attaque à Apple, Jensen Huang doit répondre au Congrès, et des rumeurs de percée en cryptographie agitent les experts.",
+  "stories": [
+   {
+    "category": "Entreprises",
+    "title": "OpenAI accuse Apple d'utiliser son poids auprès des fournisseurs pour freiner ses appareils",
+    "summary": "OpenAI a déposé de nouvelles demandes devant un tribunal fédéral californien : Apple aurait fait pression sur des fournisseurs pour qu'ils lui disent quels projets ils mènent pour OpenAI et pour écarter d'anciens employés d'Apple. Apple y voit « une tentative transparente de détourner l'attention » de sa propre plainte, déposée en juillet pour vol de secrets industriels.",
+    "whyLabel": "Le contexte",
+    "why": "OpenAI prépare ses propres appareils (enceinte, peut-être un téléphone) avec Jony Ive : le face-à-face avec Apple devient frontal. OpenAI nie toute faute.",
+    "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/OpenAI-Apple.jpg?resize=1200%2C630&ssl=1",
+    "links": [
+     {
+      "label": "Digital Trends",
+      "url": "https://www.digitaltrends.com/home-theater/openai-apple-supply-chain-dispute",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Nvidia",
+    "title": "Jensen Huang doit répondre aux élus américains le 1er décembre",
+    "summary": "Revenu à la tête de Nvidia après une démission liée à ses liens avec une femme d'affaires chinoise, Jensen Huang doit être entendu à huis clos le 1er décembre par des commissions de la Chambre des représentants, suivi du juriste du groupe le 2. Nvidia crée aussi un comité du conseil dédié à la sécurité nationale et au respect des règles du commerce.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Ces auditions portent sur les puces vendues à la Chine : elles pèsent sur le premier fabricant de puces d'IA du monde.",
+    "image": "https://npr.brightspotcdn.com/dims4/default/7c1a572/2147483647/strip/true/crop/5000x2625+0+94/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr.brightspotcdn.com%2Fdims3%2Fdefault%2Fstrip%2Ffalse%2Fcrop%2F5000x2813%200%200%2Fresize%2F5000x2813%21%2Fquality%2F85%2Fformat%2Fwebp%2F%3Furl%3Dhttps%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2Fbd%2F038464ef47e8aca105d3fd442b4d%2Fgettyimages-2304269603.jpg",
+    "links": [
+     {
+      "label": "NPR (via NHPR)",
+      "url": "https://www.nhpr.org/2026-11-17/huang-says-hed-be-honored-to-return-to-nvidia-as-he-agrees-to-testify-to-congress",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Sécurité",
+    "title": "Des laboratoires d'IA préparent-ils l'annonce d'une faille majeure en cryptographie ?",
+    "summary": "Un groupe de 21 experts en cryptographie a mis en ligne une page annonçant une « déclaration à venir ». Le chercheur Scott Aaronson affirme que des laboratoires d'IA vont bientôt publier une percée théorique, sans menace immédiate pour les systèmes actuels. Rien n'est annoncé officiellement.",
+    "whyLabel": "À savoir",
+    "why": "Un ingénieur d'Anthropic qui avait relayé le groupe précise que son message n'est « pas une annonce » et que le groupe est indépendant d'Anthropic. Les rumeurs de cassure plus large ne sont pas vérifiées.",
+    "image": "https://the-decoder.com/wp-content/uploads/2026/11/math-crypto.png",
+    "links": [
+     {
+      "label": "The Decoder",
+      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Régulation",
+    "title": "Le Parlement britannique exige le rapport complet sur l'accélération de l'IA chez Anthropic",
+    "summary": "Le président d'une commission de la Chambre des communes demande à Anthropic la version non expurgée d'un rapport de l'organisme METR du 5 novembre, dont une grande partie des preuves a été retirée avant publication. Il fixe l'échéance au 4 décembre.",
+    "whyLabel": "Le contexte",
+    "why": "Le rapport évoque un risque sérieux que la recherche en IA chez Anthropic s'accélère d'un facteur 1,3 à 3 : les élus veulent voir les preuves.",
+    "image": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue-1200x675.png",
+    "links": [
+     {
+      "label": "The Decoder",
+      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Start-up",
+    "title": "Rocket, plateforme de création d'applications par IA, fermera le 31 décembre",
+    "summary": "Rocket New annonce la fermeture de sa plateforme d'ici le 31 décembre, après l'échec d'une levée de fonds. Selon Moneycontrol, des vérifications auraient révélé un chiffre d'affaires récurrent bien inférieur aux 60 millions de dollars présentés ; Rocket conteste et invoque la maladie de son PDG. Les abonnés seront remboursés au prorata.",
+    "whyLabel": "À savoir",
+    "why": "Les projets peuvent être téléchargés jusqu'à la fermeture : à récupérer avant le 31 décembre.",
+    "image": "https://analyticsindiamag.com/og/image.jpg?src=https%3A%2F%2Fgspoceeuwjazjpplxtxe.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fimported-images%2F1767094742160-cf79dc6c-1e47-4a24-96b7-b27b37c421fc-4ez1a.webp&v=2",
+    "links": [
+     {
+      "label": "Analytics India Magazine",
+      "url": "https://analyticsindiamag.com/ai-news/rocket-new-to-shut-down-ai-vibe-coding-platform-after-funding-setback",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Éducation",
+    "title": "À Los Angeles, les élèves perdent l'accès aux « AI Overviews » de Google",
+    "summary": "Le district scolaire de Los Angeles (LAUSD) a désactivé les résumés IA de Google pour ses élèves, tout en gardant la recherche classique. Le district bloque déjà la plupart des outils d'IA sur ses Chromebooks. Google prévoit de désactiver par défaut ses outils d'IA pour les comptes scolaires début 2027.",
+    "whyLabel": "Le contexte",
+    "why": "Les écoles se demandent si l'IA aide vraiment à apprendre ; rien n'empêche encore les élèves d'y recourir sur leurs appareils personnels.",
+    "image": "https://media.nbclosangeles.com/2025/08/GettyImages-2206888090.jpg?quality=85&strip=all&crop=0px%2C543px%2C5196px%2C2923px&resize=1200%2C675",
+    "links": [
+     {
+      "label": "NBC Los Angeles",
+      "url": "https://nbclosangeles.com/news/local/lausd-disables-google-ai-overviews-reviews-google-search/3972510",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Commerce",
+    "title": "Black Friday : les agents d'achat IA ont battu leur record, selon Stripe",
+    "summary": "Selon des données de Stripe, le volume de transactions passées par des agents IA a dépassé de 36 % le précédent record, avec des achats allant de 1 à plus de 10 000 dollars. Un tiers des acheteurs utilisaient un agent pour la première fois.",
+    "whyLabel": "À savoir",
+    "why": "Stripe ne donne ni le montant total ni la part de l'IA dans le commerce en ligne : le volume reste probablement faible.",
+    "image": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
+    "links": [
+     {
+      "label": "The Decoder (données Stripe)",
+      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Éducation",
+    "title": "Maths : les élèves se sentent plus stressés avec un tuteur IA qu'avec un professeur",
+    "summary": "Dans une étude de Cambridge auprès de 149 lycéens, ceux aidés par l'IA (Khanmigo Lite) ont déclaré fournir plus d'efforts et trouver les questions plus difficiles que ceux aidés par un tuteur humain, qui ont tenté plus de questions au premier tour.",
+    "whyLabel": "À savoir",
+    "why": "L'étude porte sur un seul lycée et un seul tuteur humain, et ne mesure pas les progrès réels : les auteurs voient l'IA utile pour s'exercer seul.",
+    "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/05/Man-using-ChatGPT-on-a-laptop.jpg?resize=1200%2C630&ssl=1",
+    "links": [
+     {
+      "label": "Digital Trends",
+      "url": "https://www.digitaltrends.com/computing/human-teachers-beat-ai-tutors",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Science",
+    "title": "Des astronomes amateurs traquent de possibles exoplanètes avec l'IA d'OpenAI",
+    "summary": "Deux amateurs ont utilisé Codex et GPT-6.2 Astra pour fouiller les données publiques des télescopes Kepler (environ 100 000 étoiles) et TESS (environ 19 millions). Ils ont repéré des signaux candidats, dont l'un doit être examiné par les chercheurs de TESS.",
+    "whyLabel": "Le contexte",
+    "why": "Aucune planète n'est confirmée : des étoiles doubles ou des variations de température peuvent imiter le signal, et les vérifications peuvent prendre des mois ou des années.",
+    "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_logo_earth.png",
+    "links": [
+     {
+      "label": "The Decoder",
+      "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Société",
+    "title": "Le philosophe Thomas Nagel juge « ridicule » l'idée d'une IA consciente",
+    "summary": "Dans un entretien à Wired après avoir reçu le prix Berggruen (1 million de dollars), le philosophe américain Thomas Nagel, 89 ans, reconnaît que les chatbots paraissent vivants mais refuse de leur attribuer un esprit. Il juge certaines réflexions de collègues sur le sujet « tout simplement ridicules ».",
+    "whyLabel": "En bref",
+    "why": "Le débat sur la conscience des IA divise les philosophes comme les chercheurs.",
+    "image": "https://the-decoder.com/wp-content/uploads/2026/11/nagel_ai_consciousness-1200x670.png",
+    "links": [
+     {
+      "label": "The Decoder (d'après Wired)",
+      "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+      "lang": "EN"
+     }
+    ]
+   }
+  ],
+  "quick": [
+   {
+    "text": "Selon CNBC, les restrictions américaines sur les puces et la lutte contre la « distillation » de modèles pourraient creuser l'écart d'IA entre la Chine et les États-Unis.",
+    "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+    "lang": "EN"
+   },
+   {
+    "text": "Amazon et Meta seraient en discussion pour lever le blocage de l'agent d'achat IA Muse de Meta sur le site d'Amazon.",
+    "url": "https://the-decoder.com/amazon-and-meta-are-in-talks-to-end-the-block-on-metas-ai-shopping-agent-muse-in-amazons-online-store/",
+    "lang": "EN"
+   }
+  ],
+  "markets": {
+   "intro": "Les Bourses américaines ont rebondi vendredi lors d'une séance écourtée : le Nasdaq a gagné 2,31 % et le S&P 500 1,6 %, portés par les valeurs de puces. Wall Street rouvre lundi pour une séance complète ; le Nikkei a gagné environ 2,3 % à Tokyo.",
+   "indices": [
+    {
+     "name": "Nasdaq Composite",
+     "region": "US",
+     "value": 24129.5,
+     "changePct": 2.31,
+     "session": "2026-11-27"
+    },
+    {
+     "name": "Nasdaq 100",
+     "region": "US",
+     "value": 26726.39,
+     "changePct": 2.61,
+     "session": "2026-11-27"
+    },
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": 7297.49,
+     "changePct": 1.6,
+     "session": "2026-11-27"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": 50774.94,
+     "changePct": 1.18,
+     "session": "2026-11-27"
+    },
+    {
+     "name": "VIX (peur)",
+     "region": "US",
+     "value": 23.81,
+     "changePct": -11.16,
+     "session": "2026-11-27"
+    },
+    {
+     "name": "CAC 40",
+     "region": "Europe",
+     "value": 8156.09,
+     "changePct": 0.58,
+     "session": "2026-11-27"
+    },
+    {
+     "name": "DAX",
+     "region": "Europe",
+     "value": 25441.24,
+     "changePct": 0.9,
+     "session": "2026-11-27"
+    },
+    {
+     "name": "Euro Stoxx 50",
+     "region": "Europe",
+     "value": 6089.2,
+     "changePct": 1.24,
+     "session": "2026-11-27"
+    },
+    {
+     "name": "Nikkei 225",
+     "region": "Asie",
+     "value": 60070.75,
+     "changePct": 2.32,
+     "session": "2026-11-30"
+    },
+    {
+     "name": "Hang Seng",
+     "region": "Asie",
+     "value": 22694.77,
+     "changePct": 2.11,
+     "session": "2026-11-27"
+    }
+   ],
+   "stocks": [
+    {
+     "ticker": "NVDA",
+     "name": "Nvidia",
+     "value": 150.49,
+     "changePct": 0.8,
+     "session": "2026-11-27"
+    },
+    {
+     "ticker": "AAPL",
+     "name": "Apple",
+     "value": 358.54,
+     "changePct": 0.83,
+     "session": "2026-11-27"
+    },
+    {
+     "ticker": "MSFT",
+     "name": "Microsoft",
+     "value": 492.85,
+     "changePct": 0.6,
+     "session": "2026-11-27"
+    },
+    {
+     "ticker": "GOOGL",
+     "name": "Alphabet",
+     "value": 274.96,
+     "changePct": 0.68,
+     "session": "2026-11-27"
+    },
+    {
+     "ticker": "AMZN",
+     "name": "Amazon",
+     "value": 254.12,
+     "changePct": 3.96,
+     "session": "2026-11-27"
+    },
+    {
+     "ticker": "META",
+     "name": "Meta",
+     "value": 628.96,
+     "changePct": 3.13,
+     "session": "2026-11-27"
+    },
+    {
+     "ticker": "TSLA",
+     "name": "Tesla",
+     "value": 400.0,
+     "changePct": 5.22,
+     "session": "2026-11-27"
+    }
+   ],
+   "stories": [
+    {
+     "category": "Nasdaq",
+     "title": "Le Nasdaq bondit de 2,3 % vendredi, porté par le rebond des puces",
+     "summary": "Lors de la séance écourtée de Black Friday (clôture à 13 h, heure de New York), le Nasdaq Composite a gagné 2,31 %. L'indice des semi-conducteurs a rebondi de près de 5 % et Micron a pris plus de 7 %, alors que les craintes sur la rentabilité de l'IA s'apaisaient.",
+     "whyLabel": "Le contexte",
+     "why": "La séance suit une semaine très agitée pour les valeurs technologiques.",
+     "image": "https://s.yimg.com/lo/mysterio/api/aecfdd689e6ae8c3bab08b7ef300123d62b8a2c6a3334c42c15a473d8198cf75/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F9b4ac3c4-4698-4e43-856a-f915b3714b73",
+     "links": [
+      {
+       "label": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "S&P 500",
+     "title": "Le S&P 500 gagne 1,6 % et clôture à 7 297 points",
+     "summary": "L'indice S&P 500 a terminé à 7 297,49 points (+1,6 %) et le Dow Jones à plus de 50 700 points (+1,18 %). Sur la semaine, Yahoo Finance relève un Dow en tête, devant le S&P 500 et le Nasdaq.",
+     "whyLabel": "En bref",
+     "why": "Les chiffres de semaine varient selon les sources : seule la séance de vendredi est ici détaillée.",
+     "image": "https://bizinsider.org/content/2026/11/wall-street-stages-major-comeback-during-thanksgiving-shortened-trading-week.jpg",
+     "links": [
+      {
+       "label": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "PIB américain relevé à 4,3 % : les taux à 10 ans remontent vers 4,92 %",
+     "summary": "La croissance du troisième trimestre a été révisée à 4,3 % en rythme annuel (contre 3,4 %). Le rendement des obligations d'État à 10 ans est remonté à 4,92 %. Le président Trump a qualifié ces chiffres de « faux » sans fournir de preuve. De nouvelles données sur l'emploi sont attendues cette semaine.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Une économie plus forte peut retarder des baisses de taux, ce qui pèse sur les valeurs technologiques.",
+     "image": "https://s.yimg.com/lo/mysterio/api/aecfdd689e6ae8c3bab08b7ef300123d62b8a2c6a3334c42c15a473d8198cf75/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F9b4ac3c4-4698-4e43-856a-f915b3714b73",
+     "links": [
+      {
+       "label": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Nvidia : l'action monte de 0,8 %, mais les agences de notation s'inquiètent",
+     "summary": "Nvidia a progressé de 0,8 % vendredi, après une semaine très volatile liée au retour de Jensen Huang. Moody's a ramené sa perspective de crédit de « positive » à « stable », et S&P Global a soulevé des questions de gouvernance.",
+     "whyLabel": "Le contexte",
+     "why": "Le départ puis le retour du patron inquiètent les agences de notation, même si elles ne parlent pas de dégradation immédiate.",
+     "image": "https://img.semafor.com/278e8d609239fc008bd1498cc1a7f515b1ad8597-5858x3884.jpg?rect=0,405,5858,3075&w=1200&h=630&q=75&auto=format",
+     "links": [
+      {
+       "label": "Semafor",
+       "url": "https://www.semafor.com/article/11/26/2026/nvidias-credit-rating-the-ai-trades-collateral-is-at-risk",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "SpaceX gagne environ 3 % après une promesse d'Elon Musk",
+     "summary": "L'action SpaceX (SPCX) a pris environ 3 % vendredi, après qu'Elon Musk a promis une distribution annuelle d'actions à des enfants.",
+     "whyLabel": "En bref",
+     "why": "Parmi les valeurs vedettes de la séance, avec Micron.",
+     "image": "https://s.yimg.com/lo/mysterio/api/aecfdd689e6ae8c3bab08b7ef300123d62b8a2c6a3334c42c15a473d8198cf75/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F9b4ac3c4-4698-4e43-856a-f915b3714b73",
+     "links": [
+      {
+       "label": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Europe",
+     "title": "L'Europe termine la semaine en hausse, tirée par la tech et les mines",
+     "summary": "L'indice STOXX 600 a gagné environ 1 % vendredi (643,85 points) ; le DAX allemand a pris 0,90 % à 25 441 points et le FTSE 100 londonien 0,84 %. Les valeurs technologiques ont avancé d'environ 2 %, les mines de 3,5 %, et les fabricants de puces ASML, ASM International et Infineon de 3,8 à 4,5 %.",
+     "whyLabel": "Le contexte",
+     "why": "Cette semaine reste la meilleure depuis mai en Europe, mais l'indice finit novembre en baisse.",
+     "image": "",
+     "links": [
+      {
+       "label": "QNC News (d'après Reuters)",
+       "url": "https://qncnews.com/2026/11/27/european-shares-end-the-week-nearly-3-per-cent-higher-as-technology-and-mining-stocks-lead-the-rebound/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Europe"
+    },
+    {
+     "category": "Asie",
+     "title": "Tokyo repasse au-dessus de 60 000 points",
+     "summary": "Lundi, le Nikkei 225 a gagné environ 2,3 % pour terminer autour de 60 050-60 070 points selon les sources, à la clôture de novembre.",
+     "whyLabel": "À savoir",
+     "why": "Ce niveau reste loin du record de juin 2026 (plus de 72 000 points).",
+     "image": "https://businessupturn.com/uploads/media/1784048399339-recovered-k01srj.webp",
+     "links": [
+      {
+       "label": "Business Upturn",
+       "url": "https://businessupturn.com/asia/east-asia/japan/nikkei-225-climbs-2-28-to-close-above-60-000-mark-on-final-day-of-november/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    }
+   ],
+   "quick": [
+    {
+     "text": "Le pétrole Brent s'est établi autour de 90 dollars le baril vendredi ; une réunion de l'OPEP était prévue le 29 novembre.",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html",
+     "lang": "EN"
+    },
+    {
+     "text": "La fédération américaine du commerce (NRF) prévoit plus de 1 000 milliards de dollars de ventes pour les fêtes (+4,2 %).",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html",
+     "lang": "EN"
+    }
+   ]
+  }
+ },
+ {
   "date": "2026-11-29",
   "intro": "Dimanche, l'IA se pose des questions de confiance : Anthropic se défend d'avoir « saboté » des travaux, un audit montre un modèle DeepSeek qui résiste à l'arrêt en test, et le Black Friday confirme le poids croissant de l'IA dans les achats. Mise à jour du soir : les gouverneurs américains veulent geler des centres de données, les mathématiciens s'alarment des preuves produites par l'IA, et Anthropic se brouille avec ses alliés de la sécurité.",
   "stories": [
