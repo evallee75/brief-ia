@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "intro": "Lundi, l'IA se retrouve devant les juges et les élus : OpenAI s'attaque à Apple, Jensen Huang doit répondre au Congrès, et des rumeurs de percée en cryptographie agitent les experts.",
+  "intro": "Lundi, l'IA se retrouve devant les juges et les élus : OpenAI s'attaque à Apple, Jensen Huang doit répondre au Congrès, et des rumeurs de percée en cryptographie agitent les experts. Mise à jour du soir : Apple noue des accords avec la presse pour Siri, Dario Amodei appelle le Congrès à légiférer, et Amazon s'attaque à Microsoft Office.",
   "stories": [
     {
       "category": "Entreprises",
@@ -43,6 +43,71 @@
         {
           "label": "The Decoder",
           "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Entreprises",
+      "title": "Apple signe des accords avec des médias pour nourrir les réponses de Siri",
+      "summary": "Apple a annoncé des partenariats avec des éditeurs de presse (AP, BBC, CNN, The Guardian, Washington Post, LA Times, Condé Nast, USA TODAY...) pour que Siri s'appuie sur leurs articles. Siri fournira des liens vers ses sources. Les conditions financières n'ont pas été dévoilées.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "Alors que d'autres entreprises d'IA sont poursuivies par des médias, Apple choisit la voie de l'accord. D'autres éditeurs doivent être ajoutés.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/Siri-feat-iOS-27.jpg?resize=1200,648",
+      "links": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
+          "lang": "EN"
+        },
+        {
+          "label": "MacRumors",
+          "url": "https://macrumors.com/2026/11/30/news-deals-to-improve-siri-ai",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Régulation",
+      "title": "Dario Amodei (Anthropic) demande au Congrès américain de légiférer sur l'IA de pointe",
+      "summary": "Dans un essai publié le 30 novembre, le patron d'Anthropic propose cinq principes que le Congrès devrait inscrire dans la loi, dont des évaluations de risques obligatoires et des limites à l'auto-amélioration des IA, selon le résumé d'AI Weekly.",
+      "whyLabel": "À savoir",
+      "why": "Voir un dirigeant du secteur réclamer des règles est un signal fort, au moment où Washington débat de la régulation.",
+      "image": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2/opengraph-image?31ae5ca1f2759cab",
+      "links": [
+        {
+          "label": "Dario Amodei",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Business",
+      "title": "AWS lance des outils bureautiques « Quick » dopés à l'IA pour concurrencer Microsoft",
+      "summary": "Lors de sa conférence re:Invent, Amazon Web Services a dévoilé Quick Docs, Quick Sheets et Quick Slides. Quick Docs arrive en préversion en décembre 2026, les deux autres en janvier 2027.",
+      "whyLabel": "En bref",
+      "why": "Amazon s'attaque au terrain de Microsoft Office et de Google Workspace.",
+      "image": "https://assets.aboutamazon.com/dims4/default/ab8915d/2147483647/strip/true/crop/2000x1000+0+0/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-news-hero-2.png",
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Régulation",
+      "title": "L'UE accepte les engagements de Meta et abandonne la menace d'amende",
+      "summary": "La Commission européenne rend contraignants les engagements de Meta sur le Digital Services Act : signaler un contenu illégal ne demandera plus que deux clics. Meta a quatre mois pour appliquer les changements.",
+      "whyLabel": "Le contexte",
+      "why": "Bruxelles continue d'encadrer les grandes plateformes, dont les algorithmes reposent largement sur l'IA.",
+      "image": "",
+      "links": [
+        {
+          "label": "Commission européenne",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
           "lang": "EN"
         }
       ]
@@ -163,10 +228,20 @@
       "text": "Amazon et Meta seraient en discussion pour lever le blocage de l'agent d'achat IA Muse de Meta sur le site d'Amazon.",
       "url": "https://the-decoder.com/amazon-and-meta-are-in-talks-to-end-the-block-on-metas-ai-shopping-agent-muse-in-amazons-online-store/",
       "lang": "EN"
+    },
+    {
+      "text": "Nuvacore, fondée par d'anciens de Nuvia, lève plus de 200 M$ (valorisation de plus de 2,2 Md$) pour un processeur Arm pensé pour l'IA, selon Axios.",
+      "url": "https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm",
+      "lang": "EN"
+    },
+    {
+      "text": "Selon Business Insider (via Techmeme), une note interne de Google prévoit de transformer la Recherche en 2027 en agent personnel agissant pour l'utilisateur.",
+      "url": "https://www.techmeme.com/261130/p15",
+      "lang": "EN"
     }
   ],
   "markets": {
-    "intro": "Les Bourses américaines ont rebondi vendredi lors d'une séance écourtée : le Nasdaq a gagné 2,31 % et le S&P 500 1,6 %, portés par les valeurs de puces. Wall Street rouvre lundi pour une séance complète ; le Nikkei a gagné environ 2,3 % à Tokyo.",
+    "intro": "Lundi, vers 18 h, Wall Street était en hausse : le Nasdaq gagnait environ 1 % et le S&P 500 environ 0,5 % (chiffres en séance), portés par les puces, alors que les logiciels reculaient. Vendredi, le Nasdaq avait pris 2,31 % et le S&P 500 1,6 %.",
     "indices": [
       {
         "name": "Nasdaq Composite",
@@ -206,30 +281,30 @@
       {
         "name": "CAC 40",
         "region": "Europe",
-        "value": 8156.09,
-        "changePct": 0.58,
-        "session": "2026-11-27"
+        "value": 8150.11,
+        "changePct": -0.07,
+        "session": "2026-11-30"
       },
       {
         "name": "DAX",
         "region": "Europe",
-        "value": 25441.24,
-        "changePct": 0.9,
-        "session": "2026-11-27"
+        "value": 25373.68,
+        "changePct": -0.27,
+        "session": "2026-11-30"
       },
       {
         "name": "Euro Stoxx 50",
         "region": "Europe",
-        "value": 6089.2,
-        "changePct": 1.24,
-        "session": "2026-11-27"
+        "value": 6092.09,
+        "changePct": 0.05,
+        "session": "2026-11-30"
       },
       {
         "name": "Nikkei 225",
         "region": "Asie",
-        "value": 60070.75,
-        "changePct": 2.32,
-        "session": "2026-11-30"
+        "value": 58711.11,
+        "changePct": 2.11,
+        "session": "2026-11-27"
       },
       {
         "name": "Hang Seng",
@@ -291,6 +366,86 @@
       }
     ],
     "stories": [
+      {
+        "category": "Nasdaq",
+        "title": "Lundi : Wall Street prolonge le rebond de la tech en séance",
+        "summary": "Dans les échanges de l'après-midi, le Nasdaq Composite gagnait environ 1 % et le S&P 500 environ 0,5 %, tandis que le Dow Jones restait quasi stable. Les valeurs de puces, surtout les fabricants de mémoire (Micron, SK Hynix, Seagate), menaient la hausse.",
+        "whyLabel": "Le contexte",
+        "why": "Les puces avaient connu la semaine précédente leur pire semaine depuis 2001, d'où ce rebond. Les inquiétudes sur l'IA restent présentes, note Yahoo Finance.",
+        "image": "https://s.yimg.com/lo/mysterio/api/e1a99f326f86612c00a597f1d275127e87f78a1a27def4b0cafedf475f570c82/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F689ea4b0-c5f8-4dd1-8fde-0ecd20cca545",
+        "links": [
+          {
+            "label": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Tech US",
+        "title": "Lundi : les logiciels reculent après des propos du patron d'Anthropic",
+        "summary": "Salesforce, ServiceNow, Adobe, Atlassian, Workday et Intuit ont baissé après que Dario Amodei a dit qu'Anthropic comptait remplacer des logiciels tiers par des outils internes.",
+        "whyLabel": "À savoir",
+        "why": "Les investisseurs craignent que l'IA ne concurrence directement les éditeurs de logiciels.",
+        "image": "https://s.yimg.com/lo/mysterio/api/e1a99f326f86612c00a597f1d275127e87f78a1a27def4b0cafedf475f570c82/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F689ea4b0-c5f8-4dd1-8fde-0ecd20cca545",
+        "links": [
+          {
+            "label": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Tech US",
+        "title": "Lundi : Nvidia à la traîne, Broadcom préféré par Morgan Stanley",
+        "summary": "Nvidia reculait alors que Morgan Stanley a remplacé le groupe par Broadcom comme valeur de puces favorite. Nvidia a perdu plus d'un quart de sa valeur en novembre, et son patron Jensen Huang doit s'expliquer devant le Congrès.",
+        "whyLabel": "Le contexte",
+        "why": "Cela s'ajoute à la baisse du mois et à l'attention politique autour du groupe. Aucun conseil d'investissement.",
+        "image": "https://s.yimg.com/lo/mysterio/api/e1a99f326f86612c00a597f1d275127e87f78a1a27def4b0cafedf475f570c82/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F689ea4b0-c5f8-4dd1-8fde-0ecd20cca545",
+        "links": [
+          {
+            "label": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Europe",
+        "title": "Lundi : l'Europe finit proche de l'équilibre après une matinée en hausse",
+        "summary": "Le CAC 40 a clôturé à -0,07 %, le DAX à -0,27 % et l'Euro Stoxx 50 à +0,05 %. En matinée, le STOXX 600 progressait de 0,2 %, porté par la tech et l'optimisme après l'élection en Espagne, selon Reuters.",
+        "whyLabel": "En bref",
+        "why": "Après une semaine de rebond, les marchés européens font une pause.",
+        "image": "",
+        "links": [
+          {
+            "label": "Reuters via Investing.com",
+            "url": "https://ca.investing.com/news/stock-market-news/european-shares-gain-on-tech-boost-spain-election-optimism-4984788",
+            "lang": "EN"
+          }
+        ],
+        "region": "Europe"
+      },
+      {
+        "category": "Asie",
+        "title": "Lundi : Tokyo et Séoul s'envolent dans le sillage de Wall Street",
+        "summary": "Le Nikkei a gagné environ 2,3 % à 60 070,75 points, le Kospi sud-coréen 6,2 %, le Taiex taïwanais 4,6 % et la Bourse de Shanghai 1,9 %. Hong Kong a progressé d'environ 0,8 %.",
+        "whyLabel": "Le contexte",
+        "why": "L'Asie a suivi le rebond de la tech américaine de vendredi.",
+        "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/PHARDPOTQBEZ7M2CZS7HRIBASU.jpg",
+        "links": [
+          {
+            "label": "AP via ClickOnDetroit",
+            "url": "https://clickondetroit.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street",
+            "lang": "EN"
+          }
+        ],
+        "region": "Asie"
+      },
       {
         "category": "Nasdaq",
         "title": "Le Nasdaq bondit de 2,3 % vendredi, porté par le rebond des puces",
@@ -405,6 +560,16 @@
       }
     ],
     "quick": [
+      {
+        "text": "L'or reculait sous 3 650 dollars l'once lundi, les attentes de resserrement de la Fed pesant sur les métaux, selon Kitco.",
+        "url": "https://kitco.com/news/article/2026-11-30/gold-slips-below-3650-silver-weakens-fed-tightening-expectations-persist",
+        "lang": "EN"
+      },
+      {
+        "text": "Le rendement des obligations américaines à 10 ans tournait autour de 4,98 % en séance lundi.",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html",
+        "lang": "EN"
+      },
       {
         "text": "Le pétrole Brent s'est établi autour de 90 dollars le baril vendredi ; une réunion de l'OPEP était prévue le 29 novembre.",
         "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html",
