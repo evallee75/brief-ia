@@ -1,5 +1,409 @@
 window.EDITIONS = [
  {
+  "date": "2026-12-01",
+  "intro": "Mardi, l'IA face à ses garde-fous : Anthropic freine la sortie de ses modèles les plus avancés, Sam Altman réclame des limites, et Jensen Huang est entendu par le Congrès.",
+  "stories": [
+   {
+    "category": "Entreprises",
+    "title": "Anthropic suspend la sortie de ses modèles les plus avancés et retarde le prochain d'au moins six semaines",
+    "summary": "Dans un texte publié lundi, le patron d'Anthropic, Dario Amodei, annonce que l'entreprise met en pause la mise à disposition générale de nouveaux modèles très avancés. L'entraînement de son prochain grand modèle est repoussé d'au moins six semaines, jusqu'en janvier 2027, pour consacrer plus de moyens à la sécurité.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "C'est rare qu'un grand laboratoire freine volontairement la course à l'IA. Les marchés ont réagi : l'action Anthropic a bondi d'environ 16 % lundi.",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2305298415.jpg?c=16x9&q=w_800,c_fill",
+    "links": [
+     {
+      "label": "CNN",
+      "url": "https://cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+      "lang": "EN"
+     },
+     {
+      "label": "AP via Baltimore Sun",
+      "url": "https://www.baltimoresun.com/2026/11/30/wall-street-jensen-huang-congress/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Entreprises",
+    "title": "Cryptographie : Anthropic prépare une annonce sur la sécurité face aux ordinateurs quantiques",
+    "summary": "Selon Reuters, Anthropic prévoit une annonce liée à la sécurité du chiffrement « post-quantique », après des jours de rumeurs sur une faille majeure dans des algorithmes très utilisés. Le responsable sécurité de Coinbase estime qu'il n'y a « pas de raison de paniquer » : rien de concret aujourd'hui.",
+    "whyLabel": "À savoir",
+    "why": "Les ordinateurs quantiques capables de casser le chiffrement actuel restent hypothétiques. L'annonce n'a pas encore eu lieu : ces éléments restent des rumeurs.",
+    "image": "https://futurism.com/wp-content/uploads/2026/11/anthropic-stock-spiking-rumors-discovered-encryption.jpg?w=1200",
+    "links": [
+     {
+      "label": "Futurism",
+      "url": "https://futurism.com/artificial-intelligence/anthropic-stock-spiking-rumors-discovered-encryption",
+      "lang": "EN"
+     },
+     {
+      "label": "Fox News (suivi en direct)",
+      "url": "https://foxnews.com/live-news/ai-news-amazon-nvidida-microsoft-google-11-30-26",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Régulation",
+    "title": "Jensen Huang face aux élus américains sur les puces vendues à la Chine",
+    "summary": "Le patron de Nvidia est entendu à huis clos par des commissions de la Chambre des représentants ; l'audition publique au Sénat est prévue jeudi. Les élus s'interrogent sur l'éventuel passage de puces avancées vers la Chine et sur ses relations avec une femme d'affaires chinoise.",
+    "whyLabel": "Le contexte",
+    "why": "Le Congrès réfléchit à durcir les contrôles à l'exportation des puces d'IA, peut-être dans un texte de fin d'année. L'audition de mardi devrait être sans classification : sa transcription pourrait être publiée.",
+    "image": "https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/25IMEIYYTJTLL5HWFJAUBFLS6A.jpg?auth=341a31777ca08b45131733b63bb8acf71ff222328302fb8d86913b2a345eb62c&width=1440",
+    "links": [
+     {
+      "label": "Boston Globe",
+      "url": "https://www.bostonglobe.com/2026/12/01/nation/nvidia-jensen-huang-congress-hearing/",
+      "lang": "EN"
+     },
+     {
+      "label": "Fox News (suivi en direct)",
+      "url": "https://foxnews.com/live-news/ai-news-amazon-nvidida-microsoft-google-11-30-26",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Régulation",
+    "title": "Sam Altman veut des limites à la « super-intelligence » pour garder l'humain aux commandes",
+    "summary": "Pour les quatre ans de ChatGPT, le patron d'OpenAI a déclaré que les limites sur le niveau d'intelligence de l'IA par rapport aux humains devraient évoluer à mesure que la confiance en sa sécurité grandit. Son objectif affiché : que les gens gardent le contrôle.",
+    "whyLabel": "En bref",
+    "why": "Après Anthropic, un deuxième grand laboratoire parle de limites. Ces propos n'engagent pas encore OpenAI sur des mesures précises.",
+    "image": "https://assets.foxnews.com/liveblog/fn/prod/images/2026/11/b8a1f7d760e4f2e742dab9c2e43fa02c.jpg",
+    "links": [
+     {
+      "label": "Fox News (suivi en direct)",
+      "url": "https://foxnews.com/live-news/ai-news-amazon-nvidida-microsoft-google-11-30-26",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Société",
+    "title": "Le groupe Humans First demande au Congrès d'imposer des tests de sécurité indépendants",
+    "summary": "La présidente de ce groupe conservateur, Amy Kremer, salue la pause d'Anthropic mais juge que la retenue volontaire d'un seul laboratoire ne suffit pas. Elle réclame des tests de sécurité indépendants obligatoires.",
+    "whyLabel": "À savoir",
+    "why": "Le débat sur la régulation de l'IA dépasse désormais les clivages politiques habituels.",
+    "image": "https://assets.foxnews.com/liveblog/fn/prod/images/2026/11/b8a1f7d760e4f2e742dab9c2e43fa02c.jpg",
+    "links": [
+     {
+      "label": "Fox News (suivi en direct)",
+      "url": "https://foxnews.com/live-news/ai-news-amazon-nvidida-microsoft-google-11-30-26",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Société",
+    "title": "Cyberattaques : le College Board et un ministère britannique visés par des attaquants utilisant l'IA",
+    "summary": "Le College Board (examens américains) dit que des pirates ont utilisé des « outils d'IA sophistiqués » pour accéder à son portail de demandes d'aides financières, désormais indisponible. Au Royaume-Uni, le Premier ministre Andy Burnham juge qu'une attaque contre le ministère du Travail et des Retraites a probablement été facilitée par l'IA.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "L'IA sert aussi aux attaquants : les organisations doivent renforcer leur défense.",
+    "image": "https://assets.foxnews.com/liveblog/fn/prod/images/2026/11/b8a1f7d760e4f2e742dab9c2e43fa02c.jpg",
+    "links": [
+     {
+      "label": "Fox News (suivi en direct)",
+      "url": "https://foxnews.com/live-news/ai-news-amazon-nvidida-microsoft-google-11-30-26",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Société",
+    "title": "Des manifestants anti-centres de données arrêtés à New York",
+    "summary": "La police new-yorkaise a arrêté des manifestants qui bloquaient des employés devant le bureau brooklynois du chef démocrate Hakeem Jeffries. Ils lui demandent de s'opposer à une loi sur les autorisations de construire, adoptée par le Sénat, qui contient des dispositions sur le coût des centres de données.",
+    "whyLabel": "Le contexte",
+    "why": "Les centres de données qui font tourner l'IA deviennent un sujet politique local, notamment pour leur facture d'électricité.",
+    "image": "https://assets.foxnews.com/liveblog/fn/prod/images/2026/11/b8a1f7d760e4f2e742dab9c2e43fa02c.jpg",
+    "links": [
+     {
+      "label": "Fox News (suivi en direct)",
+      "url": "https://foxnews.com/live-news/ai-news-amazon-nvidida-microsoft-google-11-30-26",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Entreprises",
+    "title": "Nvidia exigera un outil de localisation pour ses puces chez certains fournisseurs de cloud hors des États-Unis",
+    "summary": "Nvidia va imposer à des fournisseurs de cloud non américains son outil de suivi de localisation « Fleet Intelligence » et créer de nouveaux postes de direction dédiés à la conformité et à la sécurité nationale. Amazon prévoit par ailleurs de vendre ses puces Trainium hors d'AWS fin 2027.",
+    "whyLabel": "En bref",
+    "why": "Nvidia tente de répondre aux inquiétudes sur la fuite de ses puces, au moment où ses concurrents se renforcent.",
+    "image": "https://assets.foxnews.com/liveblog/fn/prod/images/2026/11/b8a1f7d760e4f2e742dab9c2e43fa02c.jpg",
+    "links": [
+     {
+      "label": "Fox News (suivi en direct)",
+      "url": "https://foxnews.com/live-news/ai-news-amazon-nvidida-microsoft-google-11-30-26",
+      "lang": "EN"
+     }
+    ]
+   }
+  ],
+  "quick": [
+   {
+    "text": "Assort Health, une plateforme d'IA pour la santé, subit un deuxième incident de sécurité majeur en quelques mois, selon Bloomberg.",
+    "url": "https://foxnews.com/live-news/ai-news-amazon-nvidida-microsoft-google-11-30-26",
+    "lang": "EN"
+   },
+   {
+    "text": "Le Center for American Progress propose une commission parlementaire dotée de pouvoirs d'enquête sur l'auto-amélioration de l'IA.",
+    "url": "https://foxnews.com/live-news/ai-news-amazon-nvidida-microsoft-google-11-30-26",
+    "lang": "EN"
+   },
+   {
+    "text": "À la Cleveland Clinic, des outils d'IA accélèrent la prise en charge des AVC et réduiraient de plus de 75 % les fausses alertes de détection d'anévrismes lors des premiers tests.",
+    "url": "https://foxnews.com/live-news/ai-news-amazon-nvidida-microsoft-google-11-30-26",
+    "lang": "EN"
+   }
+  ],
+  "markets": {
+   "intro": "Lundi, Wall Street a fini en hausse : le Nasdaq a gagné 1,45 % et le S&P 500 0,65 %, portés par les puces et les valeurs de stockage ainsi que par l'envolée d'Anthropic. Les taux élevés et l'attente d'une reprise des hausses de la Fed restent en toile de fond.",
+   "indices": [
+    {
+     "name": "Nasdaq Composite",
+     "region": "US",
+     "value": 24479.21,
+     "changePct": 1.45,
+     "session": "2026-11-30"
+    },
+    {
+     "name": "Nasdaq 100",
+     "region": "US",
+     "value": 27065.43,
+     "changePct": 1.27,
+     "session": "2026-11-30"
+    },
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": 7344.73,
+     "changePct": 0.65,
+     "session": "2026-11-30"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": 50823.73,
+     "changePct": 0.1,
+     "session": "2026-11-30"
+    },
+    {
+     "name": "VIX (peur)",
+     "region": "US",
+     "value": 21.96,
+     "changePct": -7.77,
+     "session": "2026-11-30"
+    },
+    {
+     "name": "CAC 40",
+     "region": "Europe",
+     "value": 8150.11,
+     "changePct": -0.07,
+     "session": "2026-11-30"
+    },
+    {
+     "name": "DAX",
+     "region": "Europe",
+     "value": 25373.68,
+     "changePct": -0.27,
+     "session": "2026-11-30"
+    },
+    {
+     "name": "Euro Stoxx 50",
+     "region": "Europe",
+     "value": 6092.09,
+     "changePct": 0.05,
+     "session": "2026-11-30"
+    },
+    {
+     "name": "Nikkei 225",
+     "region": "Asie",
+     "value": 60355.85,
+     "changePct": 0.47,
+     "session": "2026-12-01"
+    },
+    {
+     "name": "Hang Seng",
+     "region": "Asie",
+     "value": 22902.43,
+     "changePct": 0.92,
+     "session": "2026-11-30"
+    }
+   ],
+   "stocks": [
+    {
+     "ticker": "NVDA",
+     "name": "Nvidia",
+     "value": 152.55,
+     "changePct": 1.37,
+     "session": "2026-11-30"
+    },
+    {
+     "ticker": "AAPL",
+     "name": "Apple",
+     "value": 354.0,
+     "changePct": -1.27,
+     "session": "2026-11-30"
+    },
+    {
+     "ticker": "MSFT",
+     "name": "Microsoft",
+     "value": 487.2,
+     "changePct": -1.15,
+     "session": "2026-11-30"
+    },
+    {
+     "ticker": "GOOGL",
+     "name": "Alphabet",
+     "value": 295.16,
+     "changePct": 7.35,
+     "session": "2026-11-30"
+    },
+    {
+     "ticker": "AMZN",
+     "name": "Amazon",
+     "value": 258.74,
+     "changePct": 1.82,
+     "session": "2026-11-30"
+    },
+    {
+     "ticker": "META",
+     "name": "Meta",
+     "value": 633.47,
+     "changePct": 0.72,
+     "session": "2026-11-30"
+    },
+    {
+     "ticker": "TSLA",
+     "name": "Tesla",
+     "value": 413.73,
+     "changePct": 3.43,
+     "session": "2026-11-30"
+    }
+   ],
+   "stories": [
+    {
+     "category": "Nasdaq",
+     "title": "Lundi : le Nasdaq bondit de 1,45 % en fin de mois, porté par les puces mémoire",
+     "summary": "Le Nasdaq Composite a fini à 24 479 points (+1,45 %), le S&P 500 à 7 345 (+0,65 %) et le Dow Jones à 50 824 (+0,1 %). Broadcom, Micron et les fabricants de stockage comme Seagate et Western Digital ont mené la hausse.",
+     "whyLabel": "Le contexte",
+     "why": "Wall Street a connu sa meilleure semaine depuis avril 2025, mais novembre reste en baisse d'environ 3,8 % pour le Nasdaq.",
+     "image": "https://www.baltimoresun.com/wp-content/uploads/2026/11/AP26310671935239.jpg?w=2000&h=1333",
+     "links": [
+      {
+       "label": "AP via Baltimore Sun",
+       "url": "https://www.baltimoresun.com/2026/11/30/wall-street-jensen-huang-congress/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Anthropic s'envole d'environ 16 % en Bourse après l'annonce de sa pause",
+     "summary": "L'action de l'entreprise, introduite en Bourse à 83 dollars, avait fléchi sous ce prix en novembre. Elle a bondi lundi après l'annonce du retard de son prochain modèle et des rumeurs sur une percée en cryptographie.",
+     "whyLabel": "À savoir",
+     "why": "Les sources donnent des hausses un peu différentes selon l'heure du relevé.",
+     "image": "https://futurism.com/wp-content/uploads/2026/11/anthropic-stock-spiking-rumors-discovered-encryption.jpg?w=1200",
+     "links": [
+      {
+       "label": "AP via Baltimore Sun",
+       "url": "https://www.baltimoresun.com/2026/11/30/wall-street-jensen-huang-congress/",
+       "lang": "EN"
+      },
+      {
+       "label": "Futurism",
+       "url": "https://futurism.com/artificial-intelligence/anthropic-stock-spiking-rumors-discovered-encryption",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Nvidia finit en hausse malgré la pression à Washington",
+     "summary": "L'action Nvidia a d'abord perdu plus de 2 % avant de terminer en hausse d'environ 1,4 %, alors que son patron est entendu mardi par des commissions de la Chambre des représentants.",
+     "whyLabel": "En bref",
+     "why": "Les investisseurs suivent de près l'audition de Jensen Huang et ses conséquences possibles sur les ventes de puces.",
+     "image": "https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/25IMEIYYTJTLL5HWFJAUBFLS6A.jpg?auth=341a31777ca08b45131733b63bb8acf71ff222328302fb8d86913b2a345eb62c&width=1440",
+     "links": [
+      {
+       "label": "AP via Baltimore Sun",
+       "url": "https://www.baltimoresun.com/2026/11/30/wall-street-jensen-huang-congress/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "Taux élevés : Wall Street s'attend à une reprise des hausses de la Fed",
+     "summary": "Le rendement du Trésor à 2 ans est monté à 4,76 % et celui à 10 ans est resté à 4,94 %. La plupart des acteurs s'attendent à ce que la Réserve fédérale recommence à relever ses taux lors de sa réunion de la semaine prochaine. Le rapport sur l'emploi de vendredi est attendu.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Des taux plus élevés renchérissent les crédits et pèsent souvent sur les valeurs technologiques.",
+     "image": "https://www.baltimoresun.com/wp-content/uploads/2026/11/AP26310671935239.jpg?w=2000&h=1333",
+     "links": [
+      {
+       "label": "AP via Baltimore Sun",
+       "url": "https://www.baltimoresun.com/2026/11/30/wall-street-jensen-huang-congress/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Europe",
+     "title": "Les Bourses européennes terminent en ordre dispersé",
+     "summary": "Selon les relevés du jour, le CAC 40 a cédé 0,07 % à 8 150 points, le DAX 0,27 % à 25 374 points, tandis que l'Euro Stoxx 50 gagnait 0,05 %.",
+     "whyLabel": "En bref",
+     "why": "L'Europe est restée à l'écart du rebond de la tech américaine.",
+     "image": "https://www.baltimoresun.com/wp-content/uploads/2026/11/AP26310671935239.jpg?w=2000&h=1333",
+     "links": [
+      {
+       "label": "AP via Baltimore Sun",
+       "url": "https://www.baltimoresun.com/2026/11/30/wall-street-jensen-huang-congress/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Europe"
+    },
+    {
+     "category": "Asie",
+     "title": "Séoul s'envole de plus de 6 %, le Nikkei et le Hang Seng progressent",
+     "summary": "L'indice sud-coréen Kospi a bondi d'environ 6,2 %, d'après l'AP ; un autre média évoque un appel du gouvernement aux institutions financières à investir dans un fonds de stabilisation. Le Nikkei a gagné 0,47 % et le Hang Seng 0,92 %.",
+     "whyLabel": "Le contexte",
+     "why": "La Corée du Sud est très exposée aux puces mémoire, qui ont mené le rebond mondial.",
+     "image": "https://www.baltimoresun.com/wp-content/uploads/2026/11/AP26310671935239.jpg?w=2000&h=1333",
+     "links": [
+      {
+       "label": "AP via Baltimore Sun",
+       "url": "https://www.baltimoresun.com/2026/11/30/wall-street-jensen-huang-congress/",
+       "lang": "EN"
+      },
+      {
+       "label": "Eurasia Business News",
+       "url": "https://eurasiabusinessnews.com/2026/11/30/stock-market-today-november-30-2026-tech-stocks-keep-regaining-ground/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    }
+   ],
+   "quick": [
+    {
+     "text": "Le pétrole Brent tournait autour de 96 dollars le baril lundi, selon Reuters cité par Eurasia Business News ; d'autres sources donnaient des niveaux un peu plus bas.",
+     "url": "https://eurasiabusinessnews.com/2026/11/30/stock-market-today-november-30-2026-tech-stocks-keep-regaining-ground/",
+     "lang": "EN"
+    },
+    {
+     "text": "L'or reculait vers 3 635 dollars l'once, en route pour une troisième baisse mensuelle d'affilée.",
+     "url": "https://eurasiabusinessnews.com/2026/11/30/stock-market-today-november-30-2026-tech-stocks-keep-regaining-ground/",
+     "lang": "EN"
+    }
+   ]
+  }
+ },
+ {
   "date": "2026-11-30",
   "intro": "Lundi, l'IA se retrouve devant les juges et les élus : OpenAI s'attaque à Apple, Jensen Huang doit répondre au Congrès, et des rumeurs de percée en cryptographie agitent les experts. Mise à jour du soir : Apple noue des accords avec la presse pour Siri, Dario Amodei appelle le Congrès à légiférer, et Amazon s'attaque à Microsoft Office.",
   "stories": [
