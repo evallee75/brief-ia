@@ -1,419 +1,600 @@
 {
- "date": "2026-12-02",
- "intro": "Mercredi, la bataille des géants s'envenime : Apple accuse OpenAI d'avoir volé 481 secrets industriels, Google rêve d'une recherche qui agit à votre place, et Jensen Huang se défend devant le Congrès.",
- "stories": [
-  {
-   "category": "Entreprises",
-   "title": "Apple accuse OpenAI d'avoir volé au moins 481 secrets industriels en recrutant ses employés",
-   "summary": "Dans une plainte modifiée, Apple affirme qu'OpenAI a pris au moins 481 secrets commerciaux lors d'une campagne de recrutement de ses salariés. Cela fait suite à la contre-attaque judiciaire d'OpenAI contre Apple.",
-   "whyLabel": "À savoir",
-   "why": "Ces accusations n'ont pas été établies devant un tribunal. Le conflit oppose deux géants qui se disputent talents et appareils d'IA.",
-   "image": "",
-   "links": [
+  "date": "2026-12-02",
+  "intro": "Mercredi, la bataille des géants s'envenime : Apple accuse OpenAI d'avoir volé 481 secrets industriels, Google rêve d'une recherche qui agit à votre place, et Jensen Huang se défend devant le Congrès. Mise à jour du soir : Amazon lance son premier modèle d'IA ouvert, Ergo, et muscle ses outils pour encadrer les agents IA, tandis que le Canada et le Royaume-Uni évoquent des cyberattaques assistées par IA.",
+  "stories": [
     {
-     "label": "Business Insider",
-     "url": "https://www.businessinsider.com/apple-says-openai-stole-481-trade-secrets-in-recruiting-war-2026-12",
-     "lang": "EN"
-    }
-   ]
-  },
-  {
-   "category": "Produits",
-   "title": "Google voudrait transformer sa recherche en agent personnel capable d'envoyer des mails, d'acheter et d'appeler des commerces",
-   "summary": "Selon un document stratégique interne cité par la presse, Google prépare dès 2027 un agent de recherche qui agirait à la place de l'utilisateur : écrire des e-mails, faire des achats, téléphoner à des entreprises. Cela demanderait de rapprocher la Recherche, Gemini, Chrome et Workspace.",
-   "whyLabel": "Pourquoi c'est important",
-   "why": "Ce serait un changement de taille pour le premier moteur de recherche du monde, avec des questions de vie privée et de publicité. Ce plan reste une information rapportée, non confirmée par Google.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_ai_agents.png",
-   "links": [
-    {
-     "label": "The Decoder",
-     "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
-     "lang": "EN"
-    }
-   ]
-  },
-  {
-   "category": "Régulation",
-   "title": "Jensen Huang assure devant le Congrès qu'Alice Huang n'est pas une espionne chinoise",
-   "summary": "Avant son témoignage à huis clos devant des élus américains, le patron de Nvidia a déclaré dans sa déclaration d'ouverture qu'il ne croyait pas qu'Alice Huang soit une espionne chinoise. Les États-Unis examinent de près les exportations de puces Nvidia et ont mis sur liste noire la société Megaspeed.",
-   "whyLabel": "Le contexte",
-   "why": "L'audition publique au Sénat est attendue dans les jours qui viennent. Les marchés, eux, ont salué un témoignage sans accroc majeur.",
-   "image": "",
-   "links": [
-    {
-     "label": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-     "lang": "EN"
-    }
-   ]
-  },
-  {
-   "category": "Produits",
-   "title": "Meta fixe le prix de « Muse Charm » : 299 dollars, avec un forfait 5G Verizon",
-   "summary": "Meta confirme que son nouvel appareil dédié à l'IA coûtera 299 dollars et sera vendu avec un forfait mobile 5G de l'opérateur Verizon. Le prix correspond aux chiffres évoqués en novembre.",
-   "whyLabel": "En bref",
-   "why": "Meta teste l'appétit du grand public pour des objets conçus autour d'un assistant IA, plutôt que pour de simples applications.",
-   "image": "",
-   "links": [
-    {
-     "label": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
-     "lang": "EN"
-    }
-   ]
-  },
-  {
-   "category": "Santé",
-   "title": "Google publie CellGemma, une IA ouverte pour mieux comprendre comment les cellules cancéreuses réagissent aux médicaments",
-   "summary": "Ce modèle, utilisable sur un seul ordinateur de travail équipé d'une carte graphique, prédit la réaction de cellules humaines à des médicaments. Des chercheurs ont testé plus d'un million de simulations et trouvé des candidats rendant des cellules de cancer de la thyroïde résistantes à nouveau vulnérables, en laboratoire.",
-   "whyLabel": "À savoir",
-   "why": "Les résultats sont préliminaires : rien n'a été testé chez des patients. L'intérêt est d'accélérer la recherche à moindre coût.",
-   "image": "https://cdn.sanity.io/images/0no9te5e/production/50ae2ef3dbd33ebcd3bf0ac2523fb7ae7b53b53e-1690x931.png?rect=0,25,1690,883&w=1200&h=627&fm=jpg&q=85&fit=crop",
-   "links": [
-    {
-     "label": "The Deep View",
-     "url": "https://www.thedeepview.com/articles/new-google-open-model-speeds-cancer-research",
-     "lang": "EN"
-    }
-   ]
-  },
-  {
-   "category": "Entreprises",
-   "title": "Nvidia détaille « Kyber Galaxy », son système d'IA conçu pour l'espace avec SpaceX",
-   "summary": "Le système regroupe 72 puces graphiques Rubin et 36 processeurs Vera dans un ensemble compact, prévu pour résister aux radiations. Un premier lancement est prévu l'an prochain.",
-   "whyLabel": "Le contexte",
-   "why": "Refroidissement, protection contre les radiations et maintenance sont de gros défis techniques. C'est la suite de l'annonce d'un centre de données en orbite pour 2027.",
-   "image": "https://iprsoftwaremedia.com/219/files/202612/bd05cc4e817ccfe056c19e5fff2b369d/6b0e5be53d6332aeb6d60bf9_nvidia-space-computing-1600x900/nvidia-space-computing-1600x900_f38c28f4-b922-4adf-b4e0-832b17c2ffcf-prv.jpg?v=f38c28f4-b922-4adf-b4e0-832b17c2ffcf",
-   "links": [
-    {
-     "label": "Nvidia",
-     "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
-     "lang": "EN"
+      "category": "Entreprises",
+      "title": "Apple accuse OpenAI d'avoir volé au moins 481 secrets industriels en recrutant ses employés",
+      "summary": "Dans une plainte modifiée, Apple affirme qu'OpenAI a pris au moins 481 secrets commerciaux lors d'une campagne de recrutement de ses salariés. Cela fait suite à la contre-attaque judiciaire d'OpenAI contre Apple.",
+      "whyLabel": "À savoir",
+      "why": "Ces accusations n'ont pas été établies devant un tribunal. Le conflit oppose deux géants qui se disputent talents et appareils d'IA.",
+      "image": "",
+      "links": [
+        {
+          "label": "Business Insider",
+          "url": "https://www.businessinsider.com/apple-says-openai-stole-481-trade-secrets-in-recruiting-war-2026-12",
+          "lang": "EN"
+        }
+      ]
     },
     {
-     "label": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
-     "lang": "EN"
-    }
-   ]
-  },
-  {
-   "category": "Business",
-   "title": "Le japonais MUFG choisit AWS pour mettre l'IA entre les mains de tous ses salariés",
-   "summary": "Le plus grand groupe financier du Japon retient Amazon Web Services comme l'un de ses principaux fournisseurs d'IA. Il construit aussi une infrastructure cloud entre plusieurs pays, en insistant sur la sécurité et la gouvernance.",
-   "whyLabel": "En bref",
-   "why": "Les grandes banques passent de l'expérimentation au déploiement massif de l'IA pour l'ensemble de leurs équipes.",
-   "image": "https://assets.aboutamazon.com/dims4/default/3039ed1/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fb3%2F79%2Fb0e61293471b9d35c5ff02e46f37%2Famazon-logo-hero-images-2024.jpg",
-   "links": [
+      "category": "Produits",
+      "title": "Google voudrait transformer sa recherche en agent personnel capable d'envoyer des mails, d'acheter et d'appeler des commerces",
+      "summary": "Selon un document stratégique interne cité par la presse, Google prépare dès 2027 un agent de recherche qui agirait à la place de l'utilisateur : écrire des e-mails, faire des achats, téléphoner à des entreprises. Cela demanderait de rapprocher la Recherche, Gemini, Chrome et Workspace.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "Ce serait un changement de taille pour le premier moteur de recherche du monde, avec des questions de vie privée et de publicité. Ce plan reste une information rapportée, non confirmée par Google.",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_ai_agents.png",
+      "links": [
+        {
+          "label": "The Decoder",
+          "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+          "lang": "EN"
+        }
+      ]
+    },
     {
-     "label": "Amazon",
-     "url": "https://press.aboutamazon.com/aws/2026/12/mufg-works-with-aws-to-drive-transformation-toward-an-ai-native-financial-group-where-all-employees-use-ai-to-accelerate-generative-ai-adoption",
-     "lang": "EN"
-    }
-   ]
-  },
-  {
-   "category": "Produits",
-   "title": "Mercedes et Meta préparent l'intégration des lunettes connectées dans la voiture",
-   "summary": "Les deux groupes veulent améliorer le passage du son entre les lunettes Meta et les véhicules Mercedes équipés de MB.OS. Une communication resterait privée dans les lunettes tandis que la musique passerait par les haut-parleurs de la voiture.",
-   "whyLabel": "En bref",
-   "why": "La fonction n'est pas encore disponible : elle montre comment les lunettes à IA cherchent à s'installer dans le quotidien.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/merc.jpg?quality=90&strip=all&crop=0,10.75214828329,100,78.49570343342",
-   "links": [
+      "category": "Régulation",
+      "title": "Jensen Huang assure devant le Congrès qu'Alice Huang n'est pas une espionne chinoise",
+      "summary": "Avant son témoignage à huis clos devant des élus américains, le patron de Nvidia a déclaré dans sa déclaration d'ouverture qu'il ne croyait pas qu'Alice Huang soit une espionne chinoise. Les États-Unis examinent de près les exportations de puces Nvidia et ont mis sur liste noire la société Megaspeed.",
+      "whyLabel": "Le contexte",
+      "why": "L'audition publique au Sénat est attendue dans les jours qui viennent. Les marchés, eux, ont salué un témoignage sans accroc majeur.",
+      "image": "",
+      "links": [
+        {
+          "label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+          "lang": "EN"
+        }
+      ]
+    },
     {
-     "label": "The Verge",
-     "url": "https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration",
-     "lang": "EN"
-    }
-   ]
-  },
-  {
-   "category": "Business",
-   "title": "Nvidia et ses partenaires cloud veulent déployer plus de 200 000 puces en Israël d'ici 2030",
-   "summary": "Nvidia et quatre fournisseurs de cloud, dont Nebius et Crusoe, prévoient d'installer plus de 200 000 processeurs graphiques en Israël d'ici 2030, ce qui agrandirait nettement la puissance de calcul du pays.",
-   "whyLabel": "Le contexte",
-   "why": "La course aux capacités de calcul devient aussi un enjeu national : les pays veulent leur propre « usine à IA ».",
-   "image": "",
-   "links": [
+      "category": "Entreprises",
+      "title": "Amazon lance Ergo, son premier modèle d'IA « ouvert » de 1 100 milliards de paramètres",
+      "summary": "Lors de sa conférence AWS re:Invent, Amazon a dévoilé Ergo, un modèle dont les poids sont téléchargeables, conçu pour le code et les tâches longues des agents IA. Les entreprises peuvent le faire tourner chez elles, pour garder leurs données privées.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "Amazon propose une alternative américaine, plus rapide et moins chère, aux modèles fermés de Claude ou de GPT.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-exhaust.png?resize=1200,600",
+      "links": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "lang": "EN"
+        }
+      ]
+    },
     {
-     "label": "The Next Web",
-     "url": "https://thenextweb.com/news/nvidia-israel-200000-gpus-2030-neoclouds",
-     "lang": "EN"
-    }
-   ]
-  },
-  {
-   "category": "Recherche",
-   "title": "OpenAI affirme avoir fixé une limite théorique à la vitesse de la multiplication de matrices",
-   "summary": "OpenAI dit avoir établi que l'exposant qui mesure l'efficacité de la multiplication de grands tableaux de nombres vaut exactement 2,25. Il s'agit d'un résultat théorique, pas d'un algorithme plus rapide pour les ordinateurs actuels.",
-   "whyLabel": "À savoir",
-   "why": "Cette opération est au cœur du fonctionnement de l'IA, donc le résultat pourrait aider un jour. Il doit encore être vérifié par la communauté des mathématiciens.",
-   "image": "https://static.scientificamerican.com/dam/asset/74ef252a-210b-46de-9858-f2d6f700947f/shutterstock_2823319179-Converted.png?m=1796144863.707&w=1200",
-   "links": [
+      "category": "Entreprises",
+      "title": "AWS veut donner une « carte d'identité » et des garde-fous aux agents IA des entreprises",
+      "summary": "Amazon présente des outils pour que chaque agent IA ait une identité vérifiable, des règles contre les actions dangereuses (partage de données, accès excessifs) et un suivi pour les audits. Il annonce aussi un contrôle des coûts dans Bedrock, qui envoie les tâches simples vers des modèles moins chers.",
+      "whyLabel": "Le contexte",
+      "why": "Plus les entreprises confient de tâches à des agents IA, plus elles ont besoin de savoir qui fait quoi.",
+      "image": "https://cdn.mos.cms.futurecdn.net/9HvpBCuZWUhoCKXH3ruotV-1920-80.jpg",
+      "links": [
+        {
+          "label": "ITPro",
+          "url": "https://itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote",
+          "lang": "EN"
+        }
+      ]
+    },
     {
-     "label": "Scientific American",
-     "url": "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/",
-     "lang": "EN"
+      "category": "Sécurité",
+      "title": "Cyberattaques assistées par IA : le Canada et le Royaume-Uni confirment des intrusions",
+      "summary": "Selon BleepingComputer, le Canada dit qu'une attaque pilotée par IA a touché son système de permis d'exportation, mis hors ligne du 25 au 28 novembre. Le Royaume-Uni évoque lui aussi un lien avec l'IA dans l'attaque contre le ministère des Retraites (DWP), sans perte de données clients constatée à ce stade.",
+      "whyLabel": "À savoir",
+      "why": "Les autorités ne disent pas encore si des données ont été volées au Canada.",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/01/canada.jpg",
+      "links": [
+        {
+          "label": "BleepingComputer (Canada)",
+          "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+          "lang": "EN"
+        },
+        {
+          "label": "BleepingComputer (Royaume-Uni)",
+          "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Produits",
+      "title": "Meta fixe le prix de « Muse Charm » : 299 dollars, avec un forfait 5G Verizon",
+      "summary": "Meta confirme que son nouvel appareil dédié à l'IA coûtera 299 dollars et sera vendu avec un forfait mobile 5G de l'opérateur Verizon. Le prix correspond aux chiffres évoqués en novembre.",
+      "whyLabel": "En bref",
+      "why": "Meta teste l'appétit du grand public pour des objets conçus autour d'un assistant IA, plutôt que pour de simples applications.",
+      "image": "",
+      "links": [
+        {
+          "label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Santé",
+      "title": "Google publie CellGemma, une IA ouverte pour mieux comprendre comment les cellules cancéreuses réagissent aux médicaments",
+      "summary": "Ce modèle, utilisable sur un seul ordinateur de travail équipé d'une carte graphique, prédit la réaction de cellules humaines à des médicaments. Des chercheurs ont testé plus d'un million de simulations et trouvé des candidats rendant des cellules de cancer de la thyroïde résistantes à nouveau vulnérables, en laboratoire.",
+      "whyLabel": "À savoir",
+      "why": "Les résultats sont préliminaires : rien n'a été testé chez des patients. L'intérêt est d'accélérer la recherche à moindre coût.",
+      "image": "https://cdn.sanity.io/images/0no9te5e/production/50ae2ef3dbd33ebcd3bf0ac2523fb7ae7b53b53e-1690x931.png?rect=0,25,1690,883&w=1200&h=627&fm=jpg&q=85&fit=crop",
+      "links": [
+        {
+          "label": "The Deep View",
+          "url": "https://www.thedeepview.com/articles/new-google-open-model-speeds-cancer-research",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Entreprises",
+      "title": "Nvidia détaille « Kyber Galaxy », son système d'IA conçu pour l'espace avec SpaceX",
+      "summary": "Le système regroupe 72 puces graphiques Rubin et 36 processeurs Vera dans un ensemble compact, prévu pour résister aux radiations. Un premier lancement est prévu l'an prochain.",
+      "whyLabel": "Le contexte",
+      "why": "Refroidissement, protection contre les radiations et maintenance sont de gros défis techniques. C'est la suite de l'annonce d'un centre de données en orbite pour 2027.",
+      "image": "https://iprsoftwaremedia.com/219/files/202612/bd05cc4e817ccfe056c19e5fff2b369d/6b0e5be53d6332aeb6d60bf9_nvidia-space-computing-1600x900/nvidia-space-computing-1600x900_f38c28f4-b922-4adf-b4e0-832b17c2ffcf-prv.jpg?v=f38c28f4-b922-4adf-b4e0-832b17c2ffcf",
+      "links": [
+        {
+          "label": "Nvidia",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "lang": "EN"
+        },
+        {
+          "label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Business",
+      "title": "Le japonais MUFG choisit AWS pour mettre l'IA entre les mains de tous ses salariés",
+      "summary": "Le plus grand groupe financier du Japon retient Amazon Web Services comme l'un de ses principaux fournisseurs d'IA. Il construit aussi une infrastructure cloud entre plusieurs pays, en insistant sur la sécurité et la gouvernance.",
+      "whyLabel": "En bref",
+      "why": "Les grandes banques passent de l'expérimentation au déploiement massif de l'IA pour l'ensemble de leurs équipes.",
+      "image": "https://assets.aboutamazon.com/dims4/default/3039ed1/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fb3%2F79%2Fb0e61293471b9d35c5ff02e46f37%2Famazon-logo-hero-images-2024.jpg",
+      "links": [
+        {
+          "label": "Amazon",
+          "url": "https://press.aboutamazon.com/aws/2026/12/mufg-works-with-aws-to-drive-transformation-toward-an-ai-native-financial-group-where-all-employees-use-ai-to-accelerate-generative-ai-adoption",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Produits",
+      "title": "Mercedes et Meta préparent l'intégration des lunettes connectées dans la voiture",
+      "summary": "Les deux groupes veulent améliorer le passage du son entre les lunettes Meta et les véhicules Mercedes équipés de MB.OS. Une communication resterait privée dans les lunettes tandis que la musique passerait par les haut-parleurs de la voiture.",
+      "whyLabel": "En bref",
+      "why": "La fonction n'est pas encore disponible : elle montre comment les lunettes à IA cherchent à s'installer dans le quotidien.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/merc.jpg?quality=90&strip=all&crop=0,10.75214828329,100,78.49570343342",
+      "links": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Business",
+      "title": "Nvidia et ses partenaires cloud veulent déployer plus de 200 000 puces en Israël d'ici 2030",
+      "summary": "Nvidia et quatre fournisseurs de cloud, dont Nebius et Crusoe, prévoient d'installer plus de 200 000 processeurs graphiques en Israël d'ici 2030, ce qui agrandirait nettement la puissance de calcul du pays.",
+      "whyLabel": "Le contexte",
+      "why": "La course aux capacités de calcul devient aussi un enjeu national : les pays veulent leur propre « usine à IA ».",
+      "image": "",
+      "links": [
+        {
+          "label": "The Next Web",
+          "url": "https://thenextweb.com/news/nvidia-israel-200000-gpus-2030-neoclouds",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Recherche",
+      "title": "OpenAI affirme avoir fixé une limite théorique à la vitesse de la multiplication de matrices",
+      "summary": "OpenAI dit avoir établi que l'exposant qui mesure l'efficacité de la multiplication de grands tableaux de nombres vaut exactement 2,25. Il s'agit d'un résultat théorique, pas d'un algorithme plus rapide pour les ordinateurs actuels.",
+      "whyLabel": "À savoir",
+      "why": "Cette opération est au cœur du fonctionnement de l'IA, donc le résultat pourrait aider un jour. Il doit encore être vérifié par la communauté des mathématiciens.",
+      "image": "https://static.scientificamerican.com/dam/asset/74ef252a-210b-46de-9858-f2d6f700947f/shutterstock_2823319179-Converted.png?m=1796144863.707&w=1200",
+      "links": [
+        {
+          "label": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/",
+          "lang": "EN"
+        }
+      ]
     }
-   ]
-  }
- ],
- "quick": [
-  {
-   "text": "La start-up irlandaise FoodMarble lève 8,9 millions de dollars pour analyser le microbiome intestinal grâce à des tests respiratoires et à l'IA.",
-   "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-   "lang": "EN"
-  },
-  {
-   "text": "Nvidia présente Aerial Sense, une technologie ouverte qui utilise les signaux 5G existants pour détecter et suivre des objets sans radar dédié.",
-   "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-   "lang": "EN"
-  },
-  {
-   "text": "L'institut Ai2 publie DR Tulu 2, un agent de recherche ouvert qui cherche des sources, lit des documents et rédige des réponses.",
-   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-   "lang": "EN"
-  }
- ],
- "markets": {
-  "intro": "Mardi, Wall Street a rebondi : le Nasdaq a gagné 1,31 % et le S&P 500 0,81 %, tirés par les puces et l'IA après un novembre très difficile. L'Europe a aussi progressé, la Bourse de Tokyo poursuivant sa hausse mercredi.",
-  "indices": [
-   {
-    "name": "Nasdaq Composite",
-    "region": "US",
-    "value": 24800.05,
-    "changePct": 1.31,
-    "session": "2026-12-01"
-   },
-   {
-    "name": "Nasdaq 100",
-    "region": "US",
-    "value": 27523.77,
-    "changePct": 1.69,
-    "session": "2026-12-01"
-   },
-   {
-    "name": "S&P 500",
-    "region": "US",
-    "value": 7404.2,
-    "changePct": 0.81,
-    "session": "2026-12-01"
-   },
-   {
-    "name": "Dow Jones",
-    "region": "US",
-    "value": 50935.33,
-    "changePct": 0.22,
-    "session": "2026-12-01"
-   },
-   {
-    "name": "VIX (peur)",
-    "region": "US",
-    "value": 19.26,
-    "changePct": -12.3,
-    "session": "2026-12-01"
-   },
-   {
-    "name": "CAC 40",
-    "region": "Europe",
-    "value": 8217.69,
-    "changePct": 0.83,
-    "session": "2026-12-01"
-   },
-   {
-    "name": "DAX",
-    "region": "Europe",
-    "value": 25558.8,
-    "changePct": 0.73,
-    "session": "2026-12-01"
-   },
-   {
-    "name": "Euro Stoxx 50",
-    "region": "Europe",
-    "value": 6137.36,
-    "changePct": 0.74,
-    "session": "2026-12-01"
-   },
-   {
-    "name": "Nikkei 225",
-    "region": "Asie",
-    "value": 60632.73,
-    "changePct": 0.46,
-    "session": "2026-12-02"
-   },
-   {
-    "name": "Hang Seng",
-    "region": "Asie",
-    "value": 22800.89,
-    "changePct": -0.44,
-    "session": "2026-12-01"
-   }
-  ],
-  "stocks": [
-   {
-    "ticker": "NVDA",
-    "name": "Nvidia",
-    "value": 156.67,
-    "changePct": 2.7,
-    "session": "2026-12-01"
-   },
-   {
-    "ticker": "AAPL",
-    "name": "Apple",
-    "value": 351.19,
-    "changePct": -0.79,
-    "session": "2026-12-01"
-   },
-   {
-    "ticker": "MSFT",
-    "name": "Microsoft",
-    "value": 475.46,
-    "changePct": -2.41,
-    "session": "2026-12-01"
-   },
-   {
-    "ticker": "GOOGL",
-    "name": "Alphabet",
-    "value": 299.98,
-    "changePct": 1.63,
-    "session": "2026-12-01"
-   },
-   {
-    "ticker": "AMZN",
-    "name": "Amazon",
-    "value": 262.48,
-    "changePct": 1.45,
-    "session": "2026-12-01"
-   },
-   {
-    "ticker": "META",
-    "name": "Meta",
-    "value": 647.97,
-    "changePct": 2.29,
-    "session": "2026-12-01"
-   },
-   {
-    "ticker": "TSLA",
-    "name": "Tesla",
-    "value": 424.46,
-    "changePct": 2.59,
-    "session": "2026-12-01"
-   }
-  ],
-  "stories": [
-   {
-    "category": "Nasdaq",
-    "title": "Wall Street repart en force pour ouvrir décembre, portée par les puces",
-    "summary": "Le Nasdaq Composite a gagné 1,31 % à 24 800 points, le S&P 500 0,81 % à 7 404 points et le Dow Jones 0,22 % à 50 935 points. Les semi-conducteurs et l'IA ont mené la hausse.",
-    "whyLabel": "Le contexte",
-    "why": "Cette séance suit un mois de novembre très difficile : le pire pour le Nasdaq depuis 2008, selon plusieurs sources.",
-    "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F77a4a0e5e62e22db1ef461f1ba6de1449246ca16-2291x1309.jpg&w=1200&op=resize",
-    "links": [
-     {
-      "label": "The Motley Fool",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/",
-      "lang": "EN"
-     }
-    ],
-    "region": "Amérique"
-   },
-   {
-    "category": "Tech US",
-    "title": "Bloom Energy bondit de 18 %, Dell de 7,5 %, Robinhood de 6,5 %",
-    "summary": "Bloom Energy a gagné 18,09 % après des informations liées à un grand projet de centre de données de SpaceX, et Dell environ 7,5 % grâce à l'engouement pour les serveurs d'IA. Robinhood a progressé de 6,52 % en annonçant du trading le week-end dès janvier. Côté géants, Nvidia a pris 2,70 % et Microsoft a perdu 2,41 %.",
-    "whyLabel": "En bref",
-    "why": "Les valeurs liées aux infrastructures d'IA ont été les plus recherchées de la séance.",
-    "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F77a4a0e5e62e22db1ef461f1ba6de1449246ca16-2291x1309.jpg&w=1200&op=resize",
-    "links": [
-     {
-      "label": "The Motley Fool",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/",
-      "lang": "EN"
-     }
-    ],
-    "region": "Amérique"
-   },
-   {
-    "category": "Macro / Fed",
-    "title": "Chiffres solides aux États-Unis, la Fed attendue le 9 décembre",
-    "summary": "L'indice ISM de l'industrie est ressorti à 55,4 pour novembre, au-dessus des attentes, et les offres d'emploi d'octobre ont atteint environ 7,74 millions, un plus haut depuis mai 2024. Les marchés tablent sur une hausse de taux d'un quart de point à la réunion de la Fed du 9 décembre.",
-    "whyLabel": "Le contexte",
-    "why": "Le rapport sur l'emploi de vendredi sera la prochaine donnée clé pour les investisseurs.",
-    "image": "",
-    "links": [
-     {
-      "label": "The Motley Fool",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/",
-      "lang": "EN"
-     }
-    ],
-    "region": "Amérique"
-   },
-   {
-    "category": "Europe",
-    "title": "La Bourse européenne enchaîne une quatrième hausse, aidée par les banques et l'énergie",
-    "summary": "L'indice STOXX 600 a gagné 0,7 % à 648,76 points. Les banques de la zone euro ont pris 1,4 %, les mines 1,6 % et l'énergie 2,1 %. Le CAC 40 a progressé de 0,83 % et le DAX de 0,73 %.",
-    "whyLabel": "En bref",
-    "why": "La tech européenne est restée stable après un début de journée fragilisé par l'affaire Jensen Huang.",
-    "image": "https://cdn.iux24.com/news/public/images/2026/12/02/origin-52761fe4a98d7dca167c353e5a12dcd1-1796146263371.jpg",
-    "links": [
-     {
-      "label": "IUX24",
-      "url": "https://www.iux24.com/news/banks-and-commodity-shares-lift-europe-stoxx-600-while-tech-slips-on-growth-worries-20261201/",
-      "lang": "EN"
-     }
-    ],
-    "region": "Europe"
-   },
-   {
-    "category": "Europe",
-    "title": "Inflation en baisse dans la zone euro, mais une hausse des taux de la BCE est déjà attendue",
-    "summary": "L'inflation de la zone euro a ralenti plus que prévu en novembre mais reste proche du double de l'objectif de 2 % de la BCE. Les marchés voient 99 % de chances d'une hausse de 0,25 point le 17 décembre. Parmi les valeurs, Vestas a gagné 8,3 %, Saipem 7,9 % et Lufthansa a perdu 2,1 %.",
-    "whyLabel": "Le contexte",
-    "why": "Un économiste de HSBC attend une nouvelle hausse possible au premier trimestre 2027.",
-    "image": "",
-    "links": [
-     {
-      "label": "IUX24",
-      "url": "https://www.iux24.com/news/banks-and-commodity-shares-lift-europe-stoxx-600-while-tech-slips-on-growth-worries-20261201/",
-      "lang": "EN"
-     }
-    ],
-    "region": "Europe"
-   },
-   {
-    "category": "Asie",
-    "title": "Tokyo : le Nikkei franchit brièvement 61 000 points, porté par les puces américaines",
-    "summary": "Mercredi, le Nikkei est monté de plus de 900 points en début de séance, avant de ramener ses gains autour de 0,5 % (60 632,73 points selon Yahoo Finance). Advantest, Tokyo Electron et SoftBank ont attiré les achats après la hausse de 4,70 % de l'indice américain des semi-conducteurs. Le yen est tombé vers 160,70 pour un dollar. À Hong Kong, le Hang Seng a reculé de 0,44 % mardi.",
-    "whyLabel": "À savoir",
-    "why": "Des investisseurs craignent des prises de bénéfices après une hausse de près de 6 % en quatre séances.",
-    "image": "",
-    "links": [
-     {
-      "label": "BigGo Finance",
-      "url": "https://finance.biggo.com/news/dec58053-32bd-4cce-85c9-56ad14b23060",
-      "lang": "EN"
-     }
-    ],
-    "region": "Asie"
-   }
   ],
   "quick": [
-   {
-    "text": "Robinhood annonce du trading le week-end à partir de janvier ; l'action a bondi de 6,52 % mardi.",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/",
-    "lang": "EN"
-   },
-   {
-    "text": "L'or a reculé de 0,82 % à 3 635,60 dollars l'once mardi.",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/",
-    "lang": "EN"
-   },
-   {
-    "text": "Lufthansa a perdu 2,1 % après une dégradation de JPMorgan.",
-    "url": "https://www.iux24.com/news/banks-and-commodity-shares-lift-europe-stoxx-600-while-tech-slips-on-growth-worries-20261201/",
-    "lang": "EN"
-   }
-  ]
- }
+    {
+      "text": "La start-up irlandaise FoodMarble lève 8,9 millions de dollars pour analyser le microbiome intestinal grâce à des tests respiratoires et à l'IA.",
+      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "lang": "EN"
+    },
+    {
+      "text": "Nvidia présente Aerial Sense, une technologie ouverte qui utilise les signaux 5G existants pour détecter et suivre des objets sans radar dédié.",
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "lang": "EN"
+    },
+    {
+      "text": "L'institut Ai2 publie DR Tulu 2, un agent de recherche ouvert qui cherche des sources, lit des documents et rédige des réponses.",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "lang": "EN"
+    },
+    {
+      "text": "Selon Business Insider, relayé par The Decoder, Google prévoit pour 2027 une recherche qui se souvient de vos goûts et agit à votre place : écrire, acheter, appeler un commerce.",
+      "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+      "lang": "EN"
+    }
+  ],
+  "markets": {
+    "intro": "Mercredi, vers 18 h, le Nasdaq perdait 0,55 % en séance, tandis que le S&P 500 était stable (+0,04 %) et le Dow Jones gagnait 0,76 % ; les chiffres de Wall Street ci-dessous sont ceux de la veille. L'Europe a clôturé en nette hausse (Stoxx 600 : +1,19 %) et l'Asie a rebondi, après un mardi où le Nasdaq avait gagné 1,31 %.",
+    "indices": [
+      {
+        "name": "Nasdaq Composite",
+        "region": "US",
+        "value": 24800.05,
+        "changePct": 1.31,
+        "session": "2026-12-01"
+      },
+      {
+        "name": "Nasdaq 100",
+        "region": "US",
+        "value": 27523.77,
+        "changePct": 1.69,
+        "session": "2026-12-01"
+      },
+      {
+        "name": "S&P 500",
+        "region": "US",
+        "value": 7404.2,
+        "changePct": 0.81,
+        "session": "2026-12-01"
+      },
+      {
+        "name": "Dow Jones",
+        "region": "US",
+        "value": 50935.33,
+        "changePct": 0.22,
+        "session": "2026-12-01"
+      },
+      {
+        "name": "VIX (peur)",
+        "region": "US",
+        "value": 19.26,
+        "changePct": -12.3,
+        "session": "2026-12-01"
+      },
+      {
+        "name": "CAC 40",
+        "region": "Europe",
+        "value": 8359.09,
+        "changePct": 1.72,
+        "session": "2026-12-02"
+      },
+      {
+        "name": "DAX",
+        "region": "Europe",
+        "value": 25801.24,
+        "changePct": 0.95,
+        "session": "2026-12-02"
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "region": "Europe",
+        "value": 6210.59,
+        "changePct": 1.19,
+        "session": "2026-12-02"
+      },
+      {
+        "name": "Nikkei 225",
+        "region": "Asie",
+        "value": 60355.85,
+        "changePct": 0.47,
+        "session": "2026-12-01"
+      },
+      {
+        "name": "Hang Seng",
+        "region": "Asie",
+        "value": 22800.89,
+        "changePct": -0.44,
+        "session": "2026-12-01"
+      }
+    ],
+    "stocks": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "value": 156.67,
+        "changePct": 2.7,
+        "session": "2026-12-01"
+      },
+      {
+        "ticker": "AAPL",
+        "name": "Apple",
+        "value": 351.19,
+        "changePct": -0.79,
+        "session": "2026-12-01"
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "value": 475.46,
+        "changePct": -2.41,
+        "session": "2026-12-01"
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "value": 299.98,
+        "changePct": 1.63,
+        "session": "2026-12-01"
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "value": 262.48,
+        "changePct": 1.45,
+        "session": "2026-12-01"
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "value": 647.97,
+        "changePct": 2.29,
+        "session": "2026-12-01"
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla",
+        "value": 424.46,
+        "changePct": 2.59,
+        "session": "2026-12-01"
+      }
+    ],
+    "stories": [
+      {
+        "category": "Nasdaq",
+        "title": "Mercredi : Wall Street hésite en séance, le Nasdaq recule avant l'audition de Jensen Huang",
+        "summary": "Vers 18 h (midi à New York), le Nasdaq Composite perdait 0,55 %, le S&P 500 gagnait 0,04 % et le Dow Jones 0,76 %. Les investisseurs digèrent l'audition à huis clos du patron de Nvidia devant des parlementaires, avant son témoignage public jeudi.",
+        "whyLabel": "Le contexte",
+        "why": "Après le rebond de mardi, les valeurs technologiques restent sensibles aux nouvelles autour de Nvidia.",
+        "image": "",
+        "links": [
+          {
+            "label": "MLQ (données CNBC)",
+            "url": "https://mlq.ai/news/european-stocks-close-12-higher-as-argenx-soars-17-and-berkeley-slumps/",
+            "lang": "EN"
+          },
+          {
+            "label": "BigGo Finance",
+            "url": "https://finance.biggo.com/news/78775a47-252d-41ab-961d-dc3e809e1324",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Macro / Fed",
+        "title": "Mercredi : de bons chiffres américains renforcent les paris sur une hausse des taux",
+        "summary": "Les offres d'emploi aux États-Unis ont atteint en octobre leur plus haut niveau depuis près de deux ans et demi, et l'activité industrielle de novembre frôle un plus haut de quatre ans. Les marchés voient une hausse de taux de 0,25 point de la Fed ce mois-ci comme largement attendue.",
+        "whyLabel": "À savoir",
+        "why": "Des taux plus élevés pèsent souvent sur les valeurs technologiques.",
+        "image": "",
+        "links": [
+          {
+            "label": "BigGo Finance",
+            "url": "https://finance.biggo.com/news/78775a47-252d-41ab-961d-dc3e809e1324",
+            "lang": "EN"
+          },
+          {
+            "label": "Reuters via Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-muted-rally-fed-081502831.html",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Tech US",
+        "title": "Mercredi : Nvidia et Cerebras s'associent, l'action Cerebras s'envole de 19 %",
+        "summary": "Nvidia et Cerebras collaborent sur l'inférence de l'IA : les systèmes Nvidia traiteraient les questions, ceux de Cerebras généreraient les réponses. Aucun chiffre de performance commune n'a été publié.",
+        "whyLabel": "En bref",
+        "why": "Le titre Cerebras a réagi fortement à l'annonce faite mardi.",
+        "image": "",
+        "links": [
+          {
+            "label": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Europe",
+        "title": "Mercredi : la Bourse européenne clôture en nette hausse, Airbus et argenx en tête",
+        "summary": "L'indice Stoxx 600 a gagné 1,19 % à 656,51 points, le CAC 40 1,72 %, le FTSE 100 1,29 % et le DAX 1,00 %. Airbus a pris 6,40 % et le biotech argenx 16,72 % après un essai clinique réussi, alors que le promoteur britannique Berkeley a chuté de 10,14 % après un avertissement sur ses profits.",
+        "whyLabel": "Pourquoi c'est important",
+        "why": "L'Europe enchaîne les hausses, à environ 1,5 % de son record annuel.",
+        "image": "https://s.yimg.com/lo/mysterio/api/4755e9a6fc0b91a46f8729d84a2abd0fc7af05809d448f2f1f7d6ec79d385442/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fe8a992eb46b4d4e38740fe191e75be9b.jpg_up.jpg",
+        "links": [
+          {
+            "label": "MLQ (données CNBC)",
+            "url": "https://mlq.ai/news/european-stocks-close-12-higher-as-argenx-soars-17-and-berkeley-slumps/",
+            "lang": "EN"
+          },
+          {
+            "label": "Reuters via Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-muted-rally-fed-081502831.html",
+            "lang": "EN"
+          }
+        ],
+        "region": "Europe"
+      },
+      {
+        "category": "Europe",
+        "title": "Mercredi : l'inflation ralentit à 3,7 % dans la zone euro, la BCE attendue en hausse",
+        "summary": "L'inflation de la zone euro est passée de 4 % en octobre à 3,7 % en novembre, et l'inflation de fond de 2,4 %. Malgré ce ralentissement, une hausse de 0,25 point des taux de la BCE est largement attendue lors de sa réunion de décembre.",
+        "whyLabel": "Le contexte",
+        "why": "Les marchés cherchent des signaux sur la politique monétaire de 2027.",
+        "image": "",
+        "links": [
+          {
+            "label": "BigGo Finance",
+            "url": "https://finance.biggo.com/news/78775a47-252d-41ab-961d-dc3e809e1324",
+            "lang": "EN"
+          }
+        ],
+        "region": "Europe"
+      },
+      {
+        "category": "Asie",
+        "title": "Mercredi : l'Asie prolonge le rebond, le Nikkei gagne environ 2,25 %",
+        "summary": "Selon Reuters, les Bourses asiatiques ont progressé dans le sillage de Wall Street, l'indice MSCI Asie-Pacifique hors Japon gagnant 1,1 %. En Corée du Sud, le Kospi a bondi de plus de 3 % en matinée, soutenu par les valeurs de l'IA et des puces.",
+        "whyLabel": "À savoir",
+        "why": "Les marchés tentent de se stabiliser après un mois de novembre très agité.",
+        "image": "",
+        "links": [
+          {
+            "label": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/economy-news/asian-stocks-bounce-while-dollar-climbs-on-hawkish-fed-bets-5060229",
+            "lang": "EN"
+          },
+          {
+            "label": "Kotak Neo",
+            "url": "https://www.kotakneo.com/news/global-markets/asian-stock-market-today-nikkei-kospi-hang-seng/",
+            "lang": "EN"
+          }
+        ],
+        "region": "Asie"
+      },
+      {
+        "category": "Nasdaq",
+        "title": "Wall Street repart en force pour ouvrir décembre, portée par les puces",
+        "summary": "Le Nasdaq Composite a gagné 1,31 % à 24 800 points, le S&P 500 0,81 % à 7 404 points et le Dow Jones 0,22 % à 50 935 points. Les semi-conducteurs et l'IA ont mené la hausse.",
+        "whyLabel": "Le contexte",
+        "why": "Cette séance suit un mois de novembre très difficile : le pire pour le Nasdaq depuis 2008, selon plusieurs sources.",
+        "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F77a4a0e5e62e22db1ef461f1ba6de1449246ca16-2291x1309.jpg&w=1200&op=resize",
+        "links": [
+          {
+            "label": "The Motley Fool",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Tech US",
+        "title": "Bloom Energy bondit de 18 %, Dell de 7,5 %, Robinhood de 6,5 %",
+        "summary": "Bloom Energy a gagné 18,09 % après des informations liées à un grand projet de centre de données de SpaceX, et Dell environ 7,5 % grâce à l'engouement pour les serveurs d'IA. Robinhood a progressé de 6,52 % en annonçant du trading le week-end dès janvier. Côté géants, Nvidia a pris 2,70 % et Microsoft a perdu 2,41 %.",
+        "whyLabel": "En bref",
+        "why": "Les valeurs liées aux infrastructures d'IA ont été les plus recherchées de la séance.",
+        "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F77a4a0e5e62e22db1ef461f1ba6de1449246ca16-2291x1309.jpg&w=1200&op=resize",
+        "links": [
+          {
+            "label": "The Motley Fool",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Macro / Fed",
+        "title": "Chiffres solides aux États-Unis, la Fed attendue le 9 décembre",
+        "summary": "L'indice ISM de l'industrie est ressorti à 55,4 pour novembre, au-dessus des attentes, et les offres d'emploi d'octobre ont atteint environ 7,74 millions, un plus haut depuis mai 2024. Les marchés tablent sur une hausse de taux d'un quart de point à la réunion de la Fed du 9 décembre.",
+        "whyLabel": "Le contexte",
+        "why": "Le rapport sur l'emploi de vendredi sera la prochaine donnée clé pour les investisseurs.",
+        "image": "",
+        "links": [
+          {
+            "label": "The Motley Fool",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Europe",
+        "title": "La Bourse européenne enchaîne une quatrième hausse, aidée par les banques et l'énergie",
+        "summary": "L'indice STOXX 600 a gagné 0,7 % à 648,76 points. Les banques de la zone euro ont pris 1,4 %, les mines 1,6 % et l'énergie 2,1 %. Le CAC 40 a progressé de 0,83 % et le DAX de 0,73 %.",
+        "whyLabel": "En bref",
+        "why": "La tech européenne est restée stable après un début de journée fragilisé par l'affaire Jensen Huang.",
+        "image": "https://cdn.iux24.com/news/public/images/2026/12/02/origin-52761fe4a98d7dca167c353e5a12dcd1-1796146263371.jpg",
+        "links": [
+          {
+            "label": "IUX24",
+            "url": "https://www.iux24.com/news/banks-and-commodity-shares-lift-europe-stoxx-600-while-tech-slips-on-growth-worries-20261201/",
+            "lang": "EN"
+          }
+        ],
+        "region": "Europe"
+      },
+      {
+        "category": "Europe",
+        "title": "Inflation en baisse dans la zone euro, mais une hausse des taux de la BCE est déjà attendue",
+        "summary": "L'inflation de la zone euro a ralenti plus que prévu en novembre mais reste proche du double de l'objectif de 2 % de la BCE. Les marchés voient 99 % de chances d'une hausse de 0,25 point le 17 décembre. Parmi les valeurs, Vestas a gagné 8,3 %, Saipem 7,9 % et Lufthansa a perdu 2,1 %.",
+        "whyLabel": "Le contexte",
+        "why": "Un économiste de HSBC attend une nouvelle hausse possible au premier trimestre 2027.",
+        "image": "",
+        "links": [
+          {
+            "label": "IUX24",
+            "url": "https://www.iux24.com/news/banks-and-commodity-shares-lift-europe-stoxx-600-while-tech-slips-on-growth-worries-20261201/",
+            "lang": "EN"
+          }
+        ],
+        "region": "Europe"
+      },
+      {
+        "category": "Asie",
+        "title": "Tokyo : le Nikkei franchit brièvement 61 000 points, porté par les puces américaines",
+        "summary": "Mercredi, le Nikkei est monté de plus de 900 points en début de séance, avant de ramener ses gains autour de 0,5 % (60 632,73 points selon Yahoo Finance). Advantest, Tokyo Electron et SoftBank ont attiré les achats après la hausse de 4,70 % de l'indice américain des semi-conducteurs. Le yen est tombé vers 160,70 pour un dollar. À Hong Kong, le Hang Seng a reculé de 0,44 % mardi.",
+        "whyLabel": "À savoir",
+        "why": "Des investisseurs craignent des prises de bénéfices après une hausse de près de 6 % en quatre séances.",
+        "image": "",
+        "links": [
+          {
+            "label": "BigGo Finance",
+            "url": "https://finance.biggo.com/news/dec58053-32bd-4cce-85c9-56ad14b23060",
+            "lang": "EN"
+          }
+        ],
+        "region": "Asie"
+      }
+    ],
+    "quick": [
+      {
+        "text": "Berkeley, promoteur immobilier britannique, plonge de 10,14 % après avoir averti que son bénéfice annuel pourrait chuter de plus de 41 %.",
+        "url": "https://mlq.ai/news/european-stocks-close-12-higher-as-argenx-soars-17-and-berkeley-slumps/",
+        "lang": "EN"
+      },
+      {
+        "text": "Inditex (Zara) gagne 1,80 % après des ventes en hausse de 8 % en novembre, à taux de change constants.",
+        "url": "https://mlq.ai/news/european-stocks-close-12-higher-as-argenx-soars-17-and-berkeley-slumps/",
+        "lang": "EN"
+      },
+      {
+        "text": "Robinhood annonce du trading le week-end à partir de janvier ; l'action a bondi de 6,52 % mardi.",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/",
+        "lang": "EN"
+      },
+      {
+        "text": "L'or a reculé de 0,82 % à 3 635,60 dollars l'once mardi.",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/",
+        "lang": "EN"
+      },
+      {
+        "text": "Lufthansa a perdu 2,1 % après une dégradation de JPMorgan.",
+        "url": "https://www.iux24.com/news/banks-and-commodity-shares-lift-europe-stoxx-600-while-tech-slips-on-growth-worries-20261201/",
+        "lang": "EN"
+      }
+    ]
+  }
 }

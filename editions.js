@@ -1,7 +1,7 @@
 window.EDITIONS = [
  {
   "date": "2026-12-02",
-  "intro": "Mercredi, la bataille des géants s'envenime : Apple accuse OpenAI d'avoir volé 481 secrets industriels, Google rêve d'une recherche qui agit à votre place, et Jensen Huang se défend devant le Congrès.",
+  "intro": "Mercredi, la bataille des géants s'envenime : Apple accuse OpenAI d'avoir volé 481 secrets industriels, Google rêve d'une recherche qui agit à votre place, et Jensen Huang se défend devant le Congrès. Mise à jour du soir : Amazon lance son premier modèle d'IA ouvert, Ergo, et muscle ses outils pour encadrer les agents IA, tandis que le Canada et le Royaume-Uni évoquent des cyberattaques assistées par IA.",
   "stories": [
    {
     "category": "Entreprises",
@@ -44,6 +44,56 @@ window.EDITIONS = [
      {
       "label": "CNBC",
       "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Entreprises",
+    "title": "Amazon lance Ergo, son premier modèle d'IA « ouvert » de 1 100 milliards de paramètres",
+    "summary": "Lors de sa conférence AWS re:Invent, Amazon a dévoilé Ergo, un modèle dont les poids sont téléchargeables, conçu pour le code et les tâches longues des agents IA. Les entreprises peuvent le faire tourner chez elles, pour garder leurs données privées.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Amazon propose une alternative américaine, plus rapide et moins chère, aux modèles fermés de Claude ou de GPT.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-exhaust.png?resize=1200,600",
+    "links": [
+     {
+      "label": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Entreprises",
+    "title": "AWS veut donner une « carte d'identité » et des garde-fous aux agents IA des entreprises",
+    "summary": "Amazon présente des outils pour que chaque agent IA ait une identité vérifiable, des règles contre les actions dangereuses (partage de données, accès excessifs) et un suivi pour les audits. Il annonce aussi un contrôle des coûts dans Bedrock, qui envoie les tâches simples vers des modèles moins chers.",
+    "whyLabel": "Le contexte",
+    "why": "Plus les entreprises confient de tâches à des agents IA, plus elles ont besoin de savoir qui fait quoi.",
+    "image": "https://cdn.mos.cms.futurecdn.net/9HvpBCuZWUhoCKXH3ruotV-1920-80.jpg",
+    "links": [
+     {
+      "label": "ITPro",
+      "url": "https://itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Sécurité",
+    "title": "Cyberattaques assistées par IA : le Canada et le Royaume-Uni confirment des intrusions",
+    "summary": "Selon BleepingComputer, le Canada dit qu'une attaque pilotée par IA a touché son système de permis d'exportation, mis hors ligne du 25 au 28 novembre. Le Royaume-Uni évoque lui aussi un lien avec l'IA dans l'attaque contre le ministère des Retraites (DWP), sans perte de données clients constatée à ce stade.",
+    "whyLabel": "À savoir",
+    "why": "Les autorités ne disent pas encore si des données ont été volées au Canada.",
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/01/canada.jpg",
+    "links": [
+     {
+      "label": "BleepingComputer (Canada)",
+      "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "lang": "EN"
+     },
+     {
+      "label": "BleepingComputer (Royaume-Uni)",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
       "lang": "EN"
      }
     ]
@@ -174,10 +224,15 @@ window.EDITIONS = [
     "text": "L'institut Ai2 publie DR Tulu 2, un agent de recherche ouvert qui cherche des sources, lit des documents et rédige des réponses.",
     "url": "https://huggingface.co/blog/allenai/dr-tulu2",
     "lang": "EN"
+   },
+   {
+    "text": "Selon Business Insider, relayé par The Decoder, Google prévoit pour 2027 une recherche qui se souvient de vos goûts et agit à votre place : écrire, acheter, appeler un commerce.",
+    "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+    "lang": "EN"
    }
   ],
   "markets": {
-   "intro": "Mardi, Wall Street a rebondi : le Nasdaq a gagné 1,31 % et le S&P 500 0,81 %, tirés par les puces et l'IA après un novembre très difficile. L'Europe a aussi progressé, la Bourse de Tokyo poursuivant sa hausse mercredi.",
+   "intro": "Mercredi, vers 18 h, le Nasdaq perdait 0,55 % en séance, tandis que le S&P 500 était stable (+0,04 %) et le Dow Jones gagnait 0,76 % ; les chiffres de Wall Street ci-dessous sont ceux de la veille. L'Europe a clôturé en nette hausse (Stoxx 600 : +1,19 %) et l'Asie a rebondi, après un mardi où le Nasdaq avait gagné 1,31 %.",
    "indices": [
     {
      "name": "Nasdaq Composite",
@@ -217,30 +272,30 @@ window.EDITIONS = [
     {
      "name": "CAC 40",
      "region": "Europe",
-     "value": 8217.69,
-     "changePct": 0.83,
-     "session": "2026-12-01"
+     "value": 8359.09,
+     "changePct": 1.72,
+     "session": "2026-12-02"
     },
     {
      "name": "DAX",
      "region": "Europe",
-     "value": 25558.8,
-     "changePct": 0.73,
-     "session": "2026-12-01"
+     "value": 25801.24,
+     "changePct": 0.95,
+     "session": "2026-12-02"
     },
     {
      "name": "Euro Stoxx 50",
      "region": "Europe",
-     "value": 6137.36,
-     "changePct": 0.74,
-     "session": "2026-12-01"
+     "value": 6210.59,
+     "changePct": 1.19,
+     "session": "2026-12-02"
     },
     {
      "name": "Nikkei 225",
      "region": "Asie",
-     "value": 60632.73,
-     "changePct": 0.46,
-     "session": "2026-12-02"
+     "value": 60355.85,
+     "changePct": 0.47,
+     "session": "2026-12-01"
     },
     {
      "name": "Hang Seng",
@@ -302,6 +357,122 @@ window.EDITIONS = [
     }
    ],
    "stories": [
+    {
+     "category": "Nasdaq",
+     "title": "Mercredi : Wall Street hésite en séance, le Nasdaq recule avant l'audition de Jensen Huang",
+     "summary": "Vers 18 h (midi à New York), le Nasdaq Composite perdait 0,55 %, le S&P 500 gagnait 0,04 % et le Dow Jones 0,76 %. Les investisseurs digèrent l'audition à huis clos du patron de Nvidia devant des parlementaires, avant son témoignage public jeudi.",
+     "whyLabel": "Le contexte",
+     "why": "Après le rebond de mardi, les valeurs technologiques restent sensibles aux nouvelles autour de Nvidia.",
+     "image": "",
+     "links": [
+      {
+       "label": "MLQ (données CNBC)",
+       "url": "https://mlq.ai/news/european-stocks-close-12-higher-as-argenx-soars-17-and-berkeley-slumps/",
+       "lang": "EN"
+      },
+      {
+       "label": "BigGo Finance",
+       "url": "https://finance.biggo.com/news/78775a47-252d-41ab-961d-dc3e809e1324",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "Mercredi : de bons chiffres américains renforcent les paris sur une hausse des taux",
+     "summary": "Les offres d'emploi aux États-Unis ont atteint en octobre leur plus haut niveau depuis près de deux ans et demi, et l'activité industrielle de novembre frôle un plus haut de quatre ans. Les marchés voient une hausse de taux de 0,25 point de la Fed ce mois-ci comme largement attendue.",
+     "whyLabel": "À savoir",
+     "why": "Des taux plus élevés pèsent souvent sur les valeurs technologiques.",
+     "image": "",
+     "links": [
+      {
+       "label": "BigGo Finance",
+       "url": "https://finance.biggo.com/news/78775a47-252d-41ab-961d-dc3e809e1324",
+       "lang": "EN"
+      },
+      {
+       "label": "Reuters via Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-muted-rally-fed-081502831.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Mercredi : Nvidia et Cerebras s'associent, l'action Cerebras s'envole de 19 %",
+     "summary": "Nvidia et Cerebras collaborent sur l'inférence de l'IA : les systèmes Nvidia traiteraient les questions, ceux de Cerebras généreraient les réponses. Aucun chiffre de performance commune n'a été publié.",
+     "whyLabel": "En bref",
+     "why": "Le titre Cerebras a réagi fortement à l'annonce faite mardi.",
+     "image": "",
+     "links": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Europe",
+     "title": "Mercredi : la Bourse européenne clôture en nette hausse, Airbus et argenx en tête",
+     "summary": "L'indice Stoxx 600 a gagné 1,19 % à 656,51 points, le CAC 40 1,72 %, le FTSE 100 1,29 % et le DAX 1,00 %. Airbus a pris 6,40 % et le biotech argenx 16,72 % après un essai clinique réussi, alors que le promoteur britannique Berkeley a chuté de 10,14 % après un avertissement sur ses profits.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "L'Europe enchaîne les hausses, à environ 1,5 % de son record annuel.",
+     "image": "https://s.yimg.com/lo/mysterio/api/4755e9a6fc0b91a46f8729d84a2abd0fc7af05809d448f2f1f7d6ec79d385442/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fe8a992eb46b4d4e38740fe191e75be9b.jpg_up.jpg",
+     "links": [
+      {
+       "label": "MLQ (données CNBC)",
+       "url": "https://mlq.ai/news/european-stocks-close-12-higher-as-argenx-soars-17-and-berkeley-slumps/",
+       "lang": "EN"
+      },
+      {
+       "label": "Reuters via Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-muted-rally-fed-081502831.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Europe"
+    },
+    {
+     "category": "Europe",
+     "title": "Mercredi : l'inflation ralentit à 3,7 % dans la zone euro, la BCE attendue en hausse",
+     "summary": "L'inflation de la zone euro est passée de 4 % en octobre à 3,7 % en novembre, et l'inflation de fond de 2,4 %. Malgré ce ralentissement, une hausse de 0,25 point des taux de la BCE est largement attendue lors de sa réunion de décembre.",
+     "whyLabel": "Le contexte",
+     "why": "Les marchés cherchent des signaux sur la politique monétaire de 2027.",
+     "image": "",
+     "links": [
+      {
+       "label": "BigGo Finance",
+       "url": "https://finance.biggo.com/news/78775a47-252d-41ab-961d-dc3e809e1324",
+       "lang": "EN"
+      }
+     ],
+     "region": "Europe"
+    },
+    {
+     "category": "Asie",
+     "title": "Mercredi : l'Asie prolonge le rebond, le Nikkei gagne environ 2,25 %",
+     "summary": "Selon Reuters, les Bourses asiatiques ont progressé dans le sillage de Wall Street, l'indice MSCI Asie-Pacifique hors Japon gagnant 1,1 %. En Corée du Sud, le Kospi a bondi de plus de 3 % en matinée, soutenu par les valeurs de l'IA et des puces.",
+     "whyLabel": "À savoir",
+     "why": "Les marchés tentent de se stabiliser après un mois de novembre très agité.",
+     "image": "",
+     "links": [
+      {
+       "label": "Reuters via Investing.com",
+       "url": "https://www.investing.com/news/economy-news/asian-stocks-bounce-while-dollar-climbs-on-hawkish-fed-bets-5060229",
+       "lang": "EN"
+      },
+      {
+       "label": "Kotak Neo",
+       "url": "https://www.kotakneo.com/news/global-markets/asian-stock-market-today-nikkei-kospi-hang-seng/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    },
     {
      "category": "Nasdaq",
      "title": "Wall Street repart en force pour ouvrir décembre, portée par les puces",
@@ -400,6 +571,16 @@ window.EDITIONS = [
     }
    ],
    "quick": [
+    {
+     "text": "Berkeley, promoteur immobilier britannique, plonge de 10,14 % après avoir averti que son bénéfice annuel pourrait chuter de plus de 41 %.",
+     "url": "https://mlq.ai/news/european-stocks-close-12-higher-as-argenx-soars-17-and-berkeley-slumps/",
+     "lang": "EN"
+    },
+    {
+     "text": "Inditex (Zara) gagne 1,80 % après des ventes en hausse de 8 % en novembre, à taux de change constants.",
+     "url": "https://mlq.ai/news/european-stocks-close-12-higher-as-argenx-soars-17-and-berkeley-slumps/",
+     "lang": "EN"
+    },
     {
      "text": "Robinhood annonce du trading le week-end à partir de janvier ; l'action a bondi de 6,52 % mardi.",
      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/",
