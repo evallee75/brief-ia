@@ -1,7 +1,7 @@
 window.EDITIONS = [
  {
   "date": "2026-12-03",
-  "intro": "Jeudi, une IA qui prédit les crises cardiaques est approuvée par le système de santé britannique, OpenAI ouvre Dots au monde entier et Claude arrive sur l'Apple Watch.",
+  "intro": "Jeudi, une IA qui prédit les crises cardiaques est approuvée par le système de santé britannique, OpenAI ouvre Dots au monde entier et Claude arrive sur l'Apple Watch. Mise à jour du soir : Apple et OpenAI se disputent des secrets industriels, Amazon lance son modèle ouvert Ergo et l'IA scrute la graisse des scanners pour prévenir les maladies.",
   "stories": [
    {
     "category": "Santé",
@@ -44,6 +44,61 @@ window.EDITIONS = [
      {
       "label": "Claude Help Center",
       "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "Apple et OpenAI s'accusent mutuellement de vol de secrets industriels autour des futurs appareils IA",
+    "summary": "Apple a attaqué OpenAI en justice en juillet, affirmant que d'anciens employés ont emporté des informations confidentielles pour concevoir du matériel concurrent. OpenAI a répliqué le 27 novembre en accusant Apple d'avoir obtenu ses propres documents via un ex-salarié, puis Apple a porté à au moins 481 le nombre de secrets qu'elle estime volés.",
+    "whyLabel": "Le contexte",
+    "why": "OpenAI prépare des appareils grand public avec le designer Jony Ive. Les deux entreprises nient toute faute et la justice n'a encore rien tranché.",
+    "image": "",
+    "links": [
+     {
+      "label": "The Neuron",
+      "url": "https://www.theneuron.ai/news/why-apple-and-openai-are-accusing-each-other-of-stealing-hardware-secrets/",
+      "lang": "EN"
+     },
+     {
+      "label": "Engadget",
+      "url": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
+      "lang": "EN"
+     },
+     {
+      "label": "MacRumors",
+      "url": "https://www.macrumors.com/2026/11/30/openai-apple-counterclaim/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "Amazon lance Ergo, un modèle d'IA ouvert pour programmer et piloter des agents",
+    "summary": "Annoncé le 1er décembre, Ergo est un modèle dont les « poids » sont publiés librement : les entreprises peuvent le faire tourner sur leurs propres machines ou l'adapter à leurs données. Amazon affirme qu'il est environ 50 % plus rapide qu'un concurrent chinois (Kimi K3.1 Pro) sur ses tests de programmation, pour un coût un peu plus bas.",
+    "whyLabel": "À savoir",
+    "why": "Ces comparaisons viennent d'Amazon elle-même : elles n'ont pas été vérifiées de façon indépendante.",
+    "image": "",
+    "links": [
+     {
+      "label": "Amazon",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Santé",
+    "title": "Des scanners déjà réalisés pourraient révéler des risques pour le cœur et les reins grâce à l'IA",
+    "summary": "Des chercheurs ont fait analyser par une IA la graisse abdominale sur les scanners de plus de 23 000 adultes. Les personnes aux stades précoces de la maladie avaient un excès de graisse, tandis que celles atteintes d'insuffisance rénale ou cardiaque avaient moins de graisse, d'aspect plus inflammé.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Cela permettrait de repérer des risques à partir d'images existantes, sans examen, radiation ni coût supplémentaires.",
+    "image": "",
+    "links": [
+     {
+      "label": "RSNA",
+      "url": "https://www.rsna.org/media/press/2026/2692",
       "lang": "EN"
      }
     ]
@@ -164,10 +219,15 @@ window.EDITIONS = [
     "text": "Des mesures de graisse abdominale faites par IA sur des scanners existants, chez plus de 23 000 patients, sont liées à des risques cardiovasculaires et métaboliques.",
     "url": "https://www.rsna.org/media/press/2026/2692",
     "lang": "EN"
+   },
+   {
+    "text": "Mirai, un assistant IA qui fonctionne entièrement en local sur les Mac Apple Silicon, même sans connexion, est en préversion fermée (macOS 27 requis).",
+    "url": "https://x.com/trymirai/status/2127795017045479852",
+    "lang": "EN"
    }
   ],
   "markets": {
-   "intro": "Mercredi, le Nasdaq a reculé de 0,45 % et le S&P 500 est resté stable (-0,04 %), pénalisés par les puces électroniques et l'enquête qui s'élargit autour de Nvidia, tandis que le Dow Jones gagnait 0,63 %. L'Europe a rebondi (CAC 40 : +1,72 %) et Tokyo a progressé jeudi (+1,6 %).",
+   "intro": "Jeudi, Wall Street était partagée en séance : vers 18 h, selon CNBC, le Nasdaq gagnait environ 0,5 % et le S&P 500 0,1 %, tandis que le Dow Jones reculait de 0,3 %, après une ouverture en baisse. Salesforce chutait, le bitcoin plongeait et les valeurs de cybersécurité bondissaient après l'alerte de la NSA. L'Europe finissait quasi stable (CAC 40 : +0,08 %). La veille, le Nasdaq avait reculé de 0,45 % et le S&P 500 de 0,04 %.",
    "indices": [
     {
      "name": "Nasdaq Composite",
@@ -207,30 +267,30 @@ window.EDITIONS = [
     {
      "name": "CAC 40",
      "region": "Europe",
-     "value": 8359.09,
-     "changePct": 1.72,
-     "session": "2026-12-02"
+     "value": 8365.59,
+     "changePct": 0.08,
+     "session": "2026-12-03"
     },
     {
      "name": "DAX",
      "region": "Europe",
-     "value": 25801.24,
-     "changePct": 0.95,
-     "session": "2026-12-02"
+     "value": 25812.68,
+     "changePct": 0.04,
+     "session": "2026-12-03"
     },
     {
      "name": "Euro Stoxx 50",
      "region": "Europe",
-     "value": 6210.59,
-     "changePct": 1.19,
-     "session": "2026-12-02"
+     "value": 6221.01,
+     "changePct": 0.17,
+     "session": "2026-12-03"
     },
     {
      "name": "Nikkei 225",
      "region": "Asie",
-     "value": 61609.9,
-     "changePct": 1.61,
-     "session": "2026-12-03"
+     "value": 60632.73,
+     "changePct": 0.46,
+     "session": "2026-12-02"
     },
     {
      "name": "Hang Seng",
@@ -292,6 +352,80 @@ window.EDITIONS = [
     }
    ],
    "stories": [
+    {
+     "category": "Nasdaq",
+     "title": "Jeudi : Wall Street hésite, entre ouverture en baisse et rebond de la tech",
+     "summary": "À l'ouverture, le Nasdaq perdait environ 0,3 à 0,5 %, le S&P 500 plus de 0,5 % et le Dow Jones plus de 0,8 %. Vers 17 h 45 (11 h 43 à New York), selon CNBC, le S&P 500 et le Nasdaq repassaient en hausse (+0,1 % et +0,5 %), le Dow reculant encore de 0,3 %. Micron et AMD gagnaient environ 7 %.",
+     "whyLabel": "À savoir",
+     "why": "Ces chiffres sont ceux de la séance en cours, pas des clôtures : ils peuvent encore changer d'ici ce soir.",
+     "image": "",
+     "links": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+       "lang": "EN"
+      },
+      {
+       "label": "HDFC SKY",
+       "url": "https://hdfcsky.com/news/nasdaq-composite-falls-0-31percent-ahead-of-nvidia-testimony-as-encryption-warning-jolts-markets",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Jeudi : Salesforce chute d'environ 9 % après des prévisions décevantes",
+     "summary": "L'éditeur de logiciels a prévenu que son activité du dernier trimestre de son exercice serait plus faible qu'attendu. Il pèse sur le Dow Jones, tout comme Microsoft et Meta (environ -2 % chacun). Nvidia reculait d'environ 1 % pendant l'audition de son patron devant la commission bancaire du Sénat.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Les investisseurs restent sensibles à tout signe que les entreprises dépensent moins en logiciels et en IA.",
+     "image": "",
+     "links": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Jeudi : l'alerte de l'agence américaine NSA sur l'IA et le chiffrement fait chuter le bitcoin et grimper la cybersécurité",
+     "summary": "La NSA a averti que l'IA avancée pourrait menacer le chiffrement qui protège banques et services en ligne, après l'annonce d'Anthropic qu'un de ses modèles avait résolu des problèmes mathématiques clés en cryptographie. Le bitcoin est tombé à 50 910 dollars (son plus bas depuis août 2024), Strategy a perdu environ 12 %, alors que Cloudflare et Palo Alto Networks gagnaient 15 % et CrowdStrike 13 %.",
+     "whyLabel": "Le contexte",
+     "why": "Les autorités jugent qu'il n'y a pas de menace immédiate et généralisée, mais conseillent aux entreprises de renforcer leur sécurité.",
+     "image": "",
+     "links": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+       "lang": "EN"
+      },
+      {
+       "label": "HDFC SKY",
+       "url": "https://hdfcsky.com/news/nasdaq-composite-falls-0-31percent-ahead-of-nvidia-testimony-as-encryption-warning-jolts-markets",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "Jeudi : les demandes d'allocation chômage au plus bas depuis 1969, les marchés misent sur une hausse des taux",
+     "summary": "Les nouvelles demandes d'allocation sont tombées à 181 000 (plus bas depuis 1969) et l'indice ISM des services est monté à 55,8. Les marchés voient environ 92 % de chances d'une hausse des taux d'un quart de point à la réunion de la Fed du 9 décembre.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Une économie solide pousse la banque centrale à relever ses taux, ce qui pèse d'ordinaire sur les actions. Le rapport sur l'emploi de novembre sort vendredi.",
+     "image": "",
+     "links": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
     {
      "category": "Nasdaq",
      "title": "Mercredi : le Nasdaq recule, plombé par les puces électroniques",
@@ -421,6 +555,16 @@ window.EDITIONS = [
     }
    ],
    "quick": [
+    {
+     "text": "Jeudi, IBM gagnait près de 5 % en séance, porté par un rebond des valeurs liées à l'informatique quantique, selon 24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/03/dow-jones-today-what-investors-should-watch-after-of-the-opening-bell/",
+     "lang": "EN"
+    },
+    {
+     "text": "Jeudi, Micron et AMD progressaient d'environ 7 % chacun à Wall Street, selon CNBC.",
+     "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+     "lang": "EN"
+    },
     {
      "text": "Ford chute de plus de 3 % après le rappel d'environ 704 000 véhicules pour un risque lié au monoxyde de carbone.",
      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html",
