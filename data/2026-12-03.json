@@ -1,0 +1,440 @@
+{
+ "date": "2026-12-03",
+ "intro": "Jeudi, une IA qui prédit les crises cardiaques est approuvée par le système de santé britannique, OpenAI ouvre Dots au monde entier et Claude arrive sur l'Apple Watch.",
+ "stories": [
+  {
+   "category": "Santé",
+   "title": "Au Royaume-Uni, une IA qui prédit les crises cardiaques est approuvée pour le système de santé public (NHS)",
+   "summary": "L'outil CaRi-Heart, développé par la société Caristo Diagnostics, analyse la graisse autour des artères du cœur sur un scanner pour repérer une inflammation liée à de futurs infarctus. Les recommandations officielles (NICE) le préconisent pour certains patients passant un scanner après une douleur dans la poitrine.",
+   "whyLabel": "Pourquoi c'est important",
+   "why": "Il peut évaluer le risque jusqu'à dix ans à l'avance. Des données supplémentaires seront récoltées pendant trois ans pour certains patients.",
+   "image": "https://ichef.bbci.co.uk/news/1024/branded_news/0109/live/87a3f440-ed7d-11f1-b51d-fbf7c298adc7.jpg",
+   "links": [
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.com/news/articles/cmpw4k8ve8z8o",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Produits",
+   "title": "OpenAI ouvre « Dots » à tous les abonnés payants de ChatGPT dans le monde",
+   "summary": "Dots est désormais disponible dans le monde entier pour les abonnés ChatGPT Plus, Pro, Business et Enterprise. L'application mobile a été repensée et permet d'épingler ses fonctions favorites.",
+   "whyLabel": "En bref",
+   "why": "Des adresses e-mail dédiées pour confier des tâches à Dots sont prévues, mais pas encore disponibles.",
+   "image": "https://cdn.sanity.io/images/0no9te5e/production/57314f678e2873c69d027b5f0509fda969f6f62f-1672x941.png?rect=0,34,1672,874&w=1200&h=627&fm=jpg&q=85&fit=crop",
+   "links": [
+    {
+     "label": "The Deep View",
+     "url": "https://www.thedeepview.com/articles/dots-opens-up-with-app-redesign-and-new-users",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Produits",
+   "title": "Claude arrive sur l'Apple Watch : on peut lui parler depuis son poignet",
+   "summary": "Anthropic permet de lancer ou reprendre une conversation vocale avec Claude depuis l'Apple Watch, et d'approuver les actions des outils connectés. Il faut watchOS 26 ou plus récent et un iPhone associé pour la configuration.",
+   "whyLabel": "À savoir",
+   "why": "Disponible avec les offres gratuites et payantes ; dans les entreprises, l'administrateur doit activer la fonction.",
+   "image": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
+   "links": [
+    {
+     "label": "Claude Help Center",
+     "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Entreprises",
+   "title": "AWS rend Claude disponible dans les centres de données des entreprises, une première",
+   "summary": "Amazon Web Services propose pour la première fois de faire tourner les modèles d'Anthropic sur site, via ses offres AI Factories et Amazon Bedrock, en service entièrement géré.",
+   "whyLabel": "Le contexte",
+   "why": "Cela vise les organisations qui doivent garder leurs données dans un lieu précis, par exemple pour des raisons réglementaires.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+   "links": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Culture",
+   "title": "« Gods Don't Give Gifts » : le premier film entièrement généré par IA sort en salles aux États-Unis",
+   "summary": "Le créateur Gossip Goblin sort une anthologie de science-fiction dystopienne réalisée avec l'IA. Elle sera diffusée à Los Angeles à partir du 4 décembre, puis plus largement le 22 janvier 2027.",
+   "whyLabel": "Pourquoi c'est important",
+   "why": "La question posée par la presse : le public américain est-il prêt pour un film fait par IA ?",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GossipGodsAd.jpg?w=1440&h=810&crop=1",
+   "links": [
+    {
+     "label": "The Hollywood Reporter",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/gossip-goblin-god-dont-give-gifts-plot-showtimes-1236767229/",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Santé",
+   "title": "Une IA repère des nodules pulmonaires que des radiologues avaient manqués",
+   "summary": "Dans un essai portant sur près de 50 000 patients, l'IA a analysé les radios du thorax d'environ 25 000 d'entre eux et signalé 370 cas manqués. Des spécialistes ont confirmé des nodules dans 121 cas, et un cancer du poumon à un stade précoce a été identifié.",
+   "whyLabel": "À savoir",
+   "why": "Ces résultats sont intermédiaires, présentés au congrès de radiologie RSNA.",
+   "image": "",
+   "links": [
+    {
+     "label": "RSNA Daily Bulletin",
+     "url": "https://dailybulletin.rsna.org/en/2026/wed/wed08",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Santé",
+   "title": "Novo Nordisk ouvre un laboratoire d'IA près de Boston",
+   "summary": "Le laboratoire, installé à Waltham (Massachusetts) dans un site de recherche à 250 millions de dollars, combine robots, automatisation et IA pour mener des expériences en continu. Il accueillera aussi le premier site du programme d'incubateur mondial du groupe.",
+   "whyLabel": "En bref",
+   "why": "Le géant danois mise sur l'IA pour accélérer la recherche de médicaments.",
+   "image": "https://mmx.prnewswire.com/media/MS1989915/Novo-Logo.jpg?id=OA3108675&p=facebook",
+   "links": [
+    {
+     "label": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/novo-opens-state-of-the-art-ai-lab-and-launches-global-incubator-program-302954682.html",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Société",
+   "title": "À Hereford, des lunettes connectées et l'IA aident des élèves aveugles à gagner en autonomie",
+   "summary": "Au Royal National College for the Blind, des étudiants utilisent des lunettes Meta et l'application Be My Eyes pour obtenir des informations mains libres et mieux percevoir leur environnement.",
+   "whyLabel": "Pourquoi c'est important",
+   "why": "Un usage concret de l'IA au quotidien ; l'école cherche des fonds pour de nouveaux essais d'outils d'accessibilité.",
+   "image": "https://ichef.bbci.co.uk/news/1024/branded_news/3648/live/cb257c80-edae-11f1-8bdf-df569e9474f5.jpg",
+   "links": [
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.com/news/articles/ckjwjy4z0w8no",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Business",
+   "title": "GovAI lève 18 millions de dollars pour des agents IA au service des mairies",
+   "summary": "La start-up, qui aide les collectivités à rédiger des rapports, traiter des demandes de documents publics et rendre des documents accessibles, a levé 18 M$ dont 10 M$ en série A menée par Inovia Capital. Plus de 200 collectivités l'utilisent déjà.",
+   "whyLabel": "Le contexte",
+   "why": "Le personnel valide les résultats importants avant qu'ils ne soient utilisés.",
+   "image": "",
+   "links": [
+    {
+     "label": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/govai-raises-18m-to-bring-ai-agents-to-local-governments-across-north-america-302954704.html",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Robotique",
+   "title": "Serve Robotics lance un modèle d'IA pour que ses robots circulent mieux dans les foules",
+   "summary": "Entraîné sur des millions d'expériences de robots dans le monde réel, le modèle aurait, selon l'entreprise, réduit d'environ un tiers les interventions humaines et augmenté de plus de 50 % la vitesse dans les lieux fréquentés.",
+   "whyLabel": "À savoir",
+   "why": "Ces chiffres viennent de l'entreprise elle-même.",
+   "image": "",
+   "links": [
+    {
+     "label": "Serve Robotics",
+     "url": "https://ir.serverobotics.com/news-releases/news-release-details/serve-robotics-launches-shared-space-foundation-model-bringing",
+     "lang": "EN"
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "text": "ElevenLabs enregistre 100 heures de parole de locuteurs crétois, avec un centre de recherche grec, pour que l'IA comprenne mieux le dialecte de Crète.",
+   "url": "https://elevenlabs.io/blog/cretan-language",
+   "lang": "EN"
+  },
+  {
+   "text": "Des mesures de graisse abdominale faites par IA sur des scanners existants, chez plus de 23 000 patients, sont liées à des risques cardiovasculaires et métaboliques.",
+   "url": "https://www.rsna.org/media/press/2026/2692",
+   "lang": "EN"
+  }
+ ],
+ "markets": {
+  "intro": "Mercredi, le Nasdaq a reculé de 0,45 % et le S&P 500 est resté stable (-0,04 %), pénalisés par les puces électroniques et l'enquête qui s'élargit autour de Nvidia, tandis que le Dow Jones gagnait 0,63 %. L'Europe a rebondi (CAC 40 : +1,72 %) et Tokyo a progressé jeudi (+1,6 %).",
+  "indices": [
+   {
+    "name": "Nasdaq Composite",
+    "region": "US",
+    "value": 24689.01,
+    "changePct": -0.45,
+    "session": "2026-12-02"
+   },
+   {
+    "name": "Nasdaq 100",
+    "region": "US",
+    "value": 27367.56,
+    "changePct": -0.57,
+    "session": "2026-12-02"
+   },
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": 7401.26,
+    "changePct": -0.04,
+    "session": "2026-12-02"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": 51257.32,
+    "changePct": 0.63,
+    "session": "2026-12-02"
+   },
+   {
+    "name": "VIX (peur)",
+    "region": "US",
+    "value": 18.38,
+    "changePct": -4.57,
+    "session": "2026-12-02"
+   },
+   {
+    "name": "CAC 40",
+    "region": "Europe",
+    "value": 8359.09,
+    "changePct": 1.72,
+    "session": "2026-12-02"
+   },
+   {
+    "name": "DAX",
+    "region": "Europe",
+    "value": 25801.24,
+    "changePct": 0.95,
+    "session": "2026-12-02"
+   },
+   {
+    "name": "Euro Stoxx 50",
+    "region": "Europe",
+    "value": 6210.59,
+    "changePct": 1.19,
+    "session": "2026-12-02"
+   },
+   {
+    "name": "Nikkei 225",
+    "region": "Asie",
+    "value": 61609.9,
+    "changePct": 1.61,
+    "session": "2026-12-03"
+   },
+   {
+    "name": "Hang Seng",
+    "region": "Asie",
+    "value": 22663.35,
+    "changePct": -0.6,
+    "session": "2026-12-02"
+   }
+  ],
+  "stocks": [
+   {
+    "ticker": "NVDA",
+    "name": "Nvidia",
+    "value": 151.72,
+    "changePct": -3.16,
+    "session": "2026-12-02"
+   },
+   {
+    "ticker": "AAPL",
+    "name": "Apple",
+    "value": 350.95,
+    "changePct": -0.07,
+    "session": "2026-12-02"
+   },
+   {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "value": 476.54,
+    "changePct": 0.23,
+    "session": "2026-12-02"
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "value": 291.63,
+    "changePct": -2.78,
+    "session": "2026-12-02"
+   },
+   {
+    "ticker": "AMZN",
+    "name": "Amazon",
+    "value": 262.47,
+    "changePct": -0.0,
+    "session": "2026-12-02"
+   },
+   {
+    "ticker": "META",
+    "name": "Meta",
+    "value": 646.3,
+    "changePct": -0.26,
+    "session": "2026-12-02"
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "value": 424.59,
+    "changePct": 0.03,
+    "session": "2026-12-02"
+   }
+  ],
+  "stories": [
+   {
+    "category": "Nasdaq",
+    "title": "Mercredi : le Nasdaq recule, plombé par les puces électroniques",
+    "summary": "Le Nasdaq Composite a perdu 0,45 % (environ 24 689 points) et interrompu trois jours de hausse. L'indice des semi-conducteurs a reculé de plus de 2 %, les valeurs technologiques étant le secteur le plus faible de la séance.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Les investisseurs digéraient l'audition à huis clos du patron de Nvidia devant des parlementaires, et restent prudents sur les dépenses des entreprises dans l'IA.",
+    "image": "https://s.yimg.com/lo/mysterio/api/22e929eac7dc55c51ed08ad86d1e33c257c16f6c1702616e11988b8089571c86/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fa4c0b408-f19f-42a3-b4c0-3be79c6cf300",
+    "links": [
+     {
+      "label": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html",
+      "lang": "EN"
+     },
+     {
+      "label": "AP (KSAT)",
+      "url": "https://www.ksat.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/",
+      "lang": "EN"
+     }
+    ],
+    "region": "Amérique"
+   },
+   {
+    "category": "Tech US",
+    "title": "Nvidia recule d'environ 3 % alors que l'enquête américaine sur ses puces s'élargit",
+    "summary": "L'action Nvidia a cédé environ 3 % mercredi. Le groupe a été cité à comparaître par la justice américaine comme témoin dans une enquête sur la contrebande de puces, et non comme cible, selon la presse. Son directeur juridique a témoigné à huis clos et semble avoir contredit en partie des déclarations de Jensen Huang.",
+    "whyLabel": "Le contexte",
+    "why": "Jensen Huang doit témoigner publiquement devant une commission du Sénat jeudi. Nvidia a perdu encore 0,9 % après la clôture.",
+    "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/Q62VLPO4UVE2ZCBR2S7BW57REM.jpg?api_key=ksat_9a37fc89631abedf",
+    "links": [
+     {
+      "label": "AP (KSAT)",
+      "url": "https://www.ksat.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/",
+      "lang": "EN"
+     },
+     {
+      "label": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html",
+      "lang": "EN"
+     }
+    ],
+    "region": "Amérique"
+   },
+   {
+    "category": "S&P 500",
+    "title": "Wall Street : le S&P 500 stable, le Dow Jones signe une septième hausse de suite",
+    "summary": "Le S&P 500 a terminé quasiment inchangé (-0,04 %) tandis que le Dow Jones a gagné 0,6 %, sa septième progression d'affilée. La santé a été le meilleur secteur, porté par Eli Lilly.",
+    "whyLabel": "En bref",
+    "why": "Alphabet a perdu environ 100 milliards de dollars de valeur boursière dans la séance.",
+    "image": "",
+    "links": [
+     {
+      "label": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html",
+      "lang": "EN"
+     }
+    ],
+    "region": "Amérique"
+   },
+   {
+    "category": "Macro / Fed",
+    "title": "Les marchés parient sur une hausse des taux de la Fed la semaine prochaine",
+    "summary": "D'après l'outil CME FedWatch, environ 90 % des investisseurs s'attendent à une hausse de 0,25 point des taux lors de la réunion de la Fed, certains envisageant même 0,50 point. Les rendements des obligations américaines montent. Les entreprises privées ont créé 76 000 emplois en novembre, un peu moins qu'attendu.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Des taux plus élevés pèsent souvent sur les valeurs technologiques. Le rapport officiel sur l'emploi est attendu vendredi.",
+    "image": "",
+    "links": [
+     {
+      "label": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html",
+      "lang": "EN"
+     },
+     {
+      "label": "MoneyVox",
+      "url": "https://www.moneyvox.fr/bourse/actualites/111537/le-cac-40-rebondit-deces-de-warren-buffett-le-journal-de-la-bourse-du-mercredi-2-decembre-2026",
+      "lang": "FR"
+     }
+    ],
+    "region": "Amérique"
+   },
+   {
+    "category": "Europe",
+    "title": "Mercredi : le CAC 40 bondit de 1,72 %, porté par Airbus",
+    "summary": "Le CAC 40 a gagné 1,72 % à 8 359 points, après +0,83 % la veille. Airbus a pris 6,4 % (202,60 €) après des livraisons d'avions estimées à environ 90 en novembre, au-dessus des attentes des analystes. Le DAX allemand a gagné 0,95 %.",
+    "whyLabel": "Le contexte",
+    "why": "Pour atteindre son objectif annuel, Airbus doit livrer un nombre record d'appareils en décembre.",
+    "image": "https://assets.moneyvox.fr/image/upload/f_jpg,q_85,c_fill,w_1600,ar_16:9/illustrations/20250513_016212_1.jpg",
+    "links": [
+     {
+      "label": "MoneyVox",
+      "url": "https://www.moneyvox.fr/bourse/actualites/111537/le-cac-40-rebondit-deces-de-warren-buffett-le-journal-de-la-bourse-du-mercredi-2-decembre-2026",
+      "lang": "FR"
+     }
+    ],
+    "region": "Europe"
+   },
+   {
+    "category": "Europe",
+    "title": "Safran négocie le rachat de Theon, l'action de ce dernier s'envole de plus de 40 %",
+    "summary": "Safran discute l'achat de 70,1 % de Theon International à 47 € l'action, soit 61 % de prime. Aucun accord n'est signé. Theon a bondi de plus de 40 % à Amsterdam, et Exosens de plus de 16 % à Paris.",
+    "whyLabel": "À savoir",
+    "why": "La semaine dernière, Thales a annoncé vouloir racheter Lumibird.",
+    "image": "https://assets.moneyvox.fr/image/upload/f_jpg,q_85,c_fill,w_1600,ar_16:9/illustrations/20250513_016212_1.jpg",
+    "links": [
+     {
+      "label": "MoneyVox",
+      "url": "https://www.moneyvox.fr/bourse/actualites/111537/le-cac-40-rebondit-deces-de-warren-buffett-le-journal-de-la-bourse-du-mercredi-2-decembre-2026",
+      "lang": "FR"
+     }
+    ],
+    "region": "Europe"
+   },
+   {
+    "category": "Asie",
+    "title": "Jeudi : la Bourse de Tokyo gagne 1,6 %, portée par SoftBank et les valeurs de l'IA",
+    "summary": "Le Nikkei 225 a progressé de 1,6 % à 61 610 points ; SoftBank a bondi de 12,2 % et Tokyo Electron de 5 %. Le Kospi sud-coréen a pris 3,2 %. Hong Kong a reculé de 0,5 %.",
+    "whyLabel": "Le contexte",
+    "why": "Les marchés asiatiques ont profité des achats liés à l'IA, mais les investisseurs doutent toujours que ces entreprises gagnent assez pour justifier leurs énormes dépenses.",
+    "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/Q62VLPO4UVE2ZCBR2S7BW57REM.jpg?api_key=ksat_9a37fc89631abedf",
+    "links": [
+     {
+      "label": "AP (KSAT)",
+      "url": "https://www.ksat.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/",
+      "lang": "EN"
+     }
+    ],
+    "region": "Asie"
+   }
+  ],
+  "quick": [
+   {
+    "text": "Ford chute de plus de 3 % après le rappel d'environ 704 000 véhicules pour un risque lié au monoxyde de carbone.",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html",
+    "lang": "EN"
+   },
+   {
+    "text": "Le pétrole Brent recule de 0,4 % à 94,97 $ le baril ; il valait environ 72 $ avant la guerre en Iran, fin février.",
+    "url": "https://www.ksat.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/",
+    "lang": "EN"
+   },
+   {
+    "text": "Warren Buffett est décédé à 96 ans ; l'action Berkshire Hathaway a gagné 0,4 % lors de la première séance suivant l'annonce.",
+    "url": "https://www.moneyvox.fr/bourse/actualites/111537/le-cac-40-rebondit-deces-de-warren-buffett-le-journal-de-la-bourse-du-mercredi-2-decembre-2026",
+    "lang": "FR"
+   }
+  ]
+ }
+}
