@@ -1,5 +1,424 @@
 window.EDITIONS = [
  {
+  "date": "2026-12-04",
+  "intro": "Vendredi, OpenAI aurait raté ses objectifs de revenus, Jensen Huang est malmené au Sénat américain, Anthropic entre au Nasdaq-100 et Bernie Sanders réclame une pause de l'IA.",
+  "stories": [
+   {
+    "category": "Business",
+    "title": "OpenAI aurait raté ses objectifs de revenus : environ 50 milliards de dollars annualisés, soit près de 20 % de moins que prévu",
+    "summary": "Selon le Wall Street Journal, OpenAI a terminé novembre avec environ 50 milliards de dollars de revenus annualisés, à peu près comme deux mois plus tôt. La faible réception de son dernier modèle, GPT-6.2, et la concurrence d'Anthropic y contribueraient.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "L'entreprise s'est engagée sur environ 750 milliards de dollars de calcul d'ici 2030. La nouvelle a fait chuter les futures du Nasdaq vendredi matin.",
+    "image": "",
+    "links": [
+     {
+      "label": "Investing.com",
+      "url": "https://uk.investing.com/news/stock-market-news/openai-falls-short-of-q4-revenue-targets-amid-gpt62-slowdown-wsj-5017825",
+      "lang": "EN"
+     },
+     {
+      "label": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Politique",
+    "title": "Jensen Huang, le patron de Nvidia, malmené par le Sénat américain sur les puces envoyées en Chine",
+    "summary": "Pendant environ trois heures, des sénateurs des deux partis ont interrogé Jensen Huang. Il a reconnu que la contrebande de puces vers la Chine existe, tout en niant que Nvidia ait sciemment vendu à des clients qui les détournaient. Il a aussi confirmé avoir eu une relation avec une ancienne dirigeante de Megaspeed, société mise sur la liste noire de Nvidia en juin 2025.",
+    "whyLabel": "Le contexte",
+    "why": "La sénatrice Elizabeth Warren estime qu'il a menti ; Nvidia promet de renforcer ses contrôles. Le ministre du Commerce Howard Lutnick doit être entendu le 17 décembre.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
+    "links": [
+     {
+      "label": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "lang": "EN"
+     },
+     {
+      "label": "TechCrunch (Warren)",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "Anthropic va entrer dans l'indice Nasdaq-100 le 21 décembre",
+    "summary": "Le Nasdaq a annoncé jeudi que Anthropic (code ANT), cotée depuis novembre, rejoindra son indice des 100 grandes valeurs grâce à une procédure accélérée, la même que celle utilisée pour SpaceX. Son action a gagné 8 % jeudi, à 121,04 dollars.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Plus de 800 milliards de dollars de fonds suivent cet indice : leur entrée au capital peut créer une demande supplémentaire pour l'action.",
+    "image": "",
+    "links": [
+     {
+      "label": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Politique",
+    "title": "Bernie Sanders déclare l'IA « urgence nationale » et réclame une pause",
+    "summary": "Dans un discours au Sénat mercredi, le sénateur Bernie Sanders a estimé que le Congrès laisse se développer sans garde-fous une technologie qui pourrait menacer l'humanité. Il veut une loi qui suspende le développement de l'IA avancée et interdise la « superintelligence ».",
+    "whyLabel": "À savoir",
+    "why": "Il dit y travailler avec des collègues « dans les semaines à venir ». On ignore comment une telle pause serait appliquée.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800",
+    "links": [
+     {
+      "label": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Politique",
+    "title": "La Maison-Blanche fixe des échéances de sécurité aux grands laboratoires d'IA",
+    "summary": "Le groupe de travail de l'administration Trump et les dirigeants du secteur ont fixé des dates pour un accord non contraignant : équipes de sécurité internes et auditeurs externes d'ici le 31 décembre, comités indépendants de contrôle d'ici fin janvier. SpaceX, Google, Meta, Nvidia, OpenAI et Anthropic l'ont signé.",
+    "whyLabel": "Le contexte",
+    "why": "L'accord n'a toujours pas de sanctions claires en cas de non-respect.",
+    "image": "https://img.semafor.com/e241c93d506560439f6da6b04ed34a53607e1ce8-4585x3056.jpg?rect=0,325,4585,2407&w=1200&h=630&q=75&auto=format",
+    "links": [
+     {
+      "label": "Semafor",
+      "url": "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "OpenAI renonce à couper l'accès de Cursor après un nouvel accord avec SpaceX",
+    "summary": "OpenAI avait annoncé couper l'accès de l'outil de programmation Cursor à ses modèles, après son rachat par SpaceX pour environ 60 milliards de dollars. Mercredi, elle a abandonné cette coupure : ses modèles restent disponibles dans l'outil, désormais appelé Grok Build.",
+    "whyLabel": "En bref",
+    "why": "L'accord prévoit aussi de meilleures protections sur l'usage des modèles d'OpenAI. Les conditions financières ne sont pas connues.",
+    "image": "https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2188228027_e26224.jpg?resize=1200,917",
+    "links": [
+     {
+      "label": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Cybersécurité",
+    "title": "DoorDash victime d'une cyberattaque menée avec des outils d'IA",
+    "summary": "DoorDash prévient ses utilisateurs que des pirates ont utilisé des outils d'IA automatisés pour voler des données : noms, e-mails, téléphones et adresses de livraison. L'entreprise a découvert l'attaque en novembre.",
+    "whyLabel": "À savoir",
+    "why": "Mots de passe et données bancaires ne seraient pas concernés, mais l'entreprise met en garde contre le hameçonnage.",
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/03/doordash.jpg",
+    "links": [
+     {
+      "label": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Cybersécurité",
+    "title": "Perplexity raconte comment elle a repoussé une attaque pilotée par une IA",
+    "summary": "Début novembre, un pirate autonome a cherché à s'emparer du compte cloud de Perplexity pour accéder à des modèles d'IA de pointe. L'entreprise a bloqué l'attaque et publié un compte rendu. Au moins deux autres sociétés ont été visées de la même façon.",
+    "whyLabel": "En bref",
+    "why": "Les attaques menées par des IA deviennent un risque concret pour les entreprises.",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801",
+    "links": [
+     {
+      "label": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "Les prix de location des puces d'IA, le signal que les investisseurs surveillent",
+    "summary": "Alors que l'IA inquiète les marchés, les prix de location des puces Nvidia B200 restent stables ou montent : environ 8,9 dollars de l'heure selon l'un des indices, contre 6,4 trois mois plus tôt. Mais la croissance de l'usage de l'IA ralentit.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Tant que les puces se louent cher, l'idée d'une bulle de l'IA qui éclaterait reste moins crédible.",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/01/Screenshot-2025-01-06-at-10.13.37PM.png?resize=1200,588",
+    "links": [
+     {
+      "label": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "Emergent veut que son IA gère les publicités Google des petites entreprises",
+    "summary": "Cette start-up de « vibe coding » (créer des sites en décrivant ce qu'on veut) lance un agent qui crée et optimise des campagnes Google Ads. Elle espère devenir un « système d'exploitation pour petites entreprises ».",
+    "whyLabel": "À savoir",
+    "why": "Des experts craignent que l'automatisation ne gaspille des budgets publicitaires sur des sites de mauvaise qualité.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800",
+    "links": [
+     {
+      "label": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "lang": "EN"
+     }
+    ]
+   }
+  ],
+  "quick": [
+   {
+    "text": "Dew, un nouveau navigateur Mac inspiré d'Arc, intègre des agents IA qui peuvent naviguer à votre place ; gratuit avec 500 crédits d'IA par mois.",
+    "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+    "lang": "EN"
+   },
+   {
+    "text": "Automattic (WordPress) rachète Miles, un outil d'IA qui conçoit des thèmes de sites à partir d'une simple description.",
+    "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+    "lang": "EN"
+   }
+  ],
+  "markets": {
+   "intro": "Vendredi avant l'ouverture, les futures du Nasdaq-100 reculaient d'environ 2,5 % après les informations sur les revenus d'OpenAI. Jeudi, Wall Street avait fini presque stable (S&P 500 : +0,06 %, Nasdaq : +0,34 %) et Tokyo chutait d'environ 2,7 % vendredi.",
+   "indices": [
+    {
+     "name": "Nasdaq Composite",
+     "region": "US",
+     "value": 24773.02,
+     "changePct": 0.34,
+     "session": "2026-12-03"
+    },
+    {
+     "name": "Nasdaq 100",
+     "region": "US",
+     "value": 27610.99,
+     "changePct": 0.89,
+     "session": "2026-12-03"
+    },
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": 7405.98,
+     "changePct": 0.06,
+     "session": "2026-12-03"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": 51156.87,
+     "changePct": -0.2,
+     "session": "2026-12-03"
+    },
+    {
+     "name": "VIX (peur)",
+     "region": "US",
+     "value": 18.46,
+     "changePct": 0.44,
+     "session": "2026-12-03"
+    },
+    {
+     "name": "CAC 40",
+     "region": "Europe",
+     "value": 8365.59,
+     "changePct": 0.08,
+     "session": "2026-12-03"
+    },
+    {
+     "name": "DAX",
+     "region": "Europe",
+     "value": 25812.68,
+     "changePct": 0.04,
+     "session": "2026-12-03"
+    },
+    {
+     "name": "Euro Stoxx 50",
+     "region": "Europe",
+     "value": 6221.01,
+     "changePct": 0.17,
+     "session": "2026-12-03"
+    },
+    {
+     "name": "Nikkei 225",
+     "region": "Asie",
+     "value": 59944.73,
+     "changePct": -2.7,
+     "session": "2026-12-04"
+    },
+    {
+     "name": "Hang Seng",
+     "region": "Asie",
+     "value": 22536.62,
+     "changePct": -0.56,
+     "session": "2026-12-03"
+    }
+   ],
+   "stocks": [
+    {
+     "ticker": "NVDA",
+     "name": "Nvidia",
+     "value": 150.57,
+     "changePct": -0.76,
+     "session": "2026-12-03"
+    },
+    {
+     "ticker": "AAPL",
+     "name": "Apple",
+     "value": 346.85,
+     "changePct": -1.17,
+     "session": "2026-12-03"
+    },
+    {
+     "ticker": "MSFT",
+     "name": "Microsoft",
+     "value": 467.11,
+     "changePct": -1.98,
+     "session": "2026-12-03"
+    },
+    {
+     "ticker": "GOOGL",
+     "name": "Alphabet",
+     "value": 291.71,
+     "changePct": 0.03,
+     "session": "2026-12-03"
+    },
+    {
+     "ticker": "AMZN",
+     "name": "Amazon",
+     "value": 258.78,
+     "changePct": -1.41,
+     "session": "2026-12-03"
+    },
+    {
+     "ticker": "META",
+     "name": "Meta",
+     "value": 627.51,
+     "changePct": -2.91,
+     "session": "2026-12-03"
+    },
+    {
+     "ticker": "TSLA",
+     "name": "Tesla",
+     "value": 424.76,
+     "changePct": 0.04,
+     "session": "2026-12-03"
+    }
+   ],
+   "stories": [
+    {
+     "category": "Nasdaq",
+     "title": "OpenAI inquiète : les futures du Nasdaq-100 chutent d'environ 2,5 % vendredi matin",
+     "summary": "Avant l'ouverture de Wall Street, les contrats à terme du Nasdaq-100 reculaient d'environ 2,5 % et ceux du S&P 500 de 1,2 %, après des informations du Wall Street Journal selon lesquelles OpenAI peine à atteindre ses objectifs de revenus.",
+     "whyLabel": "À savoir",
+     "why": "Ce sont des contrats à terme, pas des clôtures : ils peuvent évoluer d'ici l'ouverture.",
+     "image": "",
+     "links": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "S&P 500",
+     "title": "Jeudi : le S&P 500 gagne 0,06 %, le Dow Jones perd 0,2 %",
+     "summary": "Wall Street a fini sans direction nette jeudi : le S&P 500 a pris 0,06 %, le Nasdaq Composite a progressé de 0,34 % et le Dow Jones a perdu environ 100 points. Nvidia a reculé pendant l'audition de son patron au Sénat.",
+     "whyLabel": "En bref",
+     "why": "Sur la semaine, le S&P 500 gagnait 1,5 % et le Nasdaq environ 2,7 % jusqu'à jeudi.",
+     "image": "",
+     "links": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "Emploi et Fed : les marchés attendent le rapport de novembre et une hausse de taux le 9 décembre",
+     "summary": "Les économistes attendaient environ 86 000 créations d'emplois en novembre et un chômage stable à 4,1 %. Les marchés donnent environ 92 % de chances à une hausse de taux d'un quart de point à la réunion de la Fed du 9 décembre.",
+     "whyLabel": "Le contexte",
+     "why": "Le taux directeur se situe actuellement entre 3,75 % et 4 %.",
+     "image": "",
+     "links": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Anthropic bondit de 8 % avant son entrée au Nasdaq-100",
+     "summary": "L'action Anthropic a gagné 8 % jeudi pour finir à 121,04 dollars, après l'annonce de son entrée dans l'indice Nasdaq-100 le 21 décembre.",
+     "whyLabel": "À savoir",
+     "why": "Les fonds qui suivent l'indice devront acheter l'action, ce qui peut la soutenir.",
+     "image": "",
+     "links": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Europe",
+     "title": "Jeudi : l'Europe termine en légère hausse",
+     "summary": "Les Bourses européennes ont fini en petite hausse jeudi : +0,08 % pour le CAC 40, +0,04 % pour le DAX allemand et +0,17 % pour l'Euro Stoxx 50.",
+     "whyLabel": "En bref",
+     "why": "Une séance calme, avant l'emploi américain et la Fed la semaine prochaine.",
+     "image": "",
+     "links": [
+      {
+       "label": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/quote/%5EFCHI/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Europe"
+    },
+    {
+     "category": "Asie",
+     "title": "Vendredi : Tokyo recule fortement, le Nikkei perd environ 2,7 %",
+     "summary": "La Bourse de Tokyo a nettement baissé vendredi : le Nikkei 225 terminait à 59 944,73 points (-2,7 %), après une baisse de 2,6 % dès le début de séance selon CNBC.",
+     "whyLabel": "À savoir",
+     "why": "La baisse suit le recul des valeurs liées à l'IA et aux puces aux États-Unis.",
+     "image": "",
+     "links": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+       "lang": "EN"
+      },
+      {
+       "label": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/quote/%5EN225/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    }
+   ],
+   "quick": [
+    {
+     "text": "Nvidia a reculé de 0,76 % jeudi pendant l'audition de Jensen Huang au Sénat ; Microsoft (-1,98 %) et Meta (-2,91 %) ont aussi baissé, selon les clôtures du jour.",
+     "url": "https://finance.yahoo.com/quote/NVDA/",
+     "lang": "EN"
+    },
+    {
+     "text": "CoreWeave obtient une baisse du coût d'un prêt de 4,3 milliards de dollars après plus de 10 milliards de dollars de commandes, selon Bloomberg.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/coreweave-cuts-4-3-billion-loan-cost-as-orders-top-10-billion",
+     "lang": "EN"
+    }
+   ]
+  }
+ },
+ {
   "date": "2026-12-03",
   "intro": "Jeudi, une IA qui prédit les crises cardiaques est approuvée par le système de santé britannique, OpenAI ouvre Dots au monde entier et Claude arrive sur l'Apple Watch. Mise à jour du soir : Apple et OpenAI se disputent des secrets industriels, Amazon lance son modèle ouvert Ergo et l'IA scrute la graisse des scanners pour prévenir les maladies.",
   "stories": [
