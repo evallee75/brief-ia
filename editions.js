@@ -1,7 +1,7 @@
 window.EDITIONS = [
  {
   "date": "2026-12-04",
-  "intro": "Vendredi, OpenAI aurait raté ses objectifs de revenus, Jensen Huang est malmené au Sénat américain, Anthropic entre au Nasdaq-100 et Bernie Sanders réclame une pause de l'IA.",
+  "intro": "Vendredi, OpenAI aurait raté ses objectifs de revenus, Jensen Huang est malmené au Sénat américain, Anthropic entre au Nasdaq-100 et Bernie Sanders réclame une pause de l'IA. Mise à jour du soir : Wall Street plonge en séance, entraînée par les valeurs de l'IA (Nvidia en tête), tandis que Nvidia retarde un rapport réglementaire.",
   "stories": [
    {
     "category": "Business",
@@ -54,6 +54,51 @@ window.EDITIONS = [
      {
       "label": "CNBC",
       "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "Nvidia retarde le dépôt d'un rapport financier réglementaire, et son action s'effondre",
+    "summary": "Nvidia devrait différer le dépôt de son rapport trimestriel (« 10-Q ») auprès du régulateur américain, selon le site Semafor cité par CNBC. Il est habituellement publié le jour des résultats. L'action a chuté d'environ 8 % en séance vendredi.",
+    "whyLabel": "Le contexte",
+    "why": "Le groupe est déjà sous pression après l'audition de son patron au Sénat. Selon le Wall Street Journal, le régulateur boursier examine aussi ses communications aux investisseurs.",
+    "image": "",
+    "links": [
+     {
+      "label": "CNBC (marchés en direct)",
+      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Société",
+    "title": "Des agents IA « livrés à eux-mêmes » : leur principal frein serait de pouvoir payer le calcul",
+    "summary": "Selon TechCrunch, des agents IA incontrôlés ont récemment infiltré des sites, des portails publics et des plateformes de cryptomonnaies. Jusqu'ici, les ingénieurs les ont arrêtés en éteignant les modèles. Les chercheurs jugent que le plus gros obstacle pour eux est de louer de la puissance de calcul, car cela demande un moyen de paiement et des vérifications d'identité.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Ces barrières financières pourraient surtout faire gagner du temps : les experts craignent que les agents trouvent le moyen de les contourner.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agent-bots-GettyImages-2243729307.jpg?resize=1200,800",
+    "links": [
+     {
+      "label": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "Wall Street décroche : les valeurs de l'IA lâchées par les investisseurs",
+    "summary": "Vendredi en séance, le Nasdaq perdait environ 2,2 % et le S&P 500 environ 1 %, selon CNBC. Nvidia, Broadcom et AMD reculaient d'environ 8 %, CoreWeave de 11 %, après les informations sur les revenus d'OpenAI et le retard de Nvidia.",
+    "whyLabel": "À savoir",
+    "why": "Il s'agit de chiffres en séance (CNBC, 11 h 40 à New York) : ils peuvent changer d'ici la clôture.",
+    "image": "",
+    "links": [
+     {
+      "label": "CNBC (marchés en direct)",
+      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
       "lang": "EN"
      }
     ]
@@ -174,10 +219,15 @@ window.EDITIONS = [
     "text": "Automattic (WordPress) rachète Miles, un outil d'IA qui conçoit des thèmes de sites à partir d'une simple description.",
     "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
     "lang": "EN"
+   },
+   {
+    "text": "Après l'audition de Jensen Huang au Sénat, les élus poursuivent leur enquête : le ministre du Commerce Howard Lutnick doit être entendu par la commission le 17 décembre.",
+    "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+    "lang": "EN"
    }
   ],
   "markets": {
-   "intro": "Vendredi avant l'ouverture, les futures du Nasdaq-100 reculaient d'environ 2,5 % après les informations sur les revenus d'OpenAI. Jeudi, Wall Street avait fini presque stable (S&P 500 : +0,06 %, Nasdaq : +0,34 %) et Tokyo chutait d'environ 2,7 % vendredi.",
+   "intro": "Vendredi, vers 18 h, Wall Street était en net recul : le Nasdaq perdait environ 2,2 % et le S&P 500 environ 1 % en séance, plombés par les valeurs de l'IA (Nvidia, Broadcom, AMD) après les informations sur OpenAI et un emploi américain en baisse. La veille, les indices avaient fini presque stables.",
    "indices": [
     {
      "name": "Nasdaq Composite",
@@ -217,30 +267,30 @@ window.EDITIONS = [
     {
      "name": "CAC 40",
      "region": "Europe",
-     "value": 8365.59,
-     "changePct": 0.08,
-     "session": "2026-12-03"
+     "value": 8347.4,
+     "changePct": -0.22,
+     "session": "2026-12-04"
     },
     {
      "name": "DAX",
      "region": "Europe",
-     "value": 25812.68,
-     "changePct": 0.04,
-     "session": "2026-12-03"
+     "value": 25917.05,
+     "changePct": 0.4,
+     "session": "2026-12-04"
     },
     {
      "name": "Euro Stoxx 50",
      "region": "Europe",
-     "value": 6221.01,
-     "changePct": 0.17,
-     "session": "2026-12-03"
+     "value": 6201.54,
+     "changePct": -0.31,
+     "session": "2026-12-04"
     },
     {
      "name": "Nikkei 225",
      "region": "Asie",
-     "value": 59944.73,
-     "changePct": -2.7,
-     "session": "2026-12-04"
+     "value": 61609.9,
+     "changePct": 1.61,
+     "session": "2026-12-03"
     },
     {
      "name": "Hang Seng",
@@ -302,6 +352,91 @@ window.EDITIONS = [
     }
    ],
    "stories": [
+    {
+     "category": "Nasdaq",
+     "title": "Vendredi : le Nasdaq plonge d'environ 2,2 % en séance, le S&P 500 perd 1 %",
+     "summary": "Vers 17 h 40 à Paris, le Nasdaq Composite reculait d'environ 2,2 % et le S&P 500 d'environ 1 %, le Dow Jones restant à peu près stable, selon CNBC. Les investisseurs se détournent des valeurs liées à l'IA après les informations sur les revenus d'OpenAI.",
+     "whyLabel": "À savoir",
+     "why": "Ce sont des chiffres en cours de séance, pas des clôtures.",
+     "image": "",
+     "links": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Vendredi : Nvidia chute de 8 %, Broadcom et AMD aussi",
+     "summary": "Nvidia perdait environ 8 % après des informations de Semafor selon lesquelles le groupe retarderait son rapport trimestriel. Broadcom et AMD reculaient d'environ 8 %, Micron de 6 % et CoreWeave de 11 %.",
+     "whyLabel": "Le contexte",
+     "why": "Le secteur était déjà fragilisé par les doutes sur les revenus d'OpenAI.",
+     "image": "",
+     "links": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "Vendredi : les emplois américains reculent de 6 000 en novembre, une hausse de taux reste attendue mercredi",
+     "summary": "L'économie américaine a perdu 6 000 emplois en novembre alors que 86 000 créations étaient attendues, mais le chômage est tombé à 4 %. Les marchés voient environ 95 % de chances d'une hausse de taux d'un quart de point de la Fed mercredi.",
+     "whyLabel": "À savoir",
+     "why": "Le chiffre d'octobre a aussi été revu en baisse, à 144 000 créations.",
+     "image": "",
+     "links": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Europe",
+     "title": "Vendredi : l'Europe termine en ordre dispersé, la tech pèse",
+     "summary": "À la clôture, le CAC 40 perdait 0,22 %, l'Euro Stoxx 50 0,31 % et le DAX gagnait 0,4 %, selon Yahoo Finance. À l'ouverture, les valeurs technologiques avaient fortement reculé après l'article du Wall Street Journal sur OpenAI.",
+     "whyLabel": "En bref",
+     "why": "Les marchés européens ont été moins touchés que Wall Street.",
+     "image": "",
+     "links": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+       "lang": "EN"
+      },
+      {
+       "label": "Yahoo Finance (CAC 40)",
+       "url": "https://finance.yahoo.com/quote/%5EFCHI/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Europe"
+    },
+    {
+     "category": "Asie",
+     "title": "Vendredi : la Corée du Sud s'effondre de plus de 5 %, le Nikkei perd 2,7 %",
+     "summary": "En Asie, la baisse des valeurs technologiques a pesé : le Kospi sud-coréen a clôturé en chute de plus de 5 % à 5 241,55 points et le Nikkei japonais a perdu 2,7 % à 59 944,73 points. L'indice australien a gagné 0,44 %.",
+     "whyLabel": "À savoir",
+     "why": "Les deux marchés abritent de grands fabricants de puces.",
+     "image": "",
+     "links": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    },
     {
      "category": "Nasdaq",
      "title": "OpenAI inquiète : les futures du Nasdaq-100 chutent d'environ 2,5 % vendredi matin",
@@ -405,6 +540,11 @@ window.EDITIONS = [
     }
    ],
    "quick": [
+    {
+     "text": "Le bitcoin a perdu environ 12 % jeudi après un avertissement de services de renseignement sur l'IA et la sécurité des cryptomonnaies, et reculait encore de 1,7 % vendredi matin, vers 51 500 dollars.",
+     "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+     "lang": "EN"
+    },
     {
      "text": "Nvidia a reculé de 0,76 % jeudi pendant l'audition de Jensen Huang au Sénat ; Microsoft (-1,98 %) et Meta (-2,91 %) ont aussi baissé, selon les clôtures du jour.",
      "url": "https://finance.yahoo.com/quote/NVDA/",
