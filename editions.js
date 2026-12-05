@@ -1,7 +1,7 @@
 window.EDITIONS = [
  {
   "date": "2026-12-05",
-  "intro": "Cette semaine, TSMC double la mise en Arizona, la Maison-Blanche fixe une échéance de sécurité aux géants de l'IA, Amazon s'offre la technologie de Decart et Google déploie Gemini 4 Neon dans sa recherche.",
+  "intro": "Cette semaine, TSMC double la mise en Arizona, la Maison-Blanche fixe une échéance de sécurité aux géants de l'IA, Amazon s'offre la technologie de Decart et Google déploie Gemini 4 Neon dans sa recherche. Mise à jour du soir : la Californie garantira un humain face aux chatbots, eBay bannit les jouets IA pour enfants, et OpenAI vise la Bourse en 2027.",
   "stories": [
    {
     "category": "Business",
@@ -44,6 +44,86 @@ window.EDITIONS = [
      {
       "label": "9to5Google",
       "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Régulation",
+    "title": "Californie : dès 2027, le droit d'exiger un conseiller humain face à un chatbot",
+    "summary": "Une loi californienne (AB 1609) entrera en vigueur le 1er janvier 2027. Les entreprises de plus de 500 millions de dollars de chiffre d'affaires devront mettre le client en contact avec un humain sous 15 minutes, ou lui proposer un rendez-vous sous un jour ouvré. Les chatbots devront aussi indiquer qu'ils sont des IA.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "C'est une réponse directe à la frustration face aux services clients automatisés, et un modèle possible pour d'autres États.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg",
+    "links": [
+     {
+      "label": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Société",
+    "title": "eBay interdit la vente de jouets connectés à des chatbots IA pour enfants",
+    "summary": "Après une enquête de NBC News, qui a relevé des réponses inappropriées ou violentes de ces jouets lors de tests, eBay va interdire leur vente dans le monde. La mesure fait suite à des retraits chez Amazon et à des pauses décidées dans les États de New York et de Californie.",
+    "whyLabel": "Le contexte",
+    "why": "La question de la sécurité des enfants face aux IA conversationnelles pousse les plateformes à agir avant les régulateurs.",
+    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261204-ai-toys-mn-1545-67e3e4.jpg",
+    "links": [
+     {
+      "label": "NBC News",
+      "url": "https://nbcnews.com/tech/tech-news/ebay-bans-sale-ai-toys-nbc-news-investigation-rcna612886",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Santé",
+    "title": "Une IA détecte les 13 cancers du rein confirmés lors d'un dépistage au Royaume-Uni",
+    "summary": "Le modèle RADAR, développé à Cambridge, a repéré les 13 cancers du rein confirmés parmi près de 4 000 participants d'un essai de dépistage dans le Yorkshire, à partir de scanners à faible dose. Sa spécificité est de 93,4 %, selon une étude publiée dans Nature Health.",
+    "whyLabel": "À savoir",
+    "why": "Les cancers du rein sont souvent découverts tard : un dépistage assisté par IA pourrait permettre de les trouver plus tôt.",
+    "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44360-026-00223-w/MediaObjects/44360_2026_223_Fig1_HTML.png",
+    "links": [
+     {
+      "label": "Nature Health",
+      "url": "https://www.nature.com/articles/s44360-026-00223-w",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "Selon CBS, un distributeur clé de Nvidia en Asie du Sud-Est est lié à une société d'État chinoise",
+    "summary": "VSTECS, qui distribue les puces Nvidia en Asie du Sud-Est, est en partie détenu par Eternal Asia, contrôlé par Pékin, et a travaillé avec quatre entreprises chinoises sur liste noire, rapporte CBS News. Sa filiale philippine proposait des puces Blackwell en mai.",
+    "whyLabel": "Le contexte",
+    "why": "Les États-Unis cherchent à empêcher les puces d'IA les plus avancées d'arriver en Chine ; ce cas relance le débat sur les contournements.",
+    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/04/0ba192c5-3294-47a1-9a88-6c505a4cffcb/thumbnail/1200x630/1e3a89b2f58832245c6757775848f1ec/gettyimages-2266559253.jpg",
+    "links": [
+     {
+      "label": "CBS News",
+      "url": "https://www.cbsnews.com/news/nvidia-core-partner-part-owned-beijing-links-chinese-military/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "OpenAI en vue de la Bourse : le chiffre d'affaires actualisé devient sa priorité",
+    "summary": "Selon un mémo de Greg Brockman cité par Bloomberg et The Next Web, OpenAI place désormais le « chiffre d'affaires actualisé » devant le nombre d'utilisateurs hebdomadaires, alors qu'elle prépare une introduction en Bourse en 2027. Le Wall Street Journal estime son revenu annuel à environ 50 milliards de dollars, soit près de 20 % sous son plan.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Ce virage montre la pression des investisseurs sur la rentabilité des géants de l'IA.",
+    "image": "",
+    "links": [
+     {
+      "label": "The Next Web",
+      "url": "https://thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo",
+      "lang": "EN"
+     },
+     {
+      "label": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
       "lang": "EN"
      }
     ]
@@ -173,6 +253,11 @@ window.EDITIONS = [
    {
     "text": "DistroKid demande à un tribunal du Delaware de rejeter la plainte d'Universal Music sur des morceaux générés par IA, y voyant une manœuvre contre un concurrent.",
     "url": "https://www.musicbusinessworldwide.com/distrokid-asks-court-to-throw-out-umgs-ai-slop-lawsuit-claiming-universal-filed-it-to-hobble-a-rival/",
+    "lang": "EN"
+   },
+   {
+    "text": "Mistral présente Crashtral, un petit modèle de 1,5 milliard de paramètres spécialisé dans la simulation de crash-tests.",
+    "url": "https://aiweekly.co/alerts/mistral-unveils-crashtral-15b-physics-model-for-crash-tests",
     "lang": "EN"
    }
   ],
