@@ -1,0 +1,440 @@
+{
+  "date": "2026-12-05",
+  "intro": "Cette semaine, TSMC double la mise en Arizona, la Maison-Blanche fixe une échéance de sécurité aux géants de l'IA, Amazon s'offre la technologie de Decart et Google déploie Gemini 4 Neon dans sa recherche.",
+  "stories": [
+    {
+      "category": "Business",
+      "title": "TSMC lance une cinquième usine en Arizona et promet 100 milliards de dollars de plus",
+      "summary": "Le géant taïwanais des puces TSMC a posé la première pierre d'une cinquième usine en Arizona. Il s'engage à investir 100 milliards de dollars supplémentaires, ce qui porte son investissement total aux États-Unis à 365 milliards de dollars sur six ans.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "TSMC fabrique les puces des grands acteurs de l'IA : produire davantage sur le sol américain réduit la dépendance vis-à-vis de Taïwan.",
+      "image": "",
+      "links": [
+        {
+          "label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Politique",
+      "title": "La Maison-Blanche donne jusqu'au 31 décembre aux grands labos d'IA pour créer une équipe de sécurité et recruter un auditeur externe",
+      "summary": "Selon Semafor, le groupe de travail de la Maison-Blanche sur l'IA a fixé une première échéance aux six signataires (SpaceX, Google, Meta, Nvidia, OpenAI et Anthropic). Chacun doit monter une équipe de sécurité interne et faire appel à un auditeur indépendant d'ici le 31 décembre 2026.",
+      "whyLabel": "Le contexte",
+      "why": "C'est l'un des premiers contrôles concrets imposés aux géants de l'IA aux États-Unis.",
+      "image": "https://img.semafor.com/e241c93d506560439f6da6b04ed34a53607e1ce8-4585x3056.jpg?rect=0,325,4585,2407&w=1200&h=630&q=75&auto=format",
+      "links": [
+        {
+          "label": "Semafor",
+          "url": "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Produits",
+      "title": "Google ouvre Gemini 4 Neon dans le « Mode IA » de sa recherche",
+      "summary": "Google rend Gemini 4 Neon sélectionnable dans le Mode IA de la recherche Google, pour les abonnés AI Pro et AI Ultra dans le monde entier.",
+      "whyLabel": "En bref",
+      "why": "Les abonnés payants peuvent désormais choisir ce modèle directement dans la recherche.",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/gemini-4-neon-ai-mode.png?resize=1200,628",
+      "links": [
+        {
+          "label": "9to5Google",
+          "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Business",
+      "title": "Amazon rachète la technologie de Decart pour optimiser ses puces d'IA, pour environ 7,5 milliards de dollars selon Bloomberg",
+      "summary": "Amazon a convenu d'acquérir les logiciels d'optimisation de puces d'IA de la start-up Decart et d'embaucher ses fondateurs. L'opération est valorisée autour de 7,5 milliards de dollars d'après Bloomberg, cité par GeekWire.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "Faire tourner l'IA plus efficacement sur ses propres puces est un enjeu majeur pour Amazon face à Nvidia.",
+      "image": "",
+      "links": [
+        {
+          "label": "GeekWire",
+          "url": "https://www.geekwire.com/2026/amazon-is-buying-decarts-ai-chip-software-for-a-reported-7-5b-and-bringing-its-founders-aboard/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Société",
+      "title": "Un chercheur affirme qu'un travail d'OpenAI contient la solution d'un grand problème d'informatique, sans que l'entreprise s'en soit aperçue",
+      "summary": "Selon New Scientist, les chercheurs Or Zamir et Ryan Williams estiment qu'un document publié par OpenAI contient la preuve d'une limite longtemps recherchée pour un problème classique d'informatique. OpenAI a aussi mis en ligne, la veille, plusieurs textes de mathématiques annonçant la réfutation d'une conjecture sur les sphères en 4 dimensions.",
+      "whyLabel": "À savoir",
+      "why": "Ces résultats restent à vérifier par la communauté scientifique.",
+      "image": "",
+      "links": [
+        {
+          "label": "New Scientist",
+          "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+          "lang": "EN"
+        },
+        {
+          "label": "GitHub OpenAI",
+          "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Justice",
+      "title": "Au Canada, la plainte de médias contre OpenAI pour violation du droit d'auteur peut continuer",
+      "summary": "La Cour d'appel de l'Ontario a rejeté l'appel d'OpenAI, qui contestait la compétence des tribunaux canadiens. Le procès intenté par des éditeurs de presse canadiens peut donc se poursuivre au Canada.",
+      "whyLabel": "Le contexte",
+      "why": "Plusieurs procès similaires visent les entreprises d'IA, accusées d'avoir entraîné leurs modèles sur des articles sans autorisation.",
+      "image": "https://www.insauga.com/wp-content/uploads/2026/11/17733f9a168049426ff9eeae8aa082927416a22d7b773ca0c7cdc0af80c99807-1200x675.jpg",
+      "links": [
+        {
+          "label": "Insauga",
+          "url": "https://www.insauga.com/court-allows-news-publishers-copyright-lawsuit-against-openai-to-go-ahead/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Politique",
+      "title": "Jensen Huang ne retrouvera pas son habilitation nucléaire, selon le ministre de l'Énergie",
+      "summary": "Le secrétaire à l'Énergie Chris Wright a déclaré que l'habilitation de niveau Q de Jensen Huang a été révoquée lorsqu'il a démissionné de Nvidia et qu'elle ne sera pas rétablie.",
+      "whyLabel": "À savoir",
+      "why": "L'affaire s'ajoute à la pression politique qui pèse sur le patron de Nvidia cette semaine.",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/04/5476734f-017c-4565-a930-5f7b679430cd/thumbnail/1200x630g2/4f39935d8dd7d0b1bc4d461f5a9d7cca/gettyimages-2308080376.jpg",
+      "links": [
+        {
+          "label": "CBS News",
+          "url": "https://www.cbsnews.com/news/jensen-huang-nvidia-security-clearance-resignation/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Business",
+      "title": "Tencent et Alibaba négocieraient d'investir dans DeepSeek, valorisée 20 milliards de dollars ou plus",
+      "summary": "Selon The Information, les deux géants chinois du numérique discutent d'une entrée au capital de la start-up d'IA DeepSeek, pour une valorisation d'au moins 20 milliards de dollars.",
+      "whyLabel": "En bref",
+      "why": "Information non confirmée officiellement : il s'agit de discussions rapportées par la presse.",
+      "image": "https://tii.imgix.net/production/articles/16971/8094714b-6d8a-4b40-95e8-5dced6570cbc.png?fm=jpg&auto=compress&w=1200&frame=0",
+      "links": [
+        {
+          "label": "The Information",
+          "url": "https://www.theinformation.com/articles/tencent-alibaba-talks-invest-deepseek-20-billion-plus-valuation",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Business",
+      "title": "Samsung serait près de racheter Modexus, spécialiste du refroidissement de centres de données, pour environ 15 milliards de dollars",
+      "summary": "D'après Bloomberg, Samsung est en discussions avancées pour acheter Modexus Solutions, un fabricant de systèmes de refroidissement pour centres de données, pour environ 15 milliards de dollars en numéraire.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "Les centres de données d'IA chauffent énormément : le refroidissement est devenu un marché stratégique.",
+      "image": "",
+      "links": [
+        {
+          "label": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Politique",
+      "title": "OpenAI propose ChatGPT Enterprise aux administrations californiennes à prix réduit",
+      "summary": "OpenAI offre aux agences publiques éligibles de Californie ChatGPT Enterprise sans frais de plateforme, avec 50 % de réduction sur l'usage facturé à la consommation jusqu'en 2028.",
+      "whyLabel": "En bref",
+      "why": "L'IA entre peu à peu dans les services publics, avec des offres commerciales très agressives.",
+      "image": "",
+      "links": [
+        {
+          "label": "Unite.AI",
+          "url": "https://www.unite.ai/openai-announces-chatgpt-enterprise-discounts-for-california-agencies/",
+          "lang": "EN"
+        }
+      ]
+    }
+  ],
+  "quick": [
+    {
+      "text": "Chrome cessera de faire confiance à certaines clés de certificats (ECDSA P-256) le 15 mars 2027, dans le cadre de la préparation aux ordinateurs quantiques.",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "lang": "EN"
+    },
+    {
+      "text": "La Corée du Sud ouvre un marché public d'agents IA, conçu par un consortium mené par Kakao, avec un agent dédié au voyage.",
+      "url": "https://en.sedaily.com/business/2026/12/04/korea-launches-ai-agent-marketplace-with-travel-assistant",
+      "lang": "EN"
+    },
+    {
+      "text": "DistroKid demande à un tribunal du Delaware de rejeter la plainte d'Universal Music sur des morceaux générés par IA, y voyant une manœuvre contre un concurrent.",
+      "url": "https://www.musicbusinessworldwide.com/distrokid-asks-court-to-throw-out-umgs-ai-slop-lawsuit-claiming-universal-filed-it-to-hobble-a-rival/",
+      "lang": "EN"
+    }
+  ],
+  "markets": {
+    "intro": "Vendredi, Wall Street a clôturé en nette baisse : le Nasdaq a perdu 2,37 % et le S&P 500 1,47 %, entraînés par Nvidia et les valeurs de l'IA après les craintes sur les revenus d'OpenAI, alors que la plupart des autres actions américaines progressaient.",
+    "indices": [
+      {
+        "name": "Nasdaq Composite",
+        "region": "US",
+        "value": 24186.78,
+        "changePct": -2.37,
+        "session": "2026-12-04"
+      },
+      {
+        "name": "Nasdaq 100",
+        "region": "US",
+        "value": 26895.39,
+        "changePct": -2.59,
+        "session": "2026-12-04"
+      },
+      {
+        "name": "S&P 500",
+        "region": "US",
+        "value": 7297.07,
+        "changePct": -1.47,
+        "session": "2026-12-04"
+      },
+      {
+        "name": "Dow Jones",
+        "region": "US",
+        "value": 50760.79,
+        "changePct": -0.77,
+        "session": "2026-12-04"
+      },
+      {
+        "name": "VIX (peur)",
+        "region": "US",
+        "value": 21.67,
+        "changePct": 17.39,
+        "session": "2026-12-04"
+      },
+      {
+        "name": "CAC 40",
+        "region": "Europe",
+        "value": 8347.4,
+        "changePct": -0.22,
+        "session": "2026-12-04"
+      },
+      {
+        "name": "DAX",
+        "region": "Europe",
+        "value": 25917.05,
+        "changePct": 0.4,
+        "session": "2026-12-04"
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "region": "Europe",
+        "value": 6201.54,
+        "changePct": -0.31,
+        "session": "2026-12-04"
+      },
+      {
+        "name": "Nikkei 225",
+        "region": "Asie",
+        "value": 59944.73,
+        "changePct": -2.7,
+        "session": "2026-12-04"
+      },
+      {
+        "name": "Hang Seng",
+        "region": "Asie",
+        "value": 22272.52,
+        "changePct": -1.17,
+        "session": "2026-12-04"
+      }
+    ],
+    "stocks": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "value": 138.81,
+        "changePct": -7.81,
+        "session": "2026-12-04"
+      },
+      {
+        "ticker": "AAPL",
+        "name": "Apple",
+        "value": 345.87,
+        "changePct": -0.28,
+        "session": "2026-12-04"
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "value": 450.0,
+        "changePct": -3.66,
+        "session": "2026-12-04"
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "value": 285.39,
+        "changePct": -2.17,
+        "session": "2026-12-04"
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "value": 254.52,
+        "changePct": -1.65,
+        "session": "2026-12-04"
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "value": 625.7,
+        "changePct": -0.29,
+        "session": "2026-12-04"
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla",
+        "value": 410.65,
+        "changePct": -3.32,
+        "session": "2026-12-04"
+      }
+    ],
+    "stories": [
+      {
+        "category": "Tech US",
+        "title": "Vendredi : Nasdaq -2,37 %, S&P 500 -1,47 % : l'IA fait plonger Wall Street",
+        "summary": "À la clôture, le Nasdaq Composite a perdu 2,37 % à 24 186,78 points, le S&P 500 1,47 % à 7 297,07 et le Dow Jones 0,77 % (chiffres Yahoo Finance). Les valeurs de l'IA ont tiré le marché vers le bas, après des informations selon lesquelles OpenAI rate ses objectifs de revenus, et des doutes sur la rentabilité des dépenses dans l'IA.",
+        "whyLabel": "Pourquoi c'est important",
+        "why": "La majorité des actions américaines ont pourtant progressé : la baisse est surtout venue des valeurs de l'IA.",
+        "image": "https://newsimg.koreatimes.co.kr/2026/12/05/2eb504f0-886e-41e2-9ae9-cf04179ef636.jpg",
+        "links": [
+          {
+            "label": "Korea Times (AP)",
+            "url": "https://www.koreatimes.co.kr/world/20261205/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-majority-of-us-stocks-rise",
+            "lang": "EN"
+          },
+          {
+            "label": "HuffPost (AP)",
+            "url": "https://www.huffpost.com/entry/financial-markets-nvidia_n_6b12daa9e4b0113c43a9bf64",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Tech US",
+        "title": "Nvidia lâche environ 8 %, CoreWeave, AMD et Broadcom aussi",
+        "summary": "Nvidia a terminé en baisse de 7,81 % (Yahoo Finance). En séance, CoreWeave perdait environ 11,8 %, AMD 8 % et Broadcom 7,8 %. À l'inverse, Ulta Beauty gagnait 5,2 % et Kroger 3,1 % après de bons résultats.",
+        "whyLabel": "En bref",
+        "why": "Les valeurs hors technologie ont mieux résisté que celles de l'IA.",
+        "image": "",
+        "links": [
+          {
+            "label": "Korea Times (AP)",
+            "url": "https://www.koreatimes.co.kr/world/20261205/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-majority-of-us-stocks-rise",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Macro / Fed",
+        "title": "Un emploi américain en recul de 6 000 postes, mais une hausse de taux de la Fed reste attendue",
+        "summary": "L'économie américaine a perdu 6 000 emplois en novembre, alors que les analystes en attendaient 90 000 de plus. Le rendement des obligations à 10 ans est passé de 5,07 % à 5,01 %. Les investisseurs ont réduit leurs paris sur une hausse de taux exceptionnellement forte, mais une hausse ordinaire est toujours attendue à la réunion de la semaine prochaine.",
+        "whyLabel": "Le contexte",
+        "why": "Un chiffre faible apaise les craintes sur les taux, mais inquiète sur la santé de l'économie.",
+        "image": "",
+        "links": [
+          {
+            "label": "Korea Times (AP)",
+            "url": "https://www.koreatimes.co.kr/world/20261205/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-majority-of-us-stocks-rise",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Europe",
+        "title": "Vendredi : la Bourse de Paris recule un peu, Francfort progresse",
+        "summary": "À la clôture, le CAC 40 perdait 0,22 %, l'Euro Stoxx 50 0,31 % et le DAX allemand gagnait 0,4 % (Yahoo Finance).",
+        "whyLabel": "En bref",
+        "why": "L'Europe a été bien moins touchée que Wall Street.",
+        "image": "",
+        "links": [
+          {
+            "label": "Yahoo Finance (CAC 40)",
+            "url": "https://finance.yahoo.com/quote/%5EFCHI/",
+            "lang": "EN"
+          }
+        ],
+        "region": "Europe"
+      },
+      {
+        "category": "Europe",
+        "title": "Londres : le FTSE 100 gagne 0,5 %",
+        "summary": "Selon l'agence AP, la Bourse de Londres a progressé d'environ 0,5 % vendredi, à contre-courant de la tech.",
+        "whyLabel": "À savoir",
+        "why": "Le FTSE compte peu de grandes valeurs technologiques.",
+        "image": "",
+        "links": [
+          {
+            "label": "Korea Times (AP)",
+            "url": "https://www.koreatimes.co.kr/world/20261205/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-majority-of-us-stocks-rise",
+            "lang": "EN"
+          }
+        ],
+        "region": "Europe"
+      },
+      {
+        "category": "Asie",
+        "title": "Vendredi : le Kospi sud-coréen chute de 5 %, le Nikkei perd 2,7 %",
+        "summary": "Les valeurs de puces ont pesé en Asie : le Kospi a reculé d'environ 5 % et le Nikkei 225 de 2,7 %, à 59 944,73 points. Le Hang Seng de Hong Kong a cédé 1,17 % (Yahoo Finance).",
+        "whyLabel": "À savoir",
+        "why": "Corée du Sud et Japon abritent de grands fabricants de puces.",
+        "image": "",
+        "links": [
+          {
+            "label": "Korea Times (AP)",
+            "url": "https://www.koreatimes.co.kr/world/20261205/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-majority-of-us-stocks-rise",
+            "lang": "EN"
+          },
+          {
+            "label": "Yahoo Finance (Nikkei)",
+            "url": "https://finance.yahoo.com/quote/%5EN225/",
+            "lang": "EN"
+          }
+        ],
+        "region": "Asie"
+      },
+      {
+        "category": "Asie",
+        "title": "SoftBank passe de +15 % à -7 % dans la journée à Tokyo",
+        "summary": "Selon l'AP, l'action du groupe japonais SoftBank a connu un énorme revirement vendredi : en hausse de 15 % à un moment, elle a terminé en baisse de 7 %.",
+        "whyLabel": "En bref",
+        "why": "SoftBank est très exposé à l'IA, ce qui explique ces fortes secousses.",
+        "image": "",
+        "links": [
+          {
+            "label": "Korea Times (AP)",
+            "url": "https://www.koreatimes.co.kr/world/20261205/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-majority-of-us-stocks-rise",
+            "lang": "EN"
+          }
+        ],
+        "region": "Asie"
+      }
+    ],
+    "quick": [
+      {
+        "text": "Anthropic a perdu environ 1 % en séance vendredi, après avoir brièvement atteint son plus haut niveau depuis ses débuts en Bourse le mois dernier.",
+        "url": "https://www.koreatimes.co.kr/world/20261205/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-majority-of-us-stocks-rise",
+        "lang": "EN"
+      },
+      {
+        "text": "Le pétrole Brent a reculé de 1,4 % à 91,63 dollars le baril vendredi.",
+        "url": "https://www.koreatimes.co.kr/world/20261205/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-majority-of-us-stocks-rise",
+        "lang": "EN"
+      }
+    ]
+  }
+}
