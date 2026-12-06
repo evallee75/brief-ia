@@ -1,5 +1,379 @@
 window.EDITIONS = [
  {
+  "date": "2026-12-06",
+  "intro": "Ce dimanche : l'alerte d'un investisseur d'Anthropic sur les risques de l'IA, une découverte de failles de chiffrement annoncée par Anthropic et OpenAI, le bras de fer d'Anthropic avec le Parlement britannique et des courses par IA chez Walmart.",
+  "stories": [
+   {
+    "category": "Sécurité",
+    "title": "Un milliardaire investisseur d'Anthropic alerte la BBC : l'IA pourrait mener à « l'extinction humaine » d'ici quelques années",
+    "summary": "Jaan Tallinn, cofondateur de Skype, investisseur dans Anthropic et cofondateur d'un centre de l'université de Cambridge consacré aux risques existentiels, a déclaré à la BBC qu'un échec du contrôle de l'IA pourrait conduire à « l'extinction humaine » dans les prochaines années. Il réclame un moratoire sur l'entraînement de nouveaux modèles.",
+    "whyLabel": "À savoir",
+    "why": "Selon lui, les gouvernements ont pris conscience des risques mais restent « nulle part » dans leur réponse. C'est un avis personnel, pas un consensus scientifique.",
+    "image": "https://www.rte.ie/images/00254c63-1600.jpg",
+    "links": [
+     {
+      "label": "RTÉ (PA)",
+      "url": "https://www.rte.ie/news/2026/1205/1601825-ai-human-extinction/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Sécurité",
+    "title": "Anthropic et OpenAI annoncent que leurs IA ont repéré des failles dans les mathématiques de certains chiffrements d'internet",
+    "summary": "Dans un communiqué commun daté du 5 décembre, les deux entreprises expliquent que des chercheurs testant des modèles non publiés ont trouvé, chacun de leur côté, d'anciennes faiblesses dans les mathématiques de certains systèmes de cryptographie. Elles disent que cela n'affecte pas les nouvelles normes « post-quantiques » du NIST et ne présente pas de menace immédiate pour le public.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Elles ont prévenu le gouvernement américain, gardent leurs méthodes secrètes et accélèrent la migration de leurs propres systèmes d'ici le premier semestre 2027.",
+    "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+    "links": [
+     {
+      "label": "Anthropic",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Régulation",
+    "title": "Anthropic refuse de remettre au Parlement britannique une version non censurée d'un rapport de sécurité de METR",
+    "summary": "Dans une lettre du 4 décembre, Anthropic invoque des informations commercialement sensibles qui pourraient aider ses concurrents. L'entreprise reconnaît globalement la conclusion de METR : ses modèles progressent environ deux fois plus vite qu'avant sur des tâches bien définies.",
+    "whyLabel": "Le contexte",
+    "why": "Le président de la commission parlementaire, Liam Byrne, juge que le secret commercial ne devrait pas passer avant la sécurité publique et y voit la preuve qu'une loi sur la sécurité de l'IA est nécessaire.",
+    "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
+    "links": [
+     {
+      "label": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "Walmart laisse des assistants IA faire vos courses, avec un plafond de 50, 100 ou 200 dollars",
+    "summary": "Les clients peuvent autoriser un assistant IA à acheter pour eux via des « profils d'agent » : soit en validant chaque achat, soit en fixant une limite de 50, 100 ou 200 dollars. Les agents n'ont pas accès aux données de la carte bancaire. Le premier service, lancé le 24 novembre, passe par l'assistant Muse de Meta ; Walmart travaille aussi avec ChatGPT et Gemini.",
+    "whyLabel": "En bref",
+    "why": "Le patron de Walmart, John Furner, a évoqué ces projets lors d'une conférence d'investisseurs le 1er décembre.",
+    "image": "https://s.yimg.com/lo/mysterio/api/2a0fdbf95954a02f23eab39739cabf2672eed5db6f39ec2c9f7f3163c89e66f8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2Fb0e72655f90fdd2d406e9d674f2891a7.jpg",
+    "links": [
+     {
+      "label": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/walmart-lets-ai-agents-spend-160700278.html",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "Google : l'outil de programmation Antigravity revendique 5 millions d'utilisateurs par semaine",
+    "summary": "Varun Mohan, de Google DeepMind, a annoncé le 5 décembre ce chiffre pour Antigravity, l'outil d'aide à la programmation de Google fonctionnant avec Gemini, et une remise à zéro des quotas d'utilisation de Gemini pour tous.",
+    "whyLabel": "À savoir",
+    "why": "Des abonnés payants disent que leurs quotas hebdomadaires avaient été réduits d'environ 40 % le 1er décembre. Google n'a pas précisé comment il compte ses utilisateurs.",
+    "image": "https://startupfortune.com/wp-content/uploads/2026/12/google-antigravity-varun-mohan.jpg",
+    "links": [
+     {
+      "label": "Startup Fortune",
+      "url": "https://startupfortune.com/google-says-antigravity-has-5-million-weekly-users-and-resets-gemini-quotas/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Éducation",
+    "title": "La Corée du Sud veut offrir des abonnements d'IA générative aux étudiants dès mars 2027",
+    "summary": "Le ministère de l'Éducation prévoit environ 20 milliards de wons (15,2 millions de dollars) pour financer ces abonnements pour les étudiants des universités participantes. Les coûts seront partagés avec les universités, les plus petites recevant davantage d'aide.",
+    "whyLabel": "En bref",
+    "why": "167 universités se sont dit intéressées, mais les contrats restent à négocier début 2027 et aucun fournisseur d'IA n'est encore nommé.",
+    "image": "https://images.unsplash.com/photo-1741699427799-3fbb70fce948?ixid=M3wxMTAzNjk5fDB8MXxzZWFyY2h8N3x8dW5pdmVyc2l0eSUyMHN0dWRlbnRzJTIwbGFwdG9wcyUyMGxpYnJhcnklMjBzdHVkeXxlbnwxfDB8fHwxNzk2NTU5OTI2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max&w=1600&q=80&fm=webp&fit=max",
+    "links": [
+     {
+      "label": "Chip Dispatch",
+      "url": "https://chipdispatch.com/articles/south-korea-sets-20-billion-won-student-ai-program",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Recherche",
+    "title": "Google DeepMind publie 27 939 articles scientifiques traduits en preuves informatiques par Gemini 4",
+    "summary": "Gemini 4 a produit seul, sans relecture humaine enregistrée, des versions formelles (en langage Lean 4) de 27 939 articles de recherche. Environ 4 % d'entre eux (1 109) comportent une section « résultats réfutés ».",
+    "whyLabel": "À savoir",
+    "why": "DeepMind précise que ces notes ne doivent pas être lues comme des erreurs avérées dans les articles d'origine, et une preuve qui passe ne garantit pas que la traduction soit fidèle.",
+    "image": "https://i10x.ai/news/wp-content/uploads/2026/12/deepmind-formal-papers-title.webp",
+    "links": [
+     {
+      "label": "i10x",
+      "url": "https://i10x.ai/news/deepmind-formal-papers-lean-4-gemini-4-27939-papers-refuted-results",
+      "lang": "EN"
+     }
+    ]
+   }
+  ],
+  "quick": [
+   {
+    "text": "Micro1, qui emploie médecins, avocats et ingénieurs pour améliorer les modèles d'IA, lève 100 millions de dollars et est valorisée 4,1 milliards (contre 500 millions en septembre 2025).",
+    "url": "https://wisevoter.com/world/us/2026/12/05/micro1-4-1-billion-valuation-series-b",
+    "lang": "EN"
+   },
+   {
+    "text": "Le chinois Moore Threads annonce avoir livré un cluster de 20 000 puces MTT S5000, sa plus grosse livraison, destiné surtout à l'entraînement de grands modèles.",
+    "url": "https://www.kucoin.com/news/flash/moore-threads-completes-20-000-gpu-cluster-delivery-for-ai-training",
+    "lang": "EN"
+   }
+  ],
+  "markets": {
+   "intro": "Les marchés sont fermés ce dimanche. Vendredi, Wall Street a nettement reculé (Nasdaq -2,37 %, S&P 500 -1,47 %) sous l'effet des valeurs de l'IA, pendant qu'une grande partie du reste de la cote progressait. La semaine s'annonce marquée par la réunion de la Fed, où une hausse de taux est attendue.",
+   "indices": [
+    {
+     "name": "Nasdaq Composite",
+     "region": "US",
+     "value": 24186.78,
+     "changePct": -2.37,
+     "session": "2026-12-04"
+    },
+    {
+     "name": "Nasdaq 100",
+     "region": "US",
+     "value": 26895.39,
+     "changePct": -2.59,
+     "session": "2026-12-04"
+    },
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": 7297.07,
+     "changePct": -1.47,
+     "session": "2026-12-04"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": 50760.79,
+     "changePct": -0.77,
+     "session": "2026-12-04"
+    },
+    {
+     "name": "VIX (peur)",
+     "region": "US",
+     "value": 21.67,
+     "changePct": 17.39,
+     "session": "2026-12-04"
+    },
+    {
+     "name": "CAC 40",
+     "region": "Europe",
+     "value": 8347.4,
+     "changePct": -0.22,
+     "session": "2026-12-04"
+    },
+    {
+     "name": "DAX",
+     "region": "Europe",
+     "value": 25917.05,
+     "changePct": 0.4,
+     "session": "2026-12-04"
+    },
+    {
+     "name": "Euro Stoxx 50",
+     "region": "Europe",
+     "value": 6201.54,
+     "changePct": -0.31,
+     "session": "2026-12-04"
+    },
+    {
+     "name": "Nikkei 225",
+     "region": "Asie",
+     "value": 59944.73,
+     "changePct": -2.7,
+     "session": "2026-12-04"
+    },
+    {
+     "name": "Hang Seng",
+     "region": "Asie",
+     "value": 22272.52,
+     "changePct": -1.17,
+     "session": "2026-12-04"
+    }
+   ],
+   "stocks": [
+    {
+     "ticker": "NVDA",
+     "name": "Nvidia",
+     "value": 138.81,
+     "changePct": -7.81,
+     "session": "2026-12-04"
+    },
+    {
+     "ticker": "AAPL",
+     "name": "Apple",
+     "value": 345.87,
+     "changePct": -0.28,
+     "session": "2026-12-04"
+    },
+    {
+     "ticker": "MSFT",
+     "name": "Microsoft",
+     "value": 450.0,
+     "changePct": -3.66,
+     "session": "2026-12-04"
+    },
+    {
+     "ticker": "GOOGL",
+     "name": "Alphabet",
+     "value": 285.39,
+     "changePct": -2.17,
+     "session": "2026-12-04"
+    },
+    {
+     "ticker": "AMZN",
+     "name": "Amazon",
+     "value": 254.52,
+     "changePct": -1.65,
+     "session": "2026-12-04"
+    },
+    {
+     "ticker": "META",
+     "name": "Meta",
+     "value": 625.7,
+     "changePct": -0.29,
+     "session": "2026-12-04"
+    },
+    {
+     "ticker": "TSLA",
+     "name": "Tesla",
+     "value": 410.65,
+     "changePct": -3.32,
+     "session": "2026-12-04"
+    }
+   ],
+   "stories": [
+    {
+     "category": "Tech US",
+     "title": "Vendredi : Nvidia retarde le dépôt de ses comptes trimestriels et retire d'anciennes validations de contrôle interne",
+     "summary": "Le 4 décembre, Nvidia a indiqué qu'il lui faudrait du temps pour déposer son rapport du troisième trimestre. Le 3 décembre, le groupe avait retiré trois validations passées de ses contrôles internes, dont celle du cabinet PwC, qu'il ne faut plus considérer comme fiables. Une enquête du conseil d'administration, ouverte le 8 novembre, examine d'éventuelles violations des contrôles à l'exportation sur des livraisons vers Taïwan ; aucune violation n'a été constatée à ce stade.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "L'action a clôturé à 138,81 $ vendredi (-7,81 %) et reculait encore après le dépôt, selon 247WallSt. Sa valeur est à peine au-dessus de celle de Microsoft.",
+     "image": "https://247wallst.com/wp-content/uploads/2026/08/shutterstock_2648988839.jpg",
+     "links": [
+      {
+       "label": "24/7 Wall St.",
+       "url": "https://247wallst.com/investing/2026/12/05/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-should-no-longer-be-relied-upon/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "Dimanche : une Fed attendue en hausse de taux cette semaine, malgré 6 000 emplois détruits en novembre",
+     "summary": "Les employeurs américains ont supprimé 6 000 postes nets en novembre, alors que les économistes en attendaient 90 000 de plus. La Réserve fédérale est malgré tout largement attendue en hausse de taux à sa réunion de la semaine, et les investisseurs ont réduit la petite probabilité d'une hausse plus forte que d'habitude. Le rendement des obligations américaines à 10 ans a reculé à 5,01 %.",
+     "whyLabel": "Le contexte",
+     "why": "Le pétrole Brent a baissé de 1,4 % à 91,63 $ le baril. Les consommateurs américains attendent 3,5 % d'inflation sur 12 mois, contre 3,7 % un mois plus tôt.",
+     "image": "https://newsimg.koreatimes.co.kr/2026/12/05/2eb504f0-886e-41e2-9ae9-cf04179ef636.jpg",
+     "links": [
+      {
+       "label": "Korea Times (AP)",
+       "url": "https://www.koreatimes.co.kr/world/20261205/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-majority-of-us-stocks-rise",
+       "lang": "EN"
+      },
+      {
+       "label": "MPA Magazine",
+       "url": "https://www.mpamag.com/us/mortgage-industry/industry-trends/fed-rate-hike-still-on-despite-novembers-job-loss/599959",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "S&P 500",
+     "title": "Vendredi : malgré la chute des valeurs de l'IA, la majorité des actions américaines ont progressé",
+     "summary": "Ulta Beauty a gagné 5,2 % après des résultats et des prévisions annuelles relevées, et Kroger 3,1 % pour la même raison. Les constructeurs de maisons Lennar (+1,4 %) et D.R. Horton (+1,9 %) ont aussi progressé, selon l'AP en séance.",
+     "whyLabel": "En bref",
+     "why": "Le S&P 500 a perdu 1,47 % à la clôture, mais le recul est venu surtout de l'IA : CoreWeave -11,8 %, AMD -8 % et Broadcom -7,8 % en séance.",
+     "image": "https://newsimg.koreatimes.co.kr/2026/12/05/2eb504f0-886e-41e2-9ae9-cf04179ef636.jpg",
+     "links": [
+      {
+       "label": "Korea Times (AP)",
+       "url": "https://www.koreatimes.co.kr/world/20261205/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-majority-of-us-stocks-rise",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Europe",
+     "title": "Vendredi : l'Europe résiste mieux que l'Asie et Wall Street",
+     "summary": "À la clôture vendredi, le DAX gagnait 0,4 % à 25 917 points et le CAC 40 perdait 0,22 % à 8 347 points (Yahoo Finance). À Londres, le FTSE 100 progressait de 0,5 %.",
+     "whyLabel": "À savoir",
+     "why": "Les indices européens ont globalement fait mieux que l'Asie, très touchée par le recul des valeurs liées à l'IA.",
+     "image": "https://newsimg.koreatimes.co.kr/2026/12/05/2eb504f0-886e-41e2-9ae9-cf04179ef636.jpg",
+     "links": [
+      {
+       "label": "Korea Times (AP)",
+       "url": "https://www.koreatimes.co.kr/world/20261205/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-majority-of-us-stocks-rise",
+       "lang": "EN"
+      },
+      {
+       "label": "Yahoo Finance (CAC 40)",
+       "url": "https://finance.yahoo.com/quote/%5EFCHI/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Europe"
+    },
+    {
+     "category": "Asie",
+     "title": "Vendredi : le Kospi sud-coréen chute de 5 %, le Nikkei perd 2,7 %",
+     "summary": "Selon l'AP, la Bourse de Séoul a reculé d'environ 5 %, parmi les plus fortes baisses d'Asie, et celle de Tokyo de 2,7 %. Le Hang Seng a perdu 1,17 % (Yahoo Finance).",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Le repli est lié aux craintes autour de l'IA, après des informations selon lesquelles OpenAI prend du retard sur ses objectifs de revenus.",
+     "image": "https://newsimg.koreatimes.co.kr/2026/12/05/2eb504f0-886e-41e2-9ae9-cf04179ef636.jpg",
+     "links": [
+      {
+       "label": "Korea Times (AP)",
+       "url": "https://www.koreatimes.co.kr/world/20261205/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-majority-of-us-stocks-rise",
+       "lang": "EN"
+      },
+      {
+       "label": "Yahoo Finance (Nikkei)",
+       "url": "https://finance.yahoo.com/quote/%5EN225/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    },
+    {
+     "category": "Asie",
+     "title": "Vendredi : SoftBank passe de +15 % à -7 % en une séance à Tokyo",
+     "summary": "Le groupe japonais SoftBank gagnait 15 % en début de séance, puis a fini en baisse de 7 %, après un article du Wall Street Journal affirmant qu'OpenAI est en retard sur ses objectifs de revenus du quatrième trimestre.",
+     "whyLabel": "Le contexte",
+     "why": "SoftBank est un important soutien financier d'OpenAI, ce qui explique la sensibilité de son action à ces informations.",
+     "image": "https://newsimg.koreatimes.co.kr/2026/12/05/2eb504f0-886e-41e2-9ae9-cf04179ef636.jpg",
+     "links": [
+      {
+       "label": "Korea Times (AP)",
+       "url": "https://www.koreatimes.co.kr/world/20261205/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-majority-of-us-stocks-rise",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    }
+   ],
+   "quick": [
+    {
+     "text": "Anthropic, cotée depuis le mois dernier, a perdu environ 1 % en séance vendredi, après avoir brièvement touché son plus haut niveau depuis son arrivée en Bourse.",
+     "url": "https://www.koreatimes.co.kr/world/20261205/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-majority-of-us-stocks-rise",
+     "lang": "EN"
+    },
+    {
+     "text": "Le pétrole Brent a reculé de 1,4 % à 91,63 $ vendredi ; il oscille entre environ 72 et 114 $ depuis l'attaque américano-israélienne contre l'Iran en février.",
+     "url": "https://www.koreatimes.co.kr/world/20261205/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-majority-of-us-stocks-rise",
+     "lang": "EN"
+    }
+   ]
+  }
+ },
+ {
   "date": "2026-12-05",
   "intro": "Cette semaine, TSMC double la mise en Arizona, la Maison-Blanche fixe une échéance de sécurité aux géants de l'IA, Amazon s'offre la technologie de Decart et Google déploie Gemini 4 Neon dans sa recherche. Mise à jour du soir : la Californie garantira un humain face aux chatbots, eBay bannit les jouets IA pour enfants, et OpenAI vise la Bourse en 2027.",
   "stories": [
