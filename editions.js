@@ -1,7 +1,7 @@
 window.EDITIONS = [
  {
   "date": "2026-12-07",
-  "intro": "Ce lundi : un robot humanoïde à 89 000 dollars sur la Cinquième Avenue, une start-up du codage valorisée 78 milliards, YouTube qui ferme la porte à la musique 100 % IA, et le chef du MI6 qui alerte sur l'IA et la cybersécurité.",
+  "intro": "Ce lundi : un robot humanoïde à 89 000 dollars sur la Cinquième Avenue, une start-up du codage valorisée 78 milliards, YouTube qui ferme la porte à la musique 100 % IA, et le chef du MI6 qui alerte sur l'IA et la cybersécurité. Mise à jour du soir : la NSA envisage de brider la recherche en cryptographie par IA, OpenAI revendique une percée en mathématiques et Apple songerait à une boutique d'agents IA.",
   "stories": [
    {
     "category": "Produits",
@@ -44,6 +44,66 @@ window.EDITIONS = [
      {
       "label": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Régulation",
+    "title": "Les États-Unis pourraient restreindre la recherche en cryptographie par IA : Google, OpenAI et Anthropic font une pause",
+    "summary": "Selon la chaîne CNBC, qui cite Reuters, l'agence de renseignement NSA envisage de limiter les travaux de cryptographie menés avec l'IA. À sa demande, Google, OpenAI et Anthropic ont mis ce type de recherche en pause. Parmi les pistes : des habilitations de sécurité pour les chercheurs et un accès anticipé de l'agence aux découvertes importantes.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "La cryptographie protège les paiements et les messageries ; une telle règle serait, selon Reuters, la plus stricte depuis les années 1990.",
+    "image": "",
+    "links": [
+     {
+      "label": "CNBC",
+      "url": "https://cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Science",
+    "title": "OpenAI affirme que son IA a résolu un problème de mathématiques sur les formes à quatre dimensions",
+    "summary": "OpenAI assure que son modèle a réfuté une conjecture de topologie en construisant une infinité de « sphères exotiques » en dimension quatre. Six manuscrits ont été publiés et l'une des constructions aurait été vérifiée par un outil de preuve informatique.",
+    "whyLabel": "À savoir",
+    "why": "Cette annonce n'a pas encore été relue par des experts indépendants : il faut la prendre avec prudence.",
+    "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54067394.jpg",
+    "links": [
+     {
+      "label": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03994-0",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "Apple réfléchirait à une boutique dédiée aux agents IA",
+    "summary": "Selon le journaliste Mark Gurman (Bloomberg), Apple étudie l'idée d'une boutique pour les agents IA de développeurs tiers, ou la possibilité de les intégrer aux applications pour que Siri puisse les appeler. Rien n'a été annoncé par l'entreprise.",
+    "whyLabel": "En bref",
+    "why": "Si Apple l'adoptait, ce serait une nouvelle porte d'entrée vers l'IA pour des centaines de millions d'iPhone.",
+    "image": "https://creator.refracto.ai/api/assets/tenants/e4adff93-7ba5-41ce-9579-d1d05c4a87d8/images/57eb9922-a838-4631-8f9e-588c6a3959f5/90ab01fb-1ecf-4af4-bbff-687a1c384340-cover-01-1796588758122.jpg",
+    "links": [
+     {
+      "label": "The Independent AI (d'après Bloomberg)",
+      "url": "https://theindependentai.com/briefing/apple-weighs-building-a-dedicated-storefront-for-third-party-ai-agents-57eb9922-4c3b4821",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Culture",
+    "title": "En Chine, comiques et chanteurs virtuels pilotés par l'IA séduisent un large public",
+    "summary": "L'agence AP raconte comment des humoristes et chanteurs virtuels attirent de grandes audiences en Chine, et comment un studio se tourne vers des artistes virtuels.",
+    "whyLabel": "Le contexte",
+    "why": "La création humaine continue pourtant de façonner ce que le public regarde.",
+    "image": "",
+    "links": [
+     {
+      "label": "AP News",
+      "url": "https://apnews.com/article/china-ai-entertainment-creators-4b82f29ade9183351204c32c98bfea09",
       "lang": "EN"
      }
     ]
@@ -159,10 +219,20 @@ window.EDITIONS = [
     "text": "HSBC mobilise ses équipes techniques face aux craintes d'une crise de cybersécurité dans le secteur, selon Sky News.",
     "url": "https://news.sky.com/story/hsbc-scrambles-tech-staff-amid-fears-of-industry-cybersecurity-crisis-13619877",
     "lang": "EN"
+   },
+   {
+    "text": "L'ARC Prize 2026 a désigné ses gagnants : quatre équipes dépassent 85 % au test ARC-AGI-2, mais le grand prix d'ARC-AGI-3 n'est pas décroché.",
+    "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+    "lang": "EN"
+   },
+   {
+    "text": "Amazon publie Chronos-3, des modèles de prévision de tendances téléchargeables qui peuvent s'appuyer sur du texte.",
+    "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+    "lang": "EN"
    }
   ],
   "markets": {
-   "intro": "Les marchés américains rouvrent lundi après un vendredi noir pour l'IA (Nasdaq -2,37 %, S&P 500 -1,47 %). Les investisseurs attendent des nouvelles de Nvidia et la réunion de la Fed de mercredi, où une hausse de taux est attendue.",
+   "intro": "Lundi, avant l'ouverture de Wall Street, les contrats à terme sur le Nasdaq reculaient d'environ 0,7 % (les chiffres des indices ci-dessous restent ceux de vendredi), Nvidia étant au centre des inquiétudes et la Fed attendue en hausse mercredi ; l'Europe était stable et Taïwan chutait de 4,1 %. Vendredi, le Nasdaq avait perdu 2,37 % et le S&P 500 1,47 %.",
    "indices": [
     {
      "name": "Nasdaq Composite",
@@ -202,30 +272,30 @@ window.EDITIONS = [
     {
      "name": "CAC 40",
      "region": "Europe",
-     "value": 8347.4,
-     "changePct": -0.22,
-     "session": "2026-12-04"
+     "value": 8346.75,
+     "changePct": -0.01,
+     "session": "2026-12-07"
     },
     {
      "name": "DAX",
      "region": "Europe",
-     "value": 25917.05,
-     "changePct": 0.4,
-     "session": "2026-12-04"
+     "value": 25799.36,
+     "changePct": -0.45,
+     "session": "2026-12-07"
     },
     {
      "name": "Euro Stoxx 50",
      "region": "Europe",
-     "value": 6201.54,
-     "changePct": -0.31,
-     "session": "2026-12-04"
+     "value": 6188.39,
+     "changePct": -0.21,
+     "session": "2026-12-07"
     },
     {
      "name": "Nikkei 225",
      "region": "Asie",
-     "value": 59623.36,
-     "changePct": -0.54,
-     "session": "2026-12-07"
+     "value": 59944.73,
+     "changePct": -2.7,
+     "session": "2026-12-04"
     },
     {
      "name": "Hang Seng",
@@ -287,6 +357,86 @@ window.EDITIONS = [
     }
    ],
    "stories": [
+    {
+     "category": "Tech US",
+     "title": "Lundi : Nvidia sous pression, ses comptes en retard après des « faiblesses importantes » de contrôle interne",
+     "summary": "Nvidia a retardé le dépôt de son rapport trimestriel en raison de « faiblesses importantes » dans ses contrôles internes ; l'action tournait vers 138,80 dollars, selon Reuters. Le groupe a jusqu'à mercredi pour déposer le document et son patron Jensen Huang est entendu jeudi à huis clos par une commission de la Chambre. Depuis son pic d'octobre, Nvidia aurait perdu environ 2 500 milliards de dollars de valeur.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Nvidia est la locomotive de l'IA en Bourse : ses ennuis pèsent sur tout le Nasdaq.",
+     "image": "",
+     "links": [
+      {
+       "label": "Reuters (via Euronext)",
+       "url": "https://live.euronext.com/en/financial-news/stocks-fall-nvidia-earnings-fed-meeting",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "Lundi : Wall Street attend une hausse de taux de la Fed mercredi",
+     "summary": "La Fed devrait relever ses taux de 0,25 point mercredi malgré des chiffres de l'emploi décevants vendredi. Les marchés donnent environ 65 % de chances à une nouvelle hausse en janvier. Les contrats à terme sur le Nasdaq reculaient d'environ 0,7 % avant l'ouverture, ceux du S&P 500 de 0,15 %.",
+     "whyLabel": "À savoir",
+     "why": "Des taux plus élevés pèsent surtout sur les valeurs technologiques.",
+     "image": "",
+     "links": [
+      {
+       "label": "Reuters (via Euronext)",
+       "url": "https://live.euronext.com/en/financial-news/stocks-fall-nvidia-earnings-fed-meeting",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Lundi : OpenAI serait en retard sur ses objectifs de revenus du quatrième trimestre",
+     "summary": "Le Wall Street Journal, cité par Reuters, rapporte qu'OpenAI est en retard sur ses objectifs internes de chiffre d'affaires pour le quatrième trimestre.",
+     "whyLabel": "En bref",
+     "why": "Les doutes sur la rentabilité de l'IA alimentent la nervosité des investisseurs.",
+     "image": "",
+     "links": [
+      {
+       "label": "Reuters (via Euronext)",
+       "url": "https://live.euronext.com/en/financial-news/stocks-fall-nvidia-earnings-fed-meeting",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Europe",
+     "title": "Lundi : la Bourse européenne stable, la tech en retrait",
+     "summary": "L'indice Stoxx était à peu près inchangé lundi, mais l'indice européen de la technologie a reculé de 0,58 %. L'euro valait environ 1,0820 dollar, près de son plus bas de 20 mois.",
+     "whyLabel": "En bref",
+     "why": "L'Europe résiste mieux que la tech américaine, mais reste prudente avant la Fed.",
+     "image": "",
+     "links": [
+      {
+       "label": "Reuters (via Euronext)",
+       "url": "https://live.euronext.com/en/financial-news/stocks-fall-nvidia-earnings-fed-meeting",
+       "lang": "EN"
+      }
+     ],
+     "region": "Europe"
+    },
+    {
+     "category": "Asie",
+     "title": "Lundi : Taïwan chute de 4,1 %, le Nikkei perd 0,6 %",
+     "summary": "La Bourse de Taïwan a plongé de 4,1 % après que le gouvernement a dit coopérer avec les autorités américaines enquêtant sur un possible transit illégal de serveurs d'IA vers la Chine. Le Nikkei japonais a cédé 0,6 %.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Taïwan est un maillon clé de la fabrication des puces de l'IA.",
+     "image": "",
+     "links": [
+      {
+       "label": "Reuters (via Euronext)",
+       "url": "https://live.euronext.com/en/financial-news/stocks-fall-nvidia-earnings-fed-meeting",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    },
     {
      "category": "Macro / Fed",
      "title": "Lundi : la semaine de Wall Street se joue sur la Fed, mercredi 9 décembre",
@@ -352,6 +502,16 @@ window.EDITIONS = [
     }
    ],
    "quick": [
+    {
+     "text": "Le bitcoin remontait de 2 % vers 47 479 dollars lundi, après une chute de près de 22 % la semaine passée, selon Reuters.",
+     "url": "https://live.euronext.com/en/financial-news/stocks-fall-nvidia-earnings-fed-meeting",
+     "lang": "EN"
+    },
+    {
+     "text": "La Banque de réserve d'Australie se réunit mardi : elle devrait maintenir son taux à 4,85 %, selon Reuters.",
+     "url": "https://live.euronext.com/en/financial-news/stocks-fall-nvidia-earnings-fed-meeting",
+     "lang": "EN"
+    },
     {
      "text": "Le pétrole Brent évoluait vers 91 dollars le baril vendredi et le dollar a signé une sixième semaine de hausse, selon The Weekend Spread.",
      "url": "https://theweekendspread.substack.com/p/the-close-friday-december-4-2026",
