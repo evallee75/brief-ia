@@ -1,0 +1,361 @@
+{
+  "date": "2026-12-07",
+  "intro": "Ce lundi : un robot humanoïde à 89 000 dollars sur la Cinquième Avenue, une start-up du codage valorisée 78 milliards, YouTube qui ferme la porte à la musique 100 % IA, et le chef du MI6 qui alerte sur l'IA et la cybersécurité.",
+  "stories": [
+    {
+      "category": "Produits",
+      "title": "Un robot humanoïde à 89 000 dollars se promène sur la Cinquième Avenue, à New York",
+      "summary": "Le robot « Futurist », fabriqué par l'américain FF EAI Robotics, a traversé une Cinquième Avenue bondée sans bousculer personne. L'entreprise le présente d'abord comme une aide aux parents, car il embarque ChatGPT pour aider les enfants à faire leurs devoirs. Elle voit aussi des usages dans l'hôtellerie, et affirme qu'il parle 30 à 40 langues.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "Les robots domestiques arrivent dans l'espace public, alors qu'environ 55 % des Américains se disent méfiants envers l'IA, selon un sondage cité par l'article.",
+      "image": "https://scx1.b-cdn.net/csz/news/800a/2026/other-than-doing-a-cre.jpg",
+      "links": [
+        {
+          "label": "Tech Xplore",
+          "url": "https://techxplore.com/news/2026-12-humanoid-ai-robot-skeptical-yorkers.html",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Société",
+      "title": "« Emma », l'avatar IA qui dérape : une vidéo virale aux dizaines de millions de vues",
+      "summary": "Le robot conversationnel vidéo de Nuance Labs utilise le visage et la voix de l'actrice Courtney Goffney. Après qu'un internaute lui a demandé de répéter « A » 100 fois, il a produit des sons déformés et des rires inquiétants. Les extraits auraient été vus des dizaines de millions de fois, et l'actrice s'exprime désormais publiquement.",
+      "whyLabel": "À savoir",
+      "why": "Cela pose la question des droits sur le visage et la voix d'une personne réelle prêtés à une IA.",
+      "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/Copy-of-32-Split-Screen-20.png?w=1200&crop=1",
+      "links": [
+        {
+          "label": "Newsweek",
+          "url": "https://www.newsweek.com/ai-emma-courtney-goffney-viral-nuance-labs-nora-12788135",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Business",
+      "title": "Cognition, la start-up du codage par IA, est valorisée 78 milliards de dollars",
+      "summary": "Cognition, qui développe l'agent de programmation Devin, annonce plus de 3 milliards de dollars de nouveaux fonds, portant sa valorisation à 78 milliards. Le tour réunit notamment Founders Fund, General Catalyst, Lightspeed et Khosla Ventures. Trois mois plus tôt, elle était valorisée 48 milliards.",
+      "whyLabel": "Le contexte",
+      "why": "L'entreprise dit que son chiffre d'affaires annualisé dépasse 1,4 milliard de dollars, un signe de l'appétit des investisseurs pour les agents de programmation.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
+      "links": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Culture",
+      "title": "YouTube ne rémunérera plus les morceaux entièrement générés par IA via les abonnements",
+      "summary": "YouTube va exclure la musique entièrement créée par IA du partage des revenus d'abonnement. Ce n'est pas une interdiction : ces titres peuvent encore générer des revenus publicitaires selon les règles existantes. La plateforme développe aussi des outils pour que les artistes repèrent et fassent retirer les imitations IA de leur voix.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "C'est une réponse à la vague de morceaux produits en masse par IA, au profit des artistes humains.",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
+      "links": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Régulation",
+      "title": "Au Texas, la Cour suprême ouvre la porte aux transcriptions de dépositions faites par IA",
+      "summary": "Vendredi, la Cour suprême du Texas a jugé que la loi actuelle de l'État n'interdit pas, par principe, qu'une IA produise la transcription d'une déposition. L'affaire concernait un texte réalisé avec un logiciel d'IA. Les associations de sténographes judiciaires soutenaient que la loi exigeait un professionnel humain.",
+      "whyLabel": "À savoir",
+      "why": "Une décision qui illustre l'arrivée de l'IA dans les tribunaux et l'inquiétude de certaines professions.",
+      "image": "https://news-api.bloomberglaw.com/v1/resize-image?url=https%3A%2F%2Fbloomberg-bna-brightspot.s3.us-east-1.amazonaws.com%2F72%2F2e%2F550c32a3407480dbafe61fd8cc95%2F469100870.jpg&width=1200&height=630&fit=cover&removeAnimation=true&crop=3994x1539%2B3%2B353",
+      "links": [
+        {
+          "label": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/litigation/texas-justices-open-door-to-ai-witness-deposition-transcripts",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Produits",
+      "title": "Meta lance le Muse Charm à 299 dollars, un petit appareil IA… à commander via son assistant",
+      "summary": "Le Muse Charm de Meta, sorte de Tamagotchi à IA, est en vente, mais Engadget a constaté qu'on ne peut actuellement le commander qu'en demandant à son agent Muse de l'acheter. Selon Bloomberg, il arrivera dans les magasins Meta jeudi. L'appareil a un écran tactile, des micros, des caméras et un capteur d'empreintes.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "C'est un test : les gens veulent-ils vraiment des agents IA intégrés à leur quotidien ?",
+      "image": "https://www.engadget.com/img/gallery/metas-muse-charm-is-on-sale-now-for-299-but-you-have-to-ask-your-agent-to-buy-one/l-intro-1796150692.jpg",
+      "links": [
+        {
+          "label": "Engadget",
+          "url": "https://engadget.com/2332605/metas-muse-charm-is-on-sale-now-for-dollar299-but-you-have-to-ask-your-agent-to-buy-one",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Sécurité",
+      "title": "Le chef du MI6 alerte sur les risques de l'IA pour la cybersécurité",
+      "summary": "Au forum de Doha, le 5 décembre, la patronne du MI6, Blaise Metreweli, a averti que l'IA avancée pourrait accroître les perturbations informatiques, affaiblir la confiance numérique et menacer les infrastructures critiques. Elle appelle à un contrôle humain réel, à plus de coopération internationale et à des tests renforcés.",
+      "whyLabel": "Le contexte",
+      "why": "Ces mises en garde font écho à l'annonce d'Anthropic et d'OpenAI sur des failles de chiffrement repérées par leurs modèles.",
+      "image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+      "links": [
+        {
+          "label": "GOV.UK",
+          "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Éthique",
+      "title": "Les « principes de Dumfries House » : un cadre humaniste pour l'IA, né d'une réunion voulue par le roi Charles",
+      "summary": "Publiés le 4 décembre, ces principes sont issus d'une réunion de septembre convoquée par le roi, avec des acteurs de l'IA. Ils couvrent le progrès, la prudence aux frontières de la technologie, la responsabilité humaine, le travail, l'éducation et le partage équitable des bénéfices. Ce n'est pas un texte réglementaire.",
+      "whyLabel": "À savoir",
+      "why": "Un cadre de valeurs, sans force de loi, qui cherche à rapprocher entreprises et pouvoirs publics.",
+      "image": "",
+      "links": [
+        {
+          "label": "Ditchley Foundation",
+          "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Outils",
+      "title": "Google amène son outil de codage Antigravity dans l'environnement Eclipse",
+      "summary": "Annoncée le 3 décembre, l'extension disponible sur l'Eclipse Marketplace apporte des agents de programmation basés sur Gemini : délégation de tâches en plusieurs étapes, plans à relire, sous-agents en arrière-plan et aide pour comprendre les échecs de compilation. Google rappelle que le code généré doit toujours être relu par un humain.",
+      "whyLabel": "En bref",
+      "why": "Les assistants IA gagnent les outils historiques des développeurs.",
+      "image": "",
+      "links": [
+        {
+          "label": "Google Developers Blog",
+          "url": "https://developers.googleblog.com/en/bringing-google-antigravity-to-your-eclipse-ide/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Business",
+      "title": "F5 rachète Zenity, spécialiste de la sécurité des agents IA, pour 700 millions de dollars",
+      "summary": "L'éditeur de sécurité F5 va acquérir Zenity, une société spécialisée dans la protection des agents IA. Le prix annoncé est de 700 millions de dollars.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "À mesure que les agents IA agissent seuls dans les entreprises, leur sécurité devient un marché à part entière.",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/F5.png",
+      "links": [
+        {
+          "label": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/04/f5-to-acquire-ai-agent-security-specialist-zenity-for-700m/",
+          "lang": "EN"
+        }
+      ]
+    }
+  ],
+  "quick": [
+    {
+      "text": "HSBC mobilise ses équipes techniques face aux craintes d'une crise de cybersécurité dans le secteur, selon Sky News.",
+      "url": "https://news.sky.com/story/hsbc-scrambles-tech-staff-amid-fears-of-industry-cybersecurity-crisis-13619877",
+      "lang": "EN"
+    }
+  ],
+  "markets": {
+    "intro": "Les marchés américains rouvrent lundi après un vendredi noir pour l'IA (Nasdaq -2,37 %, S&P 500 -1,47 %). Les investisseurs attendent des nouvelles de Nvidia et la réunion de la Fed de mercredi, où une hausse de taux est attendue.",
+    "indices": [
+      {
+        "name": "Nasdaq Composite",
+        "region": "US",
+        "value": 24186.78,
+        "changePct": -2.37,
+        "session": "2026-12-04"
+      },
+      {
+        "name": "Nasdaq 100",
+        "region": "US",
+        "value": 26895.39,
+        "changePct": -2.59,
+        "session": "2026-12-04"
+      },
+      {
+        "name": "S&P 500",
+        "region": "US",
+        "value": 7297.07,
+        "changePct": -1.47,
+        "session": "2026-12-04"
+      },
+      {
+        "name": "Dow Jones",
+        "region": "US",
+        "value": 50760.79,
+        "changePct": -0.77,
+        "session": "2026-12-04"
+      },
+      {
+        "name": "VIX (peur)",
+        "region": "US",
+        "value": 21.67,
+        "changePct": 17.39,
+        "session": "2026-12-04"
+      },
+      {
+        "name": "CAC 40",
+        "region": "Europe",
+        "value": 8347.4,
+        "changePct": -0.22,
+        "session": "2026-12-04"
+      },
+      {
+        "name": "DAX",
+        "region": "Europe",
+        "value": 25917.05,
+        "changePct": 0.4,
+        "session": "2026-12-04"
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "region": "Europe",
+        "value": 6201.54,
+        "changePct": -0.31,
+        "session": "2026-12-04"
+      },
+      {
+        "name": "Nikkei 225",
+        "region": "Asie",
+        "value": 59623.36,
+        "changePct": -0.54,
+        "session": "2026-12-07"
+      },
+      {
+        "name": "Hang Seng",
+        "region": "Asie",
+        "value": 22272.52,
+        "changePct": -1.17,
+        "session": "2026-12-04"
+      }
+    ],
+    "stocks": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "value": 138.81,
+        "changePct": -7.81,
+        "session": "2026-12-04"
+      },
+      {
+        "ticker": "AAPL",
+        "name": "Apple",
+        "value": 345.87,
+        "changePct": -0.28,
+        "session": "2026-12-04"
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "value": 450.0,
+        "changePct": -3.66,
+        "session": "2026-12-04"
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "value": 285.39,
+        "changePct": -2.17,
+        "session": "2026-12-04"
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "value": 254.52,
+        "changePct": -1.65,
+        "session": "2026-12-04"
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "value": 625.7,
+        "changePct": -0.29,
+        "session": "2026-12-04"
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla",
+        "value": 410.65,
+        "changePct": -3.32,
+        "session": "2026-12-04"
+      }
+    ],
+    "stories": [
+      {
+        "category": "Macro / Fed",
+        "title": "Lundi : la semaine de Wall Street se joue sur la Fed, mercredi 9 décembre",
+        "summary": "Selon The Weekend Spread, la réunion de la Fed du 9 décembre reste donnée pour quasi certaine avec une hausse de taux, malgré les 6 000 emplois perdus en novembre. Le rendement des obligations américaines à 10 ans dépasse 5 %. Lundi, une émission d'obligations à 3 ans est au programme ; mercredi, le fabricant de puces Broadcom publie ses résultats.",
+        "whyLabel": "Pourquoi c'est important",
+        "why": "Les taux élevés pèsent sur les valeurs technologiques, déjà secouées vendredi.",
+        "image": "https://substackcdn.com/image/fetch/$s_!VBym!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf6787d4-f1b9-49f9-8cf0-acfa97d4490f_240x240.png",
+        "links": [],
+        "region": "Amérique"
+      },
+      {
+        "category": "Tech US",
+        "title": "Lundi : tous les regards sur Nvidia, dont les comptes trimestriels sont attendus",
+        "summary": "Nvidia devait déposer son rapport trimestriel vendredi. Semafor a rapporté, sans confirmation de l'entreprise, que le dépôt serait retardé ; l'action a clôturé en baisse de 7,81 %. Selon The Weekend Spread, un dépôt ou la confirmation du retard donnera le ton pour les valeurs de l'IA lundi.",
+        "whyLabel": "Le contexte",
+        "why": "Rien n'est confirmé officiellement à ce stade : il s'agit d'informations de presse.",
+        "image": "https://investinglive.com/cms/media/Processed/Categories/featured/Nvidia%20leak-featured-1796393957.jpg?width=960&format=webp",
+        "links": [
+          {
+            "label": "The Weekend Spread",
+            "url": "https://theweekendspread.substack.com/p/the-close-friday-december-4-2026",
+            "lang": "EN"
+          },
+          {
+            "label": "Investinglive",
+            "url": "https://investinglive.com/stocks/nvidia-shares-tumble-on-a-report-they-will-delay-10-q-filing/",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "S&P 500",
+        "title": "Vendredi : DocuSign bondit de 15 % après de bons résultats",
+        "summary": "DocuSign a gagné 15,07 % vendredi après avoir battu les attentes et relevé ses prévisions annuelles. À l'inverse, Veeva, Guidewire et UiPath ont publié de bons chiffres mais reculé à cause de perspectives jugées faibles.",
+        "whyLabel": "En bref",
+        "why": "Les investisseurs regardent autant les prévisions que les résultats passés.",
+        "image": "https://substackcdn.com/image/fetch/$s_!VBym!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf6787d4-f1b9-49f9-8cf0-acfa97d4490f_240x240.png",
+        "links": [
+          {
+            "label": "The Weekend Spread",
+            "url": "https://theweekendspread.substack.com/p/the-close-friday-december-4-2026",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Tech US",
+        "title": "Vendredi : le bitcoin chute de 8 % vers 48 500 dollars, l'or monte",
+        "summary": "Le bitcoin a perdu environ 8 % vendredi, à proximité de 48 500 dollars, pendant que l'or montait vers 3 787 dollars. Le pétrole baissait après une hausse des stocks, et l'indice de volatilité VIX a grimpé vers 21,8.",
+        "whyLabel": "À savoir",
+        "why": "Ces mouvements confirment que la tension de vendredi se concentrait sur l'IA et les cryptomonnaies.",
+        "image": "https://substackcdn.com/image/fetch/$s_!VBym!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf6787d4-f1b9-49f9-8cf0-acfa97d4490f_240x240.png",
+        "links": [
+          {
+            "label": "The Weekend Spread",
+            "url": "https://theweekendspread.substack.com/p/the-close-friday-december-4-2026",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      }
+    ],
+    "quick": [
+      {
+        "text": "Le pétrole Brent évoluait vers 91 dollars le baril vendredi et le dollar a signé une sixième semaine de hausse, selon The Weekend Spread.",
+        "url": "https://theweekendspread.substack.com/p/the-close-friday-december-4-2026",
+        "lang": "EN"
+      }
+    ]
+  }
+}
