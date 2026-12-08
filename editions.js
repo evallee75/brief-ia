@@ -1,5 +1,471 @@
 window.EDITIONS = [
  {
+  "date": "2026-12-08",
+  "intro": "Ce mardi : ChatGPT déploie Dots, son assistant qui agit à votre place, jusqu'à Séoul ; Meta met son assistant dans les voitures ; et un concours mesure toujours les limites du raisonnement des IA.",
+  "stories": [
+   {
+    "category": "Produits",
+    "title": "ChatGPT lance « Dots », son assistant qui agit à votre place, et ouvre une boutique éphémère à Séoul",
+    "summary": "OpenAI propose Dots, un agent qui peut aider à faire des achats, organiser un agenda ou préparer un voyage, en demandant votre accord avant les actions importantes. En Corée, il est disponible pour les abonnés Plus et sera présenté dans une boutique éphémère à Séoul du 17 au 20 décembre, avec huit plateformes partenaires dont Olive Young et Musinsa. Dans le monde, Dots s'est élargi début décembre aux abonnés Plus, y compris en Europe.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Les assistants ne se contentent plus de répondre : ils commencent à faire des démarches pour vous, et les géants se disputent ce terrain.",
+    "image": "https://newsimg.koreatimes.co.kr/2026/12/07/c57cd062-5e3a-44df-bb81-7d1f430ce029.png",
+    "links": [
+     {
+      "label": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261207/openai-brings-chatgpt-pop-up-experience-to-seouls-trendy-seongsu-dong",
+      "lang": "EN"
+     },
+     {
+      "label": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/openai-widens-dots-ai-agent-155756348.html",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "L'assistant Muse de Meta arrive sur Apple CarPlay et lance sa version européenne",
+    "summary": "Depuis le 7 décembre, on peut parler à Muse depuis l'écran de sa voiture compatible CarPlay. Cette version ne fait que converser : elle ne commande ni la voiture ni l'iPhone, et il faut ouvrir l'application soi-même. Le lancement coïncide avec l'arrivée de Muse dans l'Union européenne.",
+    "whyLabel": "En bref",
+    "why": "Les assistants IA se battent désormais pour la place dans l'habitacle, aux côtés de ChatGPT, Claude et Gemini.",
+    "image": "https://cdn.theoutpost.ai/files/article_563769_muse_carplay_1796702668399_19d5fbe77b.webp",
+    "links": [
+     {
+      "label": "The Outpost",
+      "url": "https://theoutpost.ai/news-story/meta-s-muse-lands-on-carplay-joining-claude-chatgpt-and-gemini-in-the-dash-34748/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Société",
+    "title": "Au Japon, Kawasaki teste un robot de compagnie pour personnes âgées dans une maison de soins",
+    "summary": "Kawasaki Heavy Industries mène jusqu'au 11 décembre un essai de « Home LEO » dans une résidence privée de Kobe. Le robot reconnaît son environnement, adapte la conversation, accompagne les résidents et note leurs préférences du quotidien. L'entreprise vise un lancement commercial lors de l'exercice 2028.",
+    "whyLabel": "À savoir",
+    "why": "Avec le vieillissement de la population, le Japon est un terrain d'essai majeur pour les robots d'assistance.",
+    "image": "https://d.jp.ibtimes.com/en/full/1007456/kawasaki-tests-home-leo-eldercare-robot-kobe.jpg",
+    "links": [
+     {
+      "label": "IBTimes Japan",
+      "url": "https://jp.ibtimes.com/kawasaki-heavy-industries-tests-home-leo-robot-eldercare-105427",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Concours",
+    "title": "ARC Prize 2026 : une équipe atteint 91 % au test de raisonnement, mais le grand prix de 700 000 $ reste à prendre",
+    "summary": "Yi-Chia Chen (Fields Model) a obtenu 91,25 % à l'épreuve ARC-AGI-2 et remporte le grand prix de 275 000 dollars. Sur l'épreuve plus difficile ARC-AGI-3, Tufa Labs arrive en tête avec 72,56 %, mais le grand prix de 700 000 dollars n'a pas été décerné.",
+    "whyLabel": "Le contexte",
+    "why": "Ces concours mesurent la capacité des IA à résoudre des problèmes nouveaux ; la version 3 reste hors de portée du grand prix.",
+    "image": "https://arcprize.org/media/images/og-image-default.jpg",
+    "links": [
+     {
+      "label": "ARC Prize",
+      "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "Un propriétaire fait diagnostiquer le bruit de sa voiture par Claude à partir d'un enregistrement de deux minutes",
+    "summary": "Selon Tom's Hardware, Claude a analysé un enregistrement audio de deux minutes et repéré un bruit de battement inhabituel. Un mécanicien qualifié a confirmé le diagnostic.",
+    "whyLabel": "En bref",
+    "why": "Un exemple concret d'usage quotidien de l'IA, qui reste à confirmer par un professionnel quand la sécurité est en jeu.",
+    "image": "https://cdn.mos.cms.futurecdn.net/A82PGoHMrF6q929mZe4eg6-1920-80.png",
+    "links": [
+     {
+      "label": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "Pebble : une bague à 75 $ pour dicter des notes et les envoyer à ChatGPT ou Claude",
+    "summary": "L'Index 01 pèse environ 5 grammes et n'enregistre que lorsqu'on appuie sur son bouton. Elle n'a ni capteur ni port de recharge, et envoie notes et rappels vers des applications comme Notion ou Obsidian, ou vers des assistants IA. Le testeur de TechCrunch la juge fiable pour les notes courtes.",
+    "whyLabel": "À savoir",
+    "why": "Les objets connectés IA se multiplient, avec des approches très différentes de celle de Meta.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/10/Pebble-ring.jpg?resize=1200,675",
+    "links": [
+     {
+      "label": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "Cohere sort Transcribe 2, un modèle gratuit de transcription, et une version assez légère pour un appareil du quotidien",
+    "summary": "Transcribe 2 (2 milliards de paramètres) ajoute l'horodatage mot à mot et la détection automatique de la langue. La version « Nano », de 450 millions de paramètres, peut tourner sur des appareils grand public. Cohere affirme que son modèle arrive en tête des modèles ouverts du classement OpenASR de Hugging Face.",
+    "whyLabel": "Le contexte",
+    "why": "La transcription automatique devient un outil gratuit que chacun peut faire tourner chez soi.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2305437480.jpg?resize=1200,800",
+    "links": [
+     {
+      "label": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Santé",
+    "title": "Cancer du sein : une IA du groupe Caris estimerait le risque de récidive mieux qu'un test génétique de référence",
+    "summary": "Selon The Neuron, Caris indique que son modèle HEDGE-M3T, qui combine images de tissus et données cliniques, a fait mieux qu'un score génétique à 21 gènes sur un jeu de données de recherche. Les résultats seront présentés au symposium de San Antonio sur le cancer du sein, qui débute le 8 décembre.",
+    "whyLabel": "À savoir",
+    "why": "Il s'agit de résultats de recherche : ils ne montrent pas que l'IA peut remplacer les tests existants.",
+    "image": "https://www.carislifesciences.com/wp-content/uploads/2024/12/Caris_Life_Sciences_Web_Default_Image.png?w=1019",
+    "links": [
+     {
+      "label": "Caris Life Sciences",
+      "url": "https://www.carislifesciences.com/about/news-and-media/caris-life-sciences-to-present-featured-research-at-the-2026-san-antonio-breast-cancer-symposium/",
+      "lang": "EN"
+     },
+     {
+      "label": "The Neuron",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Travail",
+    "title": "L'IA change le quotidien des ingénieurs : inspections par drones, mais inquiétude pour la formation des jeunes",
+    "summary": "Selon un article de CNBC résumé par The Neuron, drones et logiciels inspectent des infrastructures et repèrent des défauts. Les professionnels y voient un moyen de transmettre le savoir des ingénieurs proches de la retraite, mais craignent que l'automatisation des tâches de débutants n'affaiblisse le jugement des nouveaux venus.",
+    "whyLabel": "Le contexte",
+    "why": "La question de la formation des débutants face à l'automatisation concerne de nombreux métiers.",
+    "image": "",
+    "links": [
+     {
+      "label": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+      "lang": "EN"
+     },
+     {
+      "label": "The Neuron",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "DatologyAI lève 100 millions de dollars et passe le milliard de valorisation",
+    "summary": "Cette jeune entreprise, qui aide à préparer les données servant à entraîner des modèles d'IA, a levé 100 millions de dollars auprès de Bain Capital Ventures et New Enterprise Associates. Sa valorisation atteint 1 milliard de dollars.",
+    "whyLabel": "En bref",
+    "why": "Les investisseurs financent aussi les « pelles et pioches » de l'IA, comme la préparation des données.",
+    "image": "",
+    "links": [
+     {
+      "label": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305",
+      "lang": "EN"
+     }
+    ]
+   }
+  ],
+  "quick": [
+   {
+    "text": "WPP Media relève sa prévision de croissance publicitaire mondiale 2026 de 8,9 % à 11 %, la recherche générative par IA figurant parmi les segments les plus dynamiques (selon The Neuron).",
+    "url": "https://www.wsj.com/cmo-today/ai-helps-spur-ad-growth-to-higher-than-expected-11-in-2026-new-forecast-says-293f3998",
+    "lang": "EN"
+   },
+   {
+    "text": "Le prix NeurIPS Sejnowski-Hinton 2026 récompense l'article de 2017 sur une méthode qui aide les réseaux de neurones à apprendre de nouvelles tâches sans oublier les précédentes.",
+    "url": "https://blog.neurips.cc/2026/12/07/announcing-the-2026-sejnowski-hinton-prize/",
+    "lang": "EN"
+   },
+   {
+    "text": "ElevenLabs ajoute une timeline vidéo multipiste à son outil Flows, avec un agent qui monte une vidéo à partir de consignes écrites.",
+    "url": "https://elevenlabs.io/blog/whats-new-in-flows",
+    "lang": "EN"
+   }
+  ],
+  "markets": {
+   "intro": "Lundi, Wall Street a reculé : le Nasdaq Composite a perdu 1,49 % et le S&P 500 1,02 %, pénalisés par Nvidia (environ -5,7 %) et Tesla (environ -10 %), à deux jours de la décision de la Fed.",
+   "indices": [
+    {
+     "name": "Nasdaq Composite",
+     "region": "US",
+     "value": 23826.04,
+     "changePct": -1.49,
+     "session": "2026-12-07"
+    },
+    {
+     "name": "Nasdaq 100",
+     "region": "US",
+     "value": 26454.18,
+     "changePct": -1.64,
+     "session": "2026-12-07"
+    },
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": 7222.54,
+     "changePct": -1.02,
+     "session": "2026-12-07"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": 50420.61,
+     "changePct": -0.67,
+     "session": "2026-12-07"
+    },
+    {
+     "name": "VIX (peur)",
+     "region": "US",
+     "value": 23.26,
+     "changePct": 7.34,
+     "session": "2026-12-07"
+    },
+    {
+     "name": "CAC 40",
+     "region": "Europe",
+     "value": 8346.75,
+     "changePct": -0.01,
+     "session": "2026-12-07"
+    },
+    {
+     "name": "DAX",
+     "region": "Europe",
+     "value": 25799.36,
+     "changePct": -0.45,
+     "session": "2026-12-07"
+    },
+    {
+     "name": "Euro Stoxx 50",
+     "region": "Europe",
+     "value": 6188.39,
+     "changePct": -0.21,
+     "session": "2026-12-07"
+    },
+    {
+     "name": "Nikkei 225",
+     "region": "Asie",
+     "value": 60012.33,
+     "changePct": 0.65,
+     "session": "2026-12-08"
+    },
+    {
+     "name": "Hang Seng",
+     "region": "Asie",
+     "value": 22351.86,
+     "changePct": 0.36,
+     "session": "2026-12-07"
+    }
+   ],
+   "stocks": [
+    {
+     "ticker": "NVDA",
+     "name": "Nvidia",
+     "value": 130.87,
+     "changePct": -5.72,
+     "session": "2026-12-07"
+    },
+    {
+     "ticker": "AAPL",
+     "name": "Apple",
+     "value": 349.46,
+     "changePct": 1.04,
+     "session": "2026-12-07"
+    },
+    {
+     "ticker": "MSFT",
+     "name": "Microsoft",
+     "value": 458.57,
+     "changePct": 1.9,
+     "session": "2026-12-07"
+    },
+    {
+     "ticker": "GOOGL",
+     "name": "Alphabet",
+     "value": 287.75,
+     "changePct": 0.83,
+     "session": "2026-12-07"
+    },
+    {
+     "ticker": "AMZN",
+     "name": "Amazon",
+     "value": 255.26,
+     "changePct": 0.29,
+     "session": "2026-12-07"
+    },
+    {
+     "ticker": "META",
+     "name": "Meta",
+     "value": 650.6,
+     "changePct": 3.98,
+     "session": "2026-12-07"
+    },
+    {
+     "ticker": "TSLA",
+     "name": "Tesla",
+     "value": 368.12,
+     "changePct": -10.36,
+     "session": "2026-12-07"
+    }
+   ],
+   "stories": [
+    {
+     "category": "Tech US",
+     "title": "Lundi : Nvidia recule de près de 6 %, les ennuis comptables du géant des puces pèsent sur le Nasdaq",
+     "summary": "Selon The Motley Fool, l'action Nvidia a perdu environ 5,7 % à la suite du retard de son rapport trimestriel et de faiblesses de contrôle interne signalées. Saxo Bank rappelle que le ministère de la Justice a dit dimanche n'avoir aucune preuve d'infraction de la part de Nvidia ou de son patron. Le Nasdaq Composite a terminé en baisse de 1,49 %.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Nvidia est la locomotive de l'IA en Bourse : ses difficultés entraînent tout le secteur.",
+     "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F1752f93642e8c1f2bae62685dffcf50e12c01d06-2560x1709.jpg&w=1200&op=resize",
+     "links": [
+      {
+       "label": "The Motley Fool",
+       "url": "https://fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout",
+       "lang": "EN"
+      },
+      {
+       "label": "Saxo Bank",
+       "url": "https://home.saxo/en-sg/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Lundi : Tesla plonge d'environ 10 % après la fin des discussions avec SpaceX",
+     "summary": "L'action Tesla a chuté d'environ 10 % après des informations selon lesquelles les discussions de rapprochement avec SpaceX avaient échoué, dans un mouvement général de recul des valeurs de croissance. Le S&P 500 a perdu 1,02 % et le Dow Jones 0,67 %.",
+     "whyLabel": "À savoir",
+     "why": "Le S&P 500 a clôturé à des niveaux proches de ses plus bas de fin novembre, selon l'article.",
+     "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F1752f93642e8c1f2bae62685dffcf50e12c01d06-2560x1709.jpg&w=1200&op=resize",
+     "links": [
+      {
+       "label": "The Motley Fool",
+       "url": "https://fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "Lundi : les marchés attendent la décision de la Fed, mercredi",
+     "summary": "Saxo Bank indique que les marchés intègrent pleinement une hausse de taux de 0,25 point mercredi. Les taux à 10 ans américains sont repassés juste au-dessus de 5 % après des chiffres d'emploi de novembre faibles.",
+     "whyLabel": "Le contexte",
+     "why": "Une hausse de taux pèse en général sur les valeurs technologiques, très sensibles au coût de l'argent.",
+     "image": "",
+     "links": [
+      {
+       "label": "Saxo Bank",
+       "url": "https://home.saxo/en-sg/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026",
+       "lang": "EN"
+      },
+      {
+       "label": "The Motley Fool",
+       "url": "https://fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Lundi : Modexus s'envole de plus de 30 % sur des informations d'un rachat par Samsung",
+     "summary": "L'action de Modexus Solutions a bondi, plus de 30 % selon l'article, sur des informations selon lesquelles Samsung Electronics serait proche de l'acquérir pour environ 15 milliards de dollars. Shopify a aussi progressé, d'environ 4 % à 7 % selon la source.",
+     "whyLabel": "En bref",
+     "why": "Même un jour de repli général, des rachats dans les infrastructures d'IA font grimper des valeurs.",
+     "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F1752f93642e8c1f2bae62685dffcf50e12c01d06-2560x1709.jpg&w=1200&op=resize",
+     "links": [
+      {
+       "label": "The Motley Fool",
+       "url": "https://fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Europe",
+     "title": "Lundi : Vestas s'effondre de 18,5 % après un incident de pale, la Bourse européenne finit en léger recul",
+     "summary": "L'indice STOXX 600 a perdu 0,25 % à 654,96 points. Vestas a connu sa plus forte chute en une séance depuis 2017 après un incident de pale sur un parc éolien en mer. RENK a reculé de 6,4 % après une dégradation de JPMorgan.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Même en repli modéré, l'indice cache de fortes variations sur certaines valeurs.",
+     "image": "",
+     "links": [
+      {
+       "label": "Reuters via Investing.com",
+       "url": "https://www.investing.com/news/economy-news/european-shares-edge-lower-as-tech-weighsgdp-data-fed-in-focus-5070140",
+       "lang": "EN"
+      }
+     ],
+     "region": "Europe"
+    },
+    {
+     "category": "Europe",
+     "title": "Lundi : les valeurs technologiques et les puces européennes reculent avec Nvidia",
+     "summary": "Le secteur technologique européen a perdu 0,8 %. Infineon a cédé 3,5 % et STMicroelectronics 4,9 %, dans l'attente du dépôt tardif des comptes de Nvidia. Un responsable de la BCE a estimé qu'une nouvelle hausse de taux serait probablement nécessaire ce mois-ci.",
+     "whyLabel": "Le contexte",
+     "why": "La crainte sur les valeurs liées à l'IA a franchi l'Atlantique.",
+     "image": "",
+     "links": [
+      {
+       "label": "Reuters via Investing.com",
+       "url": "https://www.investing.com/news/economy-news/european-shares-edge-lower-as-tech-weighsgdp-data-fed-in-focus-5070140",
+       "lang": "EN"
+      }
+     ],
+     "region": "Europe"
+    },
+    {
+     "category": "Asie",
+     "title": "Lundi : Taïwan chute de plus de 4 % en séance, les puces sous pression",
+     "summary": "Selon Saxo Bank, l'indice taïwanais a perdu plus de 4 % en séance, tandis que le Nikkei et le Kospi reculaient légèrement et que le Hang Seng restait stable. Les valeurs de puces étaient sous pression à cause des questions sur Nvidia et la demande en IA.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Taïwan abrite une grande part de la production mondiale de puces d'IA.",
+     "image": "",
+     "links": [
+      {
+       "label": "Saxo Bank",
+       "url": "https://home.saxo/en-sg/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    },
+    {
+     "category": "Asie",
+     "title": "Lundi : Kioxia grimpe jusqu'à 12 % après l'annonce d'un rachat d'actions de 13,7 milliards de dollars",
+     "summary": "Le fabricant japonais de mémoires Kioxia a progressé jusqu'à 12 % en séance après avoir annoncé un programme de rachat d'actions de 13,7 milliards de dollars.",
+     "whyLabel": "En bref",
+     "why": "Une exception positive dans un secteur des puces sous pression.",
+     "image": "",
+     "links": [
+      {
+       "label": "Saxo Bank",
+       "url": "https://home.saxo/en-sg/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    }
+   ],
+   "quick": [
+    {
+     "text": "Le bitcoin remonte autour de 47 000 dollars après être brièvement passé sous 42 000 vendredi, son plus bas depuis début 2024 ; Strategy et Coinbase reculent de plus de 6 % à Wall Street.",
+     "url": "https://home.saxo/en-sg/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026",
+     "lang": "EN"
+    },
+    {
+     "text": "Le danois Genmab perd 9,5 % après l'annonce, avec AbbVie, d'un retard pour demander l'extension d'usage d'un médicament contre le cancer aux États-Unis.",
+     "url": "https://www.investing.com/news/economy-news/european-shares-edge-lower-as-tech-weighsgdp-data-fed-in-focus-5070140",
+     "lang": "EN"
+    }
+   ]
+  }
+ },
+ {
   "date": "2026-12-07",
   "intro": "Ce lundi : un robot humanoïde à 89 000 dollars sur la Cinquième Avenue, une start-up du codage valorisée 78 milliards, YouTube qui ferme la porte à la musique 100 % IA, et le chef du MI6 qui alerte sur l'IA et la cybersécurité. Mise à jour du soir : la NSA envisage de brider la recherche en cryptographie par IA, OpenAI revendique une percée en mathématiques et Apple songerait à une boutique d'agents IA.",
   "stories": [
