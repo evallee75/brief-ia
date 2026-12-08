@@ -1,7 +1,7 @@
 window.EDITIONS = [
  {
   "date": "2026-12-08",
-  "intro": "Ce mardi : ChatGPT déploie Dots, son assistant qui agit à votre place, jusqu'à Séoul ; Meta met son assistant dans les voitures ; et un concours mesure toujours les limites du raisonnement des IA.",
+  "intro": "Ce mardi : ChatGPT déploie Dots, son assistant qui agit à votre place, jusqu'à Séoul ; Meta met son assistant dans les voitures ; et un concours mesure toujours les limites du raisonnement des IA. Mise à jour du soir : le New York Times poursuit SpaceXAI (Grok), une cour d'appel relance une plainte contre OpenAI, et Roblox et DoorDash misent sur des assistants IA.",
   "stories": [
    {
     "category": "Produits",
@@ -49,6 +49,66 @@ window.EDITIONS = [
      {
       "label": "IBTimes Japan",
       "url": "https://jp.ibtimes.com/kawasaki-heavy-industries-tests-home-leo-robot-eldercare-105427",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Justice",
+    "title": "Le New York Times attaque SpaceXAI, la société d'Elon Musk, pour avoir entraîné Grok sur ses articles",
+    "summary": "Le New York Times a déposé plainte lundi soir contre SpaceXAI, l'entreprise derrière le chatbot Grok. Le journal affirme que Grok a été entraîné sur ses articles protégés par le droit d'auteur. Le Times a déjà engagé des poursuites similaires contre OpenAI, Microsoft et Perplexity.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "La bataille entre médias et entreprises d'IA sur l'usage des articles de presse s'étend à un nouvel acteur.",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572.jpg?resize=1200,800",
+    "links": [
+     {
+      "label": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Justice",
+    "title": "Une cour d'appel relance la plainte de deux sites d'information contre OpenAI",
+    "summary": "La cour d'appel fédérale du 2e circuit a annulé le rejet de la plainte de Raw Story et AlterNet contre OpenAI. Les deux médias accusent OpenAI d'avoir effacé les mentions de droit d'auteur de leurs articles avant de les utiliser pour ChatGPT. L'affaire retourne devant le tribunal de première instance.",
+    "whyLabel": "À savoir",
+    "why": "Ce n'est pas un jugement sur le fond : la cour dit seulement que l'affaire peut continuer.",
+    "image": "https://www.thewrap.com/wp-content/uploads/2026/12/GettyImages-2305717997.jpg",
+    "links": [
+     {
+      "label": "TheWrap",
+      "url": "https://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Jeux vidéo",
+    "title": "Roblox lance aux États-Unis « Build », son outil qui crée des jeux à partir d'une simple phrase",
+    "summary": "Roblox a annoncé mardi l'arrivée de Build sur mobile aux États-Unis : on décrit un jeu par écrit et l'outil en génère une version de base, sans savoir programmer. Plus de 1,3 million de joueurs l'ont déjà utilisé pour créer plus de 300 000 jeux dans d'autres pays. Un déploiement mondial est prévu l'an prochain.",
+    "whyLabel": "En bref",
+    "why": "Créer un jeu devient aussi simple que d'écrire une phrase, y compris pour les très jeunes joueurs de Roblox.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/02/roblox-header.jpg?resize=1200,800",
+    "links": [
+     {
+      "label": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Vie quotidienne",
+    "title": "DoorDash s'associe à Instinct : commander à manger en envoyant un SMS à un assistant IA",
+    "summary": "La start-up Instinct, qui développe un assistant IA, s'associe à DoorDash. Après avoir relié son compte une fois, l'utilisateur peut envoyer un message pour commander repas, courses ou achats, sans ouvrir l'application. L'assistant peut aussi remplir un panier à partir d'une photo de liste de courses.",
+    "whyLabel": "En bref",
+    "why": "Les assistants IA commencent à passer des commandes à la place des utilisateurs.",
+    "image": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg?resize=1200,800",
+    "links": [
+     {
+      "label": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
       "lang": "EN"
      }
     ]
@@ -184,10 +244,15 @@ window.EDITIONS = [
     "text": "ElevenLabs ajoute une timeline vidéo multipiste à son outil Flows, avec un agent qui monte une vidéo à partir de consignes écrites.",
     "url": "https://elevenlabs.io/blog/whats-new-in-flows",
     "lang": "EN"
+   },
+   {
+    "text": "OpenAI demande à des tribunaux fédéraux de rejeter des plaintes liées à une fusillade dans une école, estimant n'avoir eu aucune obligation d'alerter la police ; un juge a refusé de garder sous scellés les conversations ChatGPT concernées.",
+    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "lang": "EN"
    }
   ],
   "markets": {
-   "intro": "Lundi, Wall Street a reculé : le Nasdaq Composite a perdu 1,49 % et le S&P 500 1,02 %, pénalisés par Nvidia (environ -5,7 %) et Tesla (environ -10 %), à deux jours de la décision de la Fed.",
+   "intro": "Mardi, vers 18 h, la Bourse de Paris a clôturé en léger recul (CAC 40 : -0,43 %), comme Francfort (DAX : -0,16 %), à la veille de la décision de la Fed. À Wall Street, qui est encore en séance, les chiffres du Nasdaq et du S&P 500 affichés ci-dessous restent ceux de lundi ; les contrats à terme étaient orientés à la hausse avant l'ouverture. Lundi, le Nasdaq avait cédé 1,49 % et le S&P 500 1,02 %.",
    "indices": [
     {
      "name": "Nasdaq Composite",
@@ -227,30 +292,30 @@ window.EDITIONS = [
     {
      "name": "CAC 40",
      "region": "Europe",
-     "value": 8346.75,
-     "changePct": -0.01,
-     "session": "2026-12-07"
+     "value": 8310.46,
+     "changePct": -0.43,
+     "session": "2026-12-08"
     },
     {
      "name": "DAX",
      "region": "Europe",
-     "value": 25799.36,
-     "changePct": -0.45,
-     "session": "2026-12-07"
+     "value": 25758.99,
+     "changePct": -0.16,
+     "session": "2026-12-08"
     },
     {
      "name": "Euro Stoxx 50",
      "region": "Europe",
-     "value": 6188.39,
-     "changePct": -0.21,
-     "session": "2026-12-07"
+     "value": 6173.87,
+     "changePct": -0.23,
+     "session": "2026-12-08"
     },
     {
      "name": "Nikkei 225",
      "region": "Asie",
-     "value": 60012.33,
-     "changePct": 0.65,
-     "session": "2026-12-08"
+     "value": 59623.36,
+     "changePct": -0.54,
+     "session": "2026-12-07"
     },
     {
      "name": "Hang Seng",
@@ -312,6 +377,54 @@ window.EDITIONS = [
     }
    ],
    "stories": [
+    {
+     "category": "Macro / Fed",
+     "title": "Mardi : Wall Street s'apprête à rebondir, mais tout le monde regarde la Fed",
+     "summary": "Avant l'ouverture, les contrats à terme visaient une hausse (environ +0,3 % pour le S&P 500 et +0,4 % pour le Nasdaq 100, selon 24/7 Wall St.). La banque centrale américaine a entamé mardi sa dernière réunion de l'année ; les opérateurs voient 95 % de chances d'une hausse d'un quart de point, décision attendue mercredi.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Une hausse des taux renchérit le crédit et pèse en général sur les valeurs technologiques.",
+     "image": "https://247wallst.com/wp-content/uploads/2018/06/nasdaq_stock_market_display.jpg",
+     "links": [
+      {
+       "label": "24/7 Wall St.",
+       "url": "https://247wallst.com/investing/2026/12/08/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-6/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Mardi : Nvidia et Tesla restent dans le viseur après leur chute de lundi",
+     "summary": "Nvidia avait perdu plus de 5 % lundi et Tesla avait chuté après la fin de ses discussions de rapprochement avec SpaceX. Les deux valeurs restent surveillées mardi, à la veille de la décision de la Fed.",
+     "whyLabel": "Le contexte",
+     "why": "Ces deux géants pèsent lourd dans le Nasdaq : leurs mouvements guident l'ensemble du marché.",
+     "image": "https://247wallst.com/wp-content/uploads/2018/06/nasdaq_stock_market_display.jpg",
+     "links": [
+      {
+       "label": "24/7 Wall St.",
+       "url": "https://247wallst.com/investing/2026/12/08/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-6/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Europe",
+     "title": "Mardi : les Bourses européennes finissent en léger repli avant la Fed",
+     "summary": "À la clôture, le CAC 40 recule de 0,43 %, le DAX de 0,16 % et l'Euro Stoxx 50 de 0,23 %. Les investisseurs préfèrent attendre la décision de la Réserve fédérale américaine.",
+     "whyLabel": "En bref",
+     "why": "Quand la Fed s'apprête à agir, les marchés du monde entier retiennent leur souffle.",
+     "image": "",
+     "links": [
+      {
+       "label": "Données Yahoo Finance",
+       "url": "https://finance.yahoo.com/quote/%5EFCHI/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Europe"
+    },
     {
      "category": "Tech US",
      "title": "Lundi : Nvidia recule de près de 6 %, les ennuis comptables du géant des puces pèsent sur le Nasdaq",
@@ -452,6 +565,11 @@ window.EDITIONS = [
     }
    ],
    "quick": [
+    {
+     "text": "Roblox, Instinct/DoorDash et le New York Times face à SpaceXAI : la tech américaine reste très active en marge de la séance (voir l'onglet IA).",
+     "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work",
+     "lang": "EN"
+    },
     {
      "text": "Le bitcoin remonte autour de 47 000 dollars après être brièvement passé sous 42 000 vendredi, son plus bas depuis début 2024 ; Strategy et Coinbase reculent de plus de 6 % à Wall Street.",
      "url": "https://home.saxo/en-sg/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026",
