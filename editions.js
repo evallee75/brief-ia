@@ -1,7 +1,7 @@
 window.EDITIONS = [
  {
   "date": "2026-12-09",
-  "intro": "Ce mercredi : le président de Microsoft alerte sur le risque de perdre le contrôle de l'IA, Google lance Nano Banana 3 pour retoucher les images objet par objet, et la Californie imposera un humain derrière les chatbots du service client.",
+  "intro": "Ce mercredi : le président de Microsoft alerte sur le risque de perdre le contrôle de l'IA, Google lance Nano Banana 3 pour retoucher les images objet par objet, et la Californie imposera un humain derrière les chatbots du service client. Mise à jour du soir : Claude aide à repérer un possible nouvel astre lointain, Canva lance son assistant Cora et Roblox ouvre la création de jeux par l'IA aux jeunes Américains.",
   "stories": [
    {
     "category": "Régulation",
@@ -44,6 +44,81 @@ window.EDITIONS = [
      {
       "label": "Ars Technica",
       "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Science",
+    "title": "Claude aide un étudiant à repérer un possible nouvel objet au-delà de Neptune",
+    "summary": "Un doctorant en astrophysique de l'Université de Toronto a demandé à Claude d'explorer des données publiques de télescopes. En moins de cinq heures, l'IA a écrit un programme qui a repéré un candidat de 700 à 900 km de large, soit environ un tiers du diamètre de Pluton. Une équipe du MIT l'a identifié de son côté.",
+    "whyLabel": "À savoir",
+    "why": "Il s'agit d'un candidat, pas d'une planète naine officielle, et la célèbre « Planète Neuf » n'a pas été trouvée.",
+    "image": "https://assets.claude.com/1ee596bd3c9c64a7795ad56105e4f28d31585c95.jpg",
+    "links": [
+     {
+      "label": "Anthropic",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Outils",
+    "title": "Canva lance Cora, un assistant IA qui crée présentations et publications à partir d'une simple demande",
+    "summary": "Cora construit des projets complets dans l'éditeur de Canva : présentations, publications pour les réseaux sociaux, supports de campagne. Les résultats restent modifiables et l'outil peut suivre la charte graphique d'une marque. Le déploiement commence pour les utilisateurs des offres Free et Pro dans le monde.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Les outils de création grand public intègrent des « agents » qui font le travail à votre place, à partir d'un simple brief.",
+    "image": "",
+    "links": [
+     {
+      "label": "Canva",
+      "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Jeux vidéo",
+    "title": "Roblox : créer un jeu en l'écrivant, ouvert aux joueurs américains de 9 ans et plus",
+    "summary": "Avec « Build », les joueurs américains âgés d'au moins 9 ans et dont l'âge est vérifié peuvent créer des jeux jouables depuis leur téléphone en décrivant ce qu'ils veulent. Plus de 1,3 million de joueurs ont déjà publié plus de 300 000 jeux lors des déploiements précédents.",
+    "whyLabel": "Le contexte",
+    "why": "Le déploiement mondial est prévu pour 2027.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/STK146_Roblox_New.jpg.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "links": [
+     {
+      "label": "The Verge",
+      "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Recherche",
+    "title": "Offrir Claude Code à des chercheurs : 14 % de projets en plus, mais pas plus d'articles publiés",
+    "summary": "Dans une étude aléatoire d'Anthropic, 400 chercheurs en sciences sociales ont reçu deux mois d'accès gratuit à Claude Code, contre 560 dans un groupe témoin. Six mois plus tard, ils avaient lancé 14 % de projets empiriques en plus, mais sans hausse significative du nombre d'articles soumis ou publiés.",
+    "whyLabel": "À savoir",
+    "why": "Les participants citent l'accès aux données et la rédaction, plus que la programmation, comme principaux freins.",
+    "image": "",
+    "links": [
+     {
+      "label": "Anthropic",
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Vidéo",
+    "title": "Alibaba lance HappyWan, un modèle qui génère jusqu'à 45 secondes de vidéo avec dialogues et musique",
+    "summary": "Le modèle produit en une seule fois jusqu'à 45 secondes de vidéo, avec dialogues, musique et effets sonores. On peut lui fournir jusqu'à 70 fichiers de référence (images, vidéos, sons) et modifier une partie de la vidéo. Il est disponible via des partenaires comme fal.",
+    "whyLabel": "En bref",
+    "why": "Les modèles vidéo chinois montent en puissance face aux outils américains.",
+    "image": "",
+    "links": [
+     {
+      "label": "TechNode",
+      "url": "https://technode.com/2026/12/08/alibaba-launches-happywan-video-model-with-45-second-generation-and-70-reference-inputs/",
       "lang": "EN"
      }
     ]
@@ -169,10 +244,20 @@ window.EDITIONS = [
     "text": "Selon OpenRouter, les agents IA représentent 79 % des jetons traités et le prix moyen a baissé de 84 % en un an.",
     "url": "https://openrouter.ai/state-of-ai/2026",
     "lang": "EN"
+   },
+   {
+    "text": "Mecka, une start-up de données d'entraînement pour la robotique, lève 126 millions de dollars (valorisation de 1,4 milliard), deux mois après son tour précédent.",
+    "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+    "lang": "EN"
+   },
+   {
+    "text": "Nothing lance des écouteurs à 199 $ qui enregistrent et transcrivent, avec 300 minutes de transcription gratuites par mois.",
+    "url": "https://www.engadget.com/2339306/nothing-ear-note-earbuds-cost-199-and-come-with-300-monthly-minutes-of-free-transcription/",
+    "lang": "EN"
    }
   ],
   "markets": {
-   "intro": "Wall Street a rebondi mardi : le Nasdaq a gagné 0,84 % et le S&P 500 0,48 %, porté par Microsoft et Cisco, tandis que Nvidia a encore reculé ; les investisseurs attendent la décision de la Fed, attendue en hausse de 0,25 point mercredi.",
+   "intro": "Mercredi, les Bourses européennes ont fini en hausse (CAC 40 +0,79 %, DAX +0,84 %) avant la Fed, et vers 18 h Wall Street était légèrement positif : le Nasdaq 100 gagnait 0,6 % et le S&P 500 0,1 %, avec Nvidia en rebond. La veille, le Nasdaq avait gagné 0,84 % et le S&P 500 0,48 %. ",
    "indices": [
     {
      "name": "Nasdaq Composite",
@@ -212,30 +297,30 @@ window.EDITIONS = [
     {
      "name": "CAC 40",
      "region": "Europe",
-     "value": 8310.46,
-     "changePct": -0.43,
-     "session": "2026-12-08"
+     "value": 8375.78,
+     "changePct": 0.79,
+     "session": "2026-12-09"
     },
     {
      "name": "DAX",
      "region": "Europe",
-     "value": 25758.99,
-     "changePct": -0.16,
-     "session": "2026-12-08"
+     "value": 25975.26,
+     "changePct": 0.84,
+     "session": "2026-12-09"
     },
     {
      "name": "Euro Stoxx 50",
      "region": "Europe",
-     "value": 6173.87,
-     "changePct": -0.23,
-     "session": "2026-12-08"
+     "value": 6210.3,
+     "changePct": 0.59,
+     "session": "2026-12-09"
     },
     {
      "name": "Nikkei 225",
      "region": "Asie",
-     "value": 59354.99,
-     "changePct": -1.1,
-     "session": "2026-12-09"
+     "value": 60012.33,
+     "changePct": 0.65,
+     "session": "2026-12-08"
     },
     {
      "name": "Hang Seng",
@@ -297,6 +382,112 @@ window.EDITIONS = [
     }
    ],
    "stories": [
+    {
+     "region": "Europe",
+     "category": "Europe",
+     "title": "Mercredi : les Bourses européennes terminent en hausse avant la Fed",
+     "summary": "À la clôture, le CAC 40 a gagné 0,79 %, le DAX 0,84 % et l'Euro Stoxx 50 0,59 %. En séance, Bloomberg relevait déjà une progression de 0,7 % du Stoxx Europe 600. Les investisseurs attendent la décision de la Fed.",
+     "whyLabel": "Le contexte",
+     "why": "La veille, les Bourses européennes avaient reculé, plombées notamment par Thyssenkrupp.",
+     "image": "",
+     "links": [
+      {
+       "label": "Bloomberg via Swissinfo",
+       "url": "https://www.swissinfo.ch/eng/stocks-rise-before-fed-decision-as-nvidia-rebounds:-markets-wrap/92509541",
+       "lang": "EN"
+      }
+     ]
+    },
+    {
+     "region": "Amérique",
+     "category": "Nasdaq",
+     "title": "Mercredi : Wall Street en légère hausse avant la Fed, la tech en tête",
+     "summary": "Vers 17 h (11 h à New York), le Nasdaq 100 gagnait 0,6 % et le S&P 500 0,1 %, le Dow Jones étant quasi stable. Le rendement des obligations américaines à 10 ans reculait de 5 points de base, à 4,97 %.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "La Fed annonce sa décision à 20 h, heure de Paris, suivie de la conférence de presse de son président Kevin Warsh. Les marchés tablent sur une hausse de taux en décembre, puis au moins deux autres en 2027.",
+     "image": "",
+     "links": [
+      {
+       "label": "Bloomberg via Swissinfo",
+       "url": "https://www.swissinfo.ch/eng/stocks-rise-before-fed-decision-as-nvidia-rebounds:-markets-wrap/92509541",
+       "lang": "EN"
+      }
+     ]
+    },
+    {
+     "region": "Amérique",
+     "category": "Tech US",
+     "title": "Mercredi : Nvidia rebondit d'environ 3 % après des informations sur le dépôt de ses comptes",
+     "summary": "Le titre gagnait 2,7 % en séance après un article de Semafor selon lequel le groupe serait en passe de déposer ses comptes trimestriels avant la date limite de mercredi. Nvidia avait retardé ce dépôt en évoquant des faiblesses de contrôle interne.",
+     "whyLabel": "Le contexte",
+     "why": "C'est le premier retard de ce type pour le groupe depuis 2006.",
+     "image": "https://247wallst.com/wp-content/uploads/2026/08/shutterstock_2648988839.jpg",
+     "links": [
+      {
+       "label": "Bloomberg via Swissinfo",
+       "url": "https://www.swissinfo.ch/eng/stocks-rise-before-fed-decision-as-nvidia-rebounds:-markets-wrap/92509541",
+       "lang": "EN"
+      },
+      {
+       "label": "24/7 Wall St.",
+       "url": "https://247wallst.com/investing/2026/12/05/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-should-no-longer-be-relied-upon/",
+       "lang": "EN"
+      }
+     ]
+    },
+    {
+     "region": "Amérique",
+     "category": "S&P 500",
+     "title": "Mercredi : Lululemon chute après l'arrivée de son nouveau patron, Broadcom et Adobe attendus ce soir",
+     "summary": "Lululemon perdait environ 9 % avant l'ouverture : l'entreprise abandonne les chaussures et a abaissé ses prévisions, et son nouveau directeur général prévoit encore un an pour redresser la situation. À l'inverse, Aerovironment gagnait environ 16 % et Synopsys 5,8 % avant l'ouverture.",
+     "whyLabel": "À savoir",
+     "why": "Broadcom et Adobe publient leurs résultats après la clôture de Wall Street, et l'inflation de novembre sort jeudi.",
+     "image": "",
+     "links": [
+      {
+       "label": "The Company Chronicle",
+       "url": "https://thecompanychronicle.com/story/before-the-bell-december-9-2026",
+       "lang": "EN"
+      },
+      {
+       "label": "Bloomberg via Swissinfo",
+       "url": "https://www.swissinfo.ch/eng/stocks-rise-before-fed-decision-as-nvidia-rebounds:-markets-wrap/92509541",
+       "lang": "EN"
+      }
+     ]
+    },
+    {
+     "region": "Europe",
+     "category": "Europe",
+     "title": "Mercredi : ASML s'inquiète de nouvelles restrictions américaines, Meta visé par une enquête sur WhatsApp",
+     "summary": "Le fabricant néerlandais de machines à puces ASML a averti que de nouvelles limites américaines sur les ventes d'équipements à la Chine pourraient entamer son avance technologique. Meta, de son côté, fait l'objet d'une enquête pour avoir, selon les accusations, bloqué des assistants IA concurrents sur WhatsApp.",
+     "whyLabel": "À savoir",
+     "why": "Ces informations sont rapportées par Bloomberg ; elles viennent s'ajouter aux tensions déjà fortes autour des puces et de l'IA.",
+     "image": "",
+     "links": [
+      {
+       "label": "Bloomberg via Swissinfo",
+       "url": "https://www.swissinfo.ch/eng/stocks-rise-before-fed-decision-as-nvidia-rebounds:-markets-wrap/92509541",
+       "lang": "EN"
+      }
+     ]
+    },
+    {
+     "region": "Asie",
+     "category": "Asie",
+     "title": "Mercredi : l'Asie termine en baisse, le Kospi perd 1,3 % avec Samsung",
+     "summary": "La Bourse sud-coréenne a reculé de 1,3 %, pénalisée par une chute de 2,5 % de Samsung Electronics. Les marchés asiatiques ont terminé globalement en repli, avant la décision de la Fed.",
+     "whyLabel": "Le contexte",
+     "why": "Samsung est par ailleurs en train de racheter Modexus, spécialiste du refroidissement de centres de données, pour 14,5 milliards de dollars.",
+     "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/HBS7UVTQY5DTHGHFYJTZ2QGPQY.jpg?api_key=clickondetroit_06f87fefb2123598",
+     "links": [
+      {
+       "label": "AP via Click on Detroit",
+       "url": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/",
+       "lang": "EN"
+      }
+     ]
+    },
     {
      "category": "Nasdaq",
      "title": "Wall Street rebondit : le Nasdaq gagne 0,84 % et le S&P 500 0,48 %",
@@ -431,6 +622,16 @@ window.EDITIONS = [
     }
    ],
    "quick": [
+    {
+     "text": "Le bitcoin gagne 6,6 % à environ 50 548 dollars et l'or 0,9 % à 3 793 dollars l'once, en séance mercredi.",
+     "url": "https://www.swissinfo.ch/eng/stocks-rise-before-fed-decision-as-nvidia-rebounds:-markets-wrap/92509541",
+     "lang": "EN"
+    },
+    {
+     "text": "Chewy relève ses prévisions de ventes et Campbell's dépasse les attentes de chiffre d'affaires.",
+     "url": "https://www.swissinfo.ch/eng/stocks-rise-before-fed-decision-as-nvidia-rebounds:-markets-wrap/92509541",
+     "lang": "EN"
+    },
     {
      "text": "Le pétrole reste élevé : le Brent à 90,80 dollars le baril et le brut américain à 82,33 dollars.",
      "url": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/",

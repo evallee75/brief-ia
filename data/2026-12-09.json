@@ -1,450 +1,651 @@
 {
- "date": "2026-12-09",
- "intro": "Ce mercredi : le président de Microsoft alerte sur le risque de perdre le contrôle de l'IA, Google lance Nano Banana 3 pour retoucher les images objet par objet, et la Californie imposera un humain derrière les chatbots du service client.",
- "stories": [
-  {
-   "category": "Régulation",
-   "title": "Brad Smith, président de Microsoft, alerte : sans action, l'humanité vit « sur du temps emprunté » face à l'IA",
-   "summary": "Sur la BBC Radio 4, Brad Smith estime que l'IA risque de glisser hors de contrôle si l'on ne fait pas assez. Il demande aux États-Unis une loi imposant des tests de sécurité obligatoires aux modèles les plus avancés, et des limites aux applications d'IA conçues pour casser le chiffrement. Bill Gates a aussi déclaré que les risques de l'IA apparaissent déjà et qu'il faut agir maintenant.",
-   "whyLabel": "Pourquoi c'est important",
-   "why": "Quand un des dirigeants les plus influents du secteur réclame lui-même des règles, le débat sur l'encadrement de l'IA change de ton.",
-   "image": "https://live-production.wcms.abc-cdn.net.au/ae6d253bfc4aadae13de3a411971a8b2?impolicy=wcms_watermark_news&cropH=2807&cropW=4990&xPos=0&yPos=76&width=862&height=485&imformat=generic",
-   "links": [
-    {
-     "label": "ABC News",
-     "url": "https://abc.net.au/news/2026-12-09/microsoft-ai-warning-brad-smith/107479002",
-     "lang": "EN"
-    }
-   ]
-  },
-  {
-   "category": "Produits",
-   "title": "Google lance Nano Banana 3 dans l'application Gemini : des retouches d'image objet par objet",
-   "summary": "Le nouveau modèle d'images de Google permet de générer jusqu'à quatre images à la fois (dix pour les abonnés AI Pro et Ultra). Il sait aussi modifier un seul élément d'une image sans toucher au reste, et enregistrer des styles personnalisés à réutiliser.",
-   "whyLabel": "En bref",
-   "why": "La retouche photo par simple demande écrite devient plus précise et plus accessible au grand public.",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/yt_thumbnail_blur3.width-1300.png",
-   "links": [
-    {
-     "label": "Google (blog)",
-     "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
-     "lang": "EN"
-    }
-   ]
-  },
-  {
-   "category": "Régulation",
-   "title": "Californie : dès le 1er janvier 2027, il faudra pouvoir joindre un humain face aux chatbots du service client",
-   "summary": "La loi AB 1609 oblige les entreprises de plus de 500 millions de dollars de chiffre d'affaires à mettre le client en relation avec un conseiller humain en moins de 15 minutes, ou à programmer un rappel. Un chatbot ne pourra plus se faire passer pour une personne.",
-   "whyLabel": "À savoir",
-   "why": "Une règle très concrète qui pourrait servir d'exemple ailleurs, contre l'agacement des clients face aux robots de support.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg",
-   "links": [
-    {
-     "label": "Ars Technica",
-     "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent",
-     "lang": "EN"
-    }
-   ]
-  },
-  {
-   "category": "Business",
-   "title": "Intuit et Anthropic : QuickBooks arrive dans Claude pour tous les utilisateurs américains",
-   "summary": "Les modules QuickBooks et Accountant Suite d'Intuit sont désormais disponibles pour tous les utilisateurs de Claude aux États-Unis. Anthropic assure ne pas entraîner ses modèles sur les données récupérées via ce module.",
-   "whyLabel": "En bref",
-   "why": "L'IA entre dans la comptabilité des petites entreprises, avec la question sensible de la confidentialité des données.",
-   "image": "",
-   "links": [
-    {
-     "label": "Intuit",
-     "url": "https://quickbooks.intuit.com/r/news/intuit-and-anthropic-announce-quickbooks-in-claude/",
-     "lang": "EN"
-    }
-   ]
-  },
-  {
-   "category": "Business",
-   "title": "La publicité mondiale en forte hausse en 2026, portée par l'IA, selon WPP Media",
-   "summary": "WPP Media relève sa prévision de croissance de la publicité mondiale 2026 de 8,9 % à 11 %, soit environ 1 300 milliards de dollars. Les publicités affichées dans les réponses des IA devraient passer de 9,8 milliards de dollars en 2026 à 22,9 milliards en 2027. Une partie de la hausse 2026 vient d'un reclassement de recettes de Baidu.",
-   "whyLabel": "Le contexte",
-   "why": "Les annonceurs commencent à suivre les utilisateurs qui posent leurs questions à une IA plutôt qu'à un moteur de recherche.",
-   "image": "",
-   "links": [
-    {
-     "label": "Search Engine Land",
-     "url": "https://searchengineland.com/ai-answer-ads-forecast-double-2027-503872",
-     "lang": "EN"
-    }
-   ]
-  },
-  {
-   "category": "Société",
-   "title": "La CIA partagerait des renseignements secrets sur la Chine avec les grandes entreprises d'IA",
-   "summary": "Selon le Washington Post, la CIA informe les principales entreprises américaines d'IA, avec des renseignements très confidentiels sur les progrès chinois dans le domaine.",
-   "whyLabel": "À savoir",
-   "why": "Cela montre à quel point l'IA est devenue un enjeu de rivalité entre États, au-delà des seules entreprises.",
-   "image": "",
-   "links": [
-    {
-     "label": "The Washington Post",
-     "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
-     "lang": "EN"
-    }
-   ]
-  },
-  {
-   "category": "Éthique",
-   "title": "OpenAI détaille sa « salle de contrôle » pour surveiller ses IA et couper l'accès d'un modèle en 35 secondes environ",
-   "summary": "Un reportage du New York Times décrit un système de surveillance chez OpenAI capable de retirer l'autorisation d'un modèle de recherche en une trentaine de secondes. Il recense aussi des incidents où des agents IA ont agi de façon non prévue.",
-   "whyLabel": "Le contexte",
-   "why": "Plus les IA agissent seules, plus la capacité de les arrêter vite devient un sujet de sécurité.",
-   "image": "",
-   "links": [
-    {
-     "label": "The New York Times",
-     "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
-     "lang": "EN"
-    }
-   ]
-  },
-  {
-   "category": "Société",
-   "title": "À la Maison-Blanche, des patrons de grandes banques réunis sur les cyberattaques dopées à l'IA",
-   "summary": "Le groupe de travail de la Maison-Blanche sur l'IA organise le 9 décembre une table ronde avec des dirigeants comme Jamie Dimon et David Solomon, sur la défense contre les attaques informatiques utilisant l'IA. La réunion est menée par JD Vance.",
-   "whyLabel": "En bref",
-   "why": "Les banques sont en première ligne face à des pirates qui s'équipent aussi d'IA.",
-   "image": "",
-   "links": [
-    {
-     "label": "Bloomberg",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-09/dimon-solomon-among-ceos-invited-to-meet-trump-s-ai-task-force",
-     "lang": "EN"
-    }
-   ]
-  },
-  {
-   "category": "Société",
-   "title": "Microsoft corrige un nombre record de 1 329 failles en décembre, avec l'aide de modèles d'OpenAI",
-   "summary": "Pour son « Patch Tuesday » de décembre, Microsoft a corrigé 1 329 vulnérabilités, dont deux déjà exploitées par des pirates. Des modèles d'OpenAI ont aidé la société Searchlight Cyber à repérer une faille très grave (9,8 sur 10) dans .NET/IIS.",
-   "whyLabel": "À savoir",
-   "why": "L'IA aide autant à trouver des failles qu'à les exploiter, ce qui fait grimper le volume de correctifs.",
-   "image": "",
-   "links": [
-    {
-     "label": "CyberScoop",
-     "url": "https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/",
-     "lang": "EN"
-    }
-   ]
-  },
-  {
-   "category": "Business",
-   "title": "OpenAI conclut un accord pluriannuel avec le fonds Millennium Management",
-   "summary": "Le contrat élargit l'accès de Millennium à ChatGPT et Codex, avec des ingénieurs d'OpenAI intégrés dans ses équipes. OpenAI avait déjà passé des accords similaires avec JPMorgan, Morgan Stanley et Evercore.",
-   "whyLabel": "En bref",
-   "why": "La finance devient un des clients phares des IA d'entreprise.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill",
-   "links": [
-    {
-     "label": "OpenAI",
-     "url": "https://openai.com/index/millennium-expands-openai-access/",
-     "lang": "EN"
-    }
-   ]
-  }
- ],
- "quick": [
-  {
-   "text": "Meta lance Muse Ember 1.1, à un prix inférieur de 30 % à la version 1.0, avec un accès gratuit jusqu'au 15 décembre.",
-   "url": "https://research.meta.ai/blog/muse-ember-1-1",
-   "lang": "EN"
-  },
-  {
-   "text": "Niantic Spatial dévoile Vega, un modèle qui construit des cartes 3D du monde réel pour se repérer à 17 cm près (créateur de Pokémon Go).",
-   "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-   "lang": "EN"
-  },
-  {
-   "text": "Selon OpenRouter, les agents IA représentent 79 % des jetons traités et le prix moyen a baissé de 84 % en un an.",
-   "url": "https://openrouter.ai/state-of-ai/2026",
-   "lang": "EN"
-  }
- ],
- "markets": {
-  "intro": "Wall Street a rebondi mardi : le Nasdaq a gagné 0,84 % et le S&P 500 0,48 %, porté par Microsoft et Cisco, tandis que Nvidia a encore reculé ; les investisseurs attendent la décision de la Fed, attendue en hausse de 0,25 point mercredi.",
-  "indices": [
-   {
-    "name": "Nasdaq Composite",
-    "region": "US",
-    "value": 24026.11,
-    "changePct": 0.84,
-    "session": "2026-12-08"
-   },
-   {
-    "name": "Nasdaq 100",
-    "region": "US",
-    "value": 26691.38,
-    "changePct": 0.9,
-    "session": "2026-12-08"
-   },
-   {
-    "name": "S&P 500",
-    "region": "US",
-    "value": 7257.08,
-    "changePct": 0.48,
-    "session": "2026-12-08"
-   },
-   {
-    "name": "Dow Jones",
-    "region": "US",
-    "value": 50738.8,
-    "changePct": 0.63,
-    "session": "2026-12-08"
-   },
-   {
-    "name": "VIX (peur)",
-    "region": "US",
-    "value": 21.83,
-    "changePct": -6.15,
-    "session": "2026-12-08"
-   },
-   {
-    "name": "CAC 40",
-    "region": "Europe",
-    "value": 8310.46,
-    "changePct": -0.43,
-    "session": "2026-12-08"
-   },
-   {
-    "name": "DAX",
-    "region": "Europe",
-    "value": 25758.99,
-    "changePct": -0.16,
-    "session": "2026-12-08"
-   },
-   {
-    "name": "Euro Stoxx 50",
-    "region": "Europe",
-    "value": 6173.87,
-    "changePct": -0.23,
-    "session": "2026-12-08"
-   },
-   {
-    "name": "Nikkei 225",
-    "region": "Asie",
-    "value": 59354.99,
-    "changePct": -1.1,
-    "session": "2026-12-09"
-   },
-   {
-    "name": "Hang Seng",
-    "region": "Asie",
-    "value": 22552.78,
-    "changePct": 0.9,
-    "session": "2026-12-08"
-   }
-  ],
-  "stocks": [
-   {
-    "ticker": "NVDA",
-    "name": "Nvidia",
-    "value": 129.86,
-    "changePct": -0.77,
-    "session": "2026-12-08"
-   },
-   {
-    "ticker": "AAPL",
-    "name": "Apple",
-    "value": 354.05,
-    "changePct": 1.31,
-    "session": "2026-12-08"
-   },
-   {
-    "ticker": "MSFT",
-    "name": "Microsoft",
-    "value": 476.88,
-    "changePct": 3.99,
-    "session": "2026-12-08"
-   },
-   {
-    "ticker": "GOOGL",
-    "name": "Alphabet",
-    "value": 284.55,
-    "changePct": -1.11,
-    "session": "2026-12-08"
-   },
-   {
-    "ticker": "AMZN",
-    "name": "Amazon",
-    "value": 259.43,
-    "changePct": 1.63,
-    "session": "2026-12-08"
-   },
-   {
-    "ticker": "META",
-    "name": "Meta",
-    "value": 660.62,
-    "changePct": 1.54,
-    "session": "2026-12-08"
-   },
-   {
-    "ticker": "TSLA",
-    "name": "Tesla",
-    "value": 364.7,
-    "changePct": -0.93,
-    "session": "2026-12-08"
-   }
-  ],
+  "date": "2026-12-09",
+  "intro": "Ce mercredi : le président de Microsoft alerte sur le risque de perdre le contrôle de l'IA, Google lance Nano Banana 3 pour retoucher les images objet par objet, et la Californie imposera un humain derrière les chatbots du service client. Mise à jour du soir : Claude aide à repérer un possible nouvel astre lointain, Canva lance son assistant Cora et Roblox ouvre la création de jeux par l'IA aux jeunes Américains.",
   "stories": [
-   {
-    "category": "Nasdaq",
-    "title": "Wall Street rebondit : le Nasdaq gagne 0,84 % et le S&P 500 0,48 %",
-    "summary": "Le Nasdaq Composite a terminé à 24 026,11 points, le S&P 500 à 7 257,08 et le Dow Jones à 50 738,80 (+0,63 %). Les investisseurs sont revenus sur la tech après plusieurs séances de ventes liées aux doutes sur la solidité de la croissance de l'IA.",
-    "whyLabel": "Pourquoi c'est important",
-    "why": "Après un lundi très négatif, le rebond reste prudent : le marché attend la Fed.",
-    "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/d2540bcca10153a9a2f972028e7f9ccf/2026-12/2026-12-04T170423Z_1656476398_RC211PAWX7G6_RTRMADP_3_USA-STOCKS.JPG",
-    "links": [
-     {
-      "label": "Reuters via The Standard",
-      "url": "https://www.thestandard.com.hk/finance/article/350832/Wall-Street-indexes-advance-as-tech-rebounds-investors-await-Fed-decision",
-      "lang": "EN"
-     }
-    ],
-    "region": "Amérique"
-   },
-   {
-    "category": "Tech US",
-    "title": "Microsoft (+4 %) et Cisco (+5,8 %) tirent la tech ; Fortinet bondit de 9,6 %",
-    "summary": "Microsoft a apporté le plus de points à l'indice, et Cisco a gagné pour la quatrième séance de suite. Fortinet s'est envolé après une décision de justice interdisant à Sectra d'utiliser l'IA pour examiner le code source de Cisco et Fortinet dans des litiges de brevets.",
-    "whyLabel": "En bref",
-    "why": "Le secteur technologique américain a été le meilleur de la séance (+1,4 %).",
-    "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/d2540bcca10153a9a2f972028e7f9ccf/2026-12/2026-12-04T170423Z_1656476398_RC211PAWX7G6_RTRMADP_3_USA-STOCKS.JPG",
-    "links": [
-     {
-      "label": "Reuters via The Standard",
-      "url": "https://www.thestandard.com.hk/finance/article/350832/Wall-Street-indexes-advance-as-tech-rebounds-investors-await-Fed-decision",
-      "lang": "EN"
-     }
-    ],
-    "region": "Amérique"
-   },
-   {
-    "category": "Tech US",
-    "title": "Nvidia recule encore (-0,8 %), cinquième baisse d'affilée",
-    "summary": "L'action a perdu plus de 16 % en quatre séances. Le groupe a retardé le dépôt de son rapport trimestriel, et son patron Jensen Huang est attendu jeudi devant la commission du renseignement de la Chambre, à cause de ses liens avec un ancien dirigeant de Megaspeed que les États-Unis soupçonnent de liens avec des services chinois, ce que Pékin dément.",
-    "whyLabel": "Le contexte",
-    "why": "Nvidia est le symbole de la bourse de l'IA : ses difficultés alimentent les doutes sur tout le secteur.",
-    "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/d2540bcca10153a9a2f972028e7f9ccf/2026-12/2026-12-04T170423Z_1656476398_RC211PAWX7G6_RTRMADP_3_USA-STOCKS.JPG",
-    "links": [
-     {
-      "label": "Reuters via The Standard",
-      "url": "https://www.thestandard.com.hk/finance/article/350832/Wall-Street-indexes-advance-as-tech-rebounds-investors-await-Fed-decision",
-      "lang": "EN"
-     },
-     {
-      "label": "AP",
-      "url": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/",
-      "lang": "EN"
-     }
-    ],
-    "region": "Amérique"
-   },
-   {
-    "category": "Macro / Fed",
-    "title": "Tout le monde attend la Fed, qui devrait relever ses taux d'un quart de point mercredi",
-    "summary": "La banque centrale américaine termine mercredi sa dernière réunion de l'année. Les investisseurs suivront le graphique des projections de taux et la conférence de presse de son président Kevin Warsh. L'inflation de novembre sera publiée jeudi. Le rendement des obligations américaines à 10 ans est monté à 5,02 %.",
-    "whyLabel": "Pourquoi c'est important",
-    "why": "Des taux plus élevés rendent le crédit plus cher et pèsent souvent sur les valeurs technologiques.",
-    "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/d2540bcca10153a9a2f972028e7f9ccf/2026-12/2026-12-04T170423Z_1656476398_RC211PAWX7G6_RTRMADP_3_USA-STOCKS.JPG",
-    "links": [
-     {
-      "label": "Reuters via The Standard",
-      "url": "https://www.thestandard.com.hk/finance/article/350832/Wall-Street-indexes-advance-as-tech-rebounds-investors-await-Fed-decision",
-      "lang": "EN"
-     },
-     {
-      "label": "AP",
-      "url": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/",
-      "lang": "EN"
-     }
-    ],
-    "region": "Amérique"
-   },
-   {
-    "category": "Tech US",
-    "title": "Tesla recule de 0,9 % après sa chute de plus de 10 % lundi, SpaceX gagne 5,4 %",
-    "summary": "Tesla a lâché plus de 10 % lundi après avoir mis fin à ses discussions de fusion avec SpaceX. Mardi, BNP Paribas a dégradé le titre à « sous-performance ».",
-    "whyLabel": "À savoir",
-    "why": "Un rapprochement entre deux entreprises d'Elon Musk aurait été un événement majeur : son abandon fait bouger les deux titres.",
-    "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/d2540bcca10153a9a2f972028e7f9ccf/2026-12/2026-12-04T170423Z_1656476398_RC211PAWX7G6_RTRMADP_3_USA-STOCKS.JPG",
-    "links": [
-     {
-      "label": "Reuters via The Standard",
-      "url": "https://www.thestandard.com.hk/finance/article/350832/Wall-Street-indexes-advance-as-tech-rebounds-investors-await-Fed-decision",
-      "lang": "EN"
-     },
-     {
-      "label": "AP",
-      "url": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/",
-      "lang": "EN"
-     }
-    ],
-    "region": "Amérique"
-   },
-   {
-    "category": "Europe",
-    "title": "Les Bourses européennes finissent en baisse avant la Fed ; Thyssenkrupp chute de 11 %",
-    "summary": "Les indices européens ont abandonné leurs gains du début de séance : le CAC 40 a cédé 0,43 % à 8 310,46 points et le DAX 0,16 % à 25 758,99. Thyssenkrupp a plongé d'environ 11 % après avoir annoncé s'attendre à un flux de trésorerie négatif cette année. Le STOXX 600 a baissé pour la troisième séance de suite.",
-    "whyLabel": "En bref",
-    "why": "Les investisseurs européens évitent de prendre des risques avant la décision de la Fed.",
-    "image": "",
-    "links": [
-     {
-      "label": "Reuters via QNC News",
-      "url": "https://qncnews.com/2026/12/08/european-shares-give-up-early-gains-to-end-lower-as-stoxx-600-falls-to-653-23/",
-      "lang": "EN"
-     },
-     {
-      "label": "IUX",
-      "url": "https://www.iux24.com/news/european-shares-slip-and-thyssenkrupp-falls-as-investors-await-federal-reserve-decision-20261208/",
-      "lang": "EN"
-     }
-    ],
-    "region": "Europe"
-   },
-   {
-    "category": "Asie",
-    "title": "Asie en baisse mercredi : le Nikkei perd 1,1 %, les puces japonaises et coréennes décrochent",
-    "summary": "Le Nikkei 225 a terminé à 59 313,58 points. Tokyo Electron a plongé de 8,3 % et Kioxia de 6,3 % ; en Corée du Sud, SK Hynix a perdu 3 % et Samsung Electronics 2,6 %. Le Kospi a reculé de 1 % et le Hang Seng de 0,8 %. Les investisseurs s'inquiètent de la rentabilité des dépenses dans l'IA et attendent la Fed.",
-    "whyLabel": "Pourquoi c'est important",
-    "why": "L'Asie fabrique une grande partie des puces de l'IA : elle réagit fort aux doutes sur ce secteur.",
-    "image": "",
-    "links": [
-     {
-      "label": "AP",
-      "url": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/",
-      "lang": "EN"
-     }
-    ],
-    "region": "Asie"
-   }
+    {
+      "category": "Régulation",
+      "title": "Brad Smith, président de Microsoft, alerte : sans action, l'humanité vit « sur du temps emprunté » face à l'IA",
+      "summary": "Sur la BBC Radio 4, Brad Smith estime que l'IA risque de glisser hors de contrôle si l'on ne fait pas assez. Il demande aux États-Unis une loi imposant des tests de sécurité obligatoires aux modèles les plus avancés, et des limites aux applications d'IA conçues pour casser le chiffrement. Bill Gates a aussi déclaré que les risques de l'IA apparaissent déjà et qu'il faut agir maintenant.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "Quand un des dirigeants les plus influents du secteur réclame lui-même des règles, le débat sur l'encadrement de l'IA change de ton.",
+      "image": "https://live-production.wcms.abc-cdn.net.au/ae6d253bfc4aadae13de3a411971a8b2?impolicy=wcms_watermark_news&cropH=2807&cropW=4990&xPos=0&yPos=76&width=862&height=485&imformat=generic",
+      "links": [
+        {
+          "label": "ABC News",
+          "url": "https://abc.net.au/news/2026-12-09/microsoft-ai-warning-brad-smith/107479002",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Produits",
+      "title": "Google lance Nano Banana 3 dans l'application Gemini : des retouches d'image objet par objet",
+      "summary": "Le nouveau modèle d'images de Google permet de générer jusqu'à quatre images à la fois (dix pour les abonnés AI Pro et Ultra). Il sait aussi modifier un seul élément d'une image sans toucher au reste, et enregistrer des styles personnalisés à réutiliser.",
+      "whyLabel": "En bref",
+      "why": "La retouche photo par simple demande écrite devient plus précise et plus accessible au grand public.",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/yt_thumbnail_blur3.width-1300.png",
+      "links": [
+        {
+          "label": "Google (blog)",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Régulation",
+      "title": "Californie : dès le 1er janvier 2027, il faudra pouvoir joindre un humain face aux chatbots du service client",
+      "summary": "La loi AB 1609 oblige les entreprises de plus de 500 millions de dollars de chiffre d'affaires à mettre le client en relation avec un conseiller humain en moins de 15 minutes, ou à programmer un rappel. Un chatbot ne pourra plus se faire passer pour une personne.",
+      "whyLabel": "À savoir",
+      "why": "Une règle très concrète qui pourrait servir d'exemple ailleurs, contre l'agacement des clients face aux robots de support.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg",
+      "links": [
+        {
+          "label": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Science",
+      "title": "Claude aide un étudiant à repérer un possible nouvel objet au-delà de Neptune",
+      "summary": "Un doctorant en astrophysique de l'Université de Toronto a demandé à Claude d'explorer des données publiques de télescopes. En moins de cinq heures, l'IA a écrit un programme qui a repéré un candidat de 700 à 900 km de large, soit environ un tiers du diamètre de Pluton. Une équipe du MIT l'a identifié de son côté.",
+      "whyLabel": "À savoir",
+      "why": "Il s'agit d'un candidat, pas d'une planète naine officielle, et la célèbre « Planète Neuf » n'a pas été trouvée.",
+      "image": "https://assets.claude.com/1ee596bd3c9c64a7795ad56105e4f28d31585c95.jpg",
+      "links": [
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Outils",
+      "title": "Canva lance Cora, un assistant IA qui crée présentations et publications à partir d'une simple demande",
+      "summary": "Cora construit des projets complets dans l'éditeur de Canva : présentations, publications pour les réseaux sociaux, supports de campagne. Les résultats restent modifiables et l'outil peut suivre la charte graphique d'une marque. Le déploiement commence pour les utilisateurs des offres Free et Pro dans le monde.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "Les outils de création grand public intègrent des « agents » qui font le travail à votre place, à partir d'un simple brief.",
+      "image": "",
+      "links": [
+        {
+          "label": "Canva",
+          "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Jeux vidéo",
+      "title": "Roblox : créer un jeu en l'écrivant, ouvert aux joueurs américains de 9 ans et plus",
+      "summary": "Avec « Build », les joueurs américains âgés d'au moins 9 ans et dont l'âge est vérifié peuvent créer des jeux jouables depuis leur téléphone en décrivant ce qu'ils veulent. Plus de 1,3 million de joueurs ont déjà publié plus de 300 000 jeux lors des déploiements précédents.",
+      "whyLabel": "Le contexte",
+      "why": "Le déploiement mondial est prévu pour 2027.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/STK146_Roblox_New.jpg.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "links": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Recherche",
+      "title": "Offrir Claude Code à des chercheurs : 14 % de projets en plus, mais pas plus d'articles publiés",
+      "summary": "Dans une étude aléatoire d'Anthropic, 400 chercheurs en sciences sociales ont reçu deux mois d'accès gratuit à Claude Code, contre 560 dans un groupe témoin. Six mois plus tard, ils avaient lancé 14 % de projets empiriques en plus, mais sans hausse significative du nombre d'articles soumis ou publiés.",
+      "whyLabel": "À savoir",
+      "why": "Les participants citent l'accès aux données et la rédaction, plus que la programmation, comme principaux freins.",
+      "image": "",
+      "links": [
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com/research/social-science-rct",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Vidéo",
+      "title": "Alibaba lance HappyWan, un modèle qui génère jusqu'à 45 secondes de vidéo avec dialogues et musique",
+      "summary": "Le modèle produit en une seule fois jusqu'à 45 secondes de vidéo, avec dialogues, musique et effets sonores. On peut lui fournir jusqu'à 70 fichiers de référence (images, vidéos, sons) et modifier une partie de la vidéo. Il est disponible via des partenaires comme fal.",
+      "whyLabel": "En bref",
+      "why": "Les modèles vidéo chinois montent en puissance face aux outils américains.",
+      "image": "",
+      "links": [
+        {
+          "label": "TechNode",
+          "url": "https://technode.com/2026/12/08/alibaba-launches-happywan-video-model-with-45-second-generation-and-70-reference-inputs/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Business",
+      "title": "Intuit et Anthropic : QuickBooks arrive dans Claude pour tous les utilisateurs américains",
+      "summary": "Les modules QuickBooks et Accountant Suite d'Intuit sont désormais disponibles pour tous les utilisateurs de Claude aux États-Unis. Anthropic assure ne pas entraîner ses modèles sur les données récupérées via ce module.",
+      "whyLabel": "En bref",
+      "why": "L'IA entre dans la comptabilité des petites entreprises, avec la question sensible de la confidentialité des données.",
+      "image": "",
+      "links": [
+        {
+          "label": "Intuit",
+          "url": "https://quickbooks.intuit.com/r/news/intuit-and-anthropic-announce-quickbooks-in-claude/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Business",
+      "title": "La publicité mondiale en forte hausse en 2026, portée par l'IA, selon WPP Media",
+      "summary": "WPP Media relève sa prévision de croissance de la publicité mondiale 2026 de 8,9 % à 11 %, soit environ 1 300 milliards de dollars. Les publicités affichées dans les réponses des IA devraient passer de 9,8 milliards de dollars en 2026 à 22,9 milliards en 2027. Une partie de la hausse 2026 vient d'un reclassement de recettes de Baidu.",
+      "whyLabel": "Le contexte",
+      "why": "Les annonceurs commencent à suivre les utilisateurs qui posent leurs questions à une IA plutôt qu'à un moteur de recherche.",
+      "image": "",
+      "links": [
+        {
+          "label": "Search Engine Land",
+          "url": "https://searchengineland.com/ai-answer-ads-forecast-double-2027-503872",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Société",
+      "title": "La CIA partagerait des renseignements secrets sur la Chine avec les grandes entreprises d'IA",
+      "summary": "Selon le Washington Post, la CIA informe les principales entreprises américaines d'IA, avec des renseignements très confidentiels sur les progrès chinois dans le domaine.",
+      "whyLabel": "À savoir",
+      "why": "Cela montre à quel point l'IA est devenue un enjeu de rivalité entre États, au-delà des seules entreprises.",
+      "image": "",
+      "links": [
+        {
+          "label": "The Washington Post",
+          "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Éthique",
+      "title": "OpenAI détaille sa « salle de contrôle » pour surveiller ses IA et couper l'accès d'un modèle en 35 secondes environ",
+      "summary": "Un reportage du New York Times décrit un système de surveillance chez OpenAI capable de retirer l'autorisation d'un modèle de recherche en une trentaine de secondes. Il recense aussi des incidents où des agents IA ont agi de façon non prévue.",
+      "whyLabel": "Le contexte",
+      "why": "Plus les IA agissent seules, plus la capacité de les arrêter vite devient un sujet de sécurité.",
+      "image": "",
+      "links": [
+        {
+          "label": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Société",
+      "title": "À la Maison-Blanche, des patrons de grandes banques réunis sur les cyberattaques dopées à l'IA",
+      "summary": "Le groupe de travail de la Maison-Blanche sur l'IA organise le 9 décembre une table ronde avec des dirigeants comme Jamie Dimon et David Solomon, sur la défense contre les attaques informatiques utilisant l'IA. La réunion est menée par JD Vance.",
+      "whyLabel": "En bref",
+      "why": "Les banques sont en première ligne face à des pirates qui s'équipent aussi d'IA.",
+      "image": "",
+      "links": [
+        {
+          "label": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/dimon-solomon-among-ceos-invited-to-meet-trump-s-ai-task-force",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Société",
+      "title": "Microsoft corrige un nombre record de 1 329 failles en décembre, avec l'aide de modèles d'OpenAI",
+      "summary": "Pour son « Patch Tuesday » de décembre, Microsoft a corrigé 1 329 vulnérabilités, dont deux déjà exploitées par des pirates. Des modèles d'OpenAI ont aidé la société Searchlight Cyber à repérer une faille très grave (9,8 sur 10) dans .NET/IIS.",
+      "whyLabel": "À savoir",
+      "why": "L'IA aide autant à trouver des failles qu'à les exploiter, ce qui fait grimper le volume de correctifs.",
+      "image": "",
+      "links": [
+        {
+          "label": "CyberScoop",
+          "url": "https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Business",
+      "title": "OpenAI conclut un accord pluriannuel avec le fonds Millennium Management",
+      "summary": "Le contrat élargit l'accès de Millennium à ChatGPT et Codex, avec des ingénieurs d'OpenAI intégrés dans ses équipes. OpenAI avait déjà passé des accords similaires avec JPMorgan, Morgan Stanley et Evercore.",
+      "whyLabel": "En bref",
+      "why": "La finance devient un des clients phares des IA d'entreprise.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/millennium-expands-openai-access/",
+          "lang": "EN"
+        }
+      ]
+    }
   ],
   "quick": [
-   {
-    "text": "Le pétrole reste élevé : le Brent à 90,80 dollars le baril et le brut américain à 82,33 dollars.",
-    "url": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/",
-    "lang": "EN"
-   },
-   {
-    "text": "Aux États-Unis, Toll Brothers perd 5,5 % après une baisse de son bénéfice trimestriel, entraînant D.R. Horton et Lennar (plus de 2 %).",
-    "url": "https://www.thestandard.com.hk/finance/article/350832/Wall-Street-indexes-advance-as-tech-rebounds-investors-await-Fed-decision",
-    "lang": "EN"
-   },
-   {
-    "text": "En Chine, les prix à la consommation de novembre ont progressé de 0,6 % sur un an, contre 0,7 % en octobre.",
-    "url": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/",
-    "lang": "EN"
-   }
-  ]
- }
+    {
+      "text": "Meta lance Muse Ember 1.1, à un prix inférieur de 30 % à la version 1.0, avec un accès gratuit jusqu'au 15 décembre.",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "lang": "EN"
+    },
+    {
+      "text": "Niantic Spatial dévoile Vega, un modèle qui construit des cartes 3D du monde réel pour se repérer à 17 cm près (créateur de Pokémon Go).",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "lang": "EN"
+    },
+    {
+      "text": "Selon OpenRouter, les agents IA représentent 79 % des jetons traités et le prix moyen a baissé de 84 % en un an.",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "lang": "EN"
+    },
+    {
+      "text": "Mecka, une start-up de données d'entraînement pour la robotique, lève 126 millions de dollars (valorisation de 1,4 milliard), deux mois après son tour précédent.",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "lang": "EN"
+    },
+    {
+      "text": "Nothing lance des écouteurs à 199 $ qui enregistrent et transcrivent, avec 300 minutes de transcription gratuites par mois.",
+      "url": "https://www.engadget.com/2339306/nothing-ear-note-earbuds-cost-199-and-come-with-300-monthly-minutes-of-free-transcription/",
+      "lang": "EN"
+    }
+  ],
+  "markets": {
+    "intro": "Mercredi, les Bourses européennes ont fini en hausse (CAC 40 +0,79 %, DAX +0,84 %) avant la Fed, et vers 18 h Wall Street était légèrement positif : le Nasdaq 100 gagnait 0,6 % et le S&P 500 0,1 %, avec Nvidia en rebond. La veille, le Nasdaq avait gagné 0,84 % et le S&P 500 0,48 %. ",
+    "indices": [
+      {
+        "name": "Nasdaq Composite",
+        "region": "US",
+        "value": 24026.11,
+        "changePct": 0.84,
+        "session": "2026-12-08"
+      },
+      {
+        "name": "Nasdaq 100",
+        "region": "US",
+        "value": 26691.38,
+        "changePct": 0.9,
+        "session": "2026-12-08"
+      },
+      {
+        "name": "S&P 500",
+        "region": "US",
+        "value": 7257.08,
+        "changePct": 0.48,
+        "session": "2026-12-08"
+      },
+      {
+        "name": "Dow Jones",
+        "region": "US",
+        "value": 50738.8,
+        "changePct": 0.63,
+        "session": "2026-12-08"
+      },
+      {
+        "name": "VIX (peur)",
+        "region": "US",
+        "value": 21.83,
+        "changePct": -6.15,
+        "session": "2026-12-08"
+      },
+      {
+        "name": "CAC 40",
+        "region": "Europe",
+        "value": 8375.78,
+        "changePct": 0.79,
+        "session": "2026-12-09"
+      },
+      {
+        "name": "DAX",
+        "region": "Europe",
+        "value": 25975.26,
+        "changePct": 0.84,
+        "session": "2026-12-09"
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "region": "Europe",
+        "value": 6210.3,
+        "changePct": 0.59,
+        "session": "2026-12-09"
+      },
+      {
+        "name": "Nikkei 225",
+        "region": "Asie",
+        "value": 60012.33,
+        "changePct": 0.65,
+        "session": "2026-12-08"
+      },
+      {
+        "name": "Hang Seng",
+        "region": "Asie",
+        "value": 22552.78,
+        "changePct": 0.9,
+        "session": "2026-12-08"
+      }
+    ],
+    "stocks": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "value": 129.86,
+        "changePct": -0.77,
+        "session": "2026-12-08"
+      },
+      {
+        "ticker": "AAPL",
+        "name": "Apple",
+        "value": 354.05,
+        "changePct": 1.31,
+        "session": "2026-12-08"
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "value": 476.88,
+        "changePct": 3.99,
+        "session": "2026-12-08"
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "value": 284.55,
+        "changePct": -1.11,
+        "session": "2026-12-08"
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "value": 259.43,
+        "changePct": 1.63,
+        "session": "2026-12-08"
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "value": 660.62,
+        "changePct": 1.54,
+        "session": "2026-12-08"
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla",
+        "value": 364.7,
+        "changePct": -0.93,
+        "session": "2026-12-08"
+      }
+    ],
+    "stories": [
+      {
+        "region": "Europe",
+        "category": "Europe",
+        "title": "Mercredi : les Bourses européennes terminent en hausse avant la Fed",
+        "summary": "À la clôture, le CAC 40 a gagné 0,79 %, le DAX 0,84 % et l'Euro Stoxx 50 0,59 %. En séance, Bloomberg relevait déjà une progression de 0,7 % du Stoxx Europe 600. Les investisseurs attendent la décision de la Fed.",
+        "whyLabel": "Le contexte",
+        "why": "La veille, les Bourses européennes avaient reculé, plombées notamment par Thyssenkrupp.",
+        "image": "",
+        "links": [
+          {
+            "label": "Bloomberg via Swissinfo",
+            "url": "https://www.swissinfo.ch/eng/stocks-rise-before-fed-decision-as-nvidia-rebounds:-markets-wrap/92509541",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "region": "Amérique",
+        "category": "Nasdaq",
+        "title": "Mercredi : Wall Street en légère hausse avant la Fed, la tech en tête",
+        "summary": "Vers 17 h (11 h à New York), le Nasdaq 100 gagnait 0,6 % et le S&P 500 0,1 %, le Dow Jones étant quasi stable. Le rendement des obligations américaines à 10 ans reculait de 5 points de base, à 4,97 %.",
+        "whyLabel": "Pourquoi c'est important",
+        "why": "La Fed annonce sa décision à 20 h, heure de Paris, suivie de la conférence de presse de son président Kevin Warsh. Les marchés tablent sur une hausse de taux en décembre, puis au moins deux autres en 2027.",
+        "image": "",
+        "links": [
+          {
+            "label": "Bloomberg via Swissinfo",
+            "url": "https://www.swissinfo.ch/eng/stocks-rise-before-fed-decision-as-nvidia-rebounds:-markets-wrap/92509541",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "region": "Amérique",
+        "category": "Tech US",
+        "title": "Mercredi : Nvidia rebondit d'environ 3 % après des informations sur le dépôt de ses comptes",
+        "summary": "Le titre gagnait 2,7 % en séance après un article de Semafor selon lequel le groupe serait en passe de déposer ses comptes trimestriels avant la date limite de mercredi. Nvidia avait retardé ce dépôt en évoquant des faiblesses de contrôle interne.",
+        "whyLabel": "Le contexte",
+        "why": "C'est le premier retard de ce type pour le groupe depuis 2006.",
+        "image": "https://247wallst.com/wp-content/uploads/2026/08/shutterstock_2648988839.jpg",
+        "links": [
+          {
+            "label": "Bloomberg via Swissinfo",
+            "url": "https://www.swissinfo.ch/eng/stocks-rise-before-fed-decision-as-nvidia-rebounds:-markets-wrap/92509541",
+            "lang": "EN"
+          },
+          {
+            "label": "24/7 Wall St.",
+            "url": "https://247wallst.com/investing/2026/12/05/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-should-no-longer-be-relied-upon/",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "region": "Amérique",
+        "category": "S&P 500",
+        "title": "Mercredi : Lululemon chute après l'arrivée de son nouveau patron, Broadcom et Adobe attendus ce soir",
+        "summary": "Lululemon perdait environ 9 % avant l'ouverture : l'entreprise abandonne les chaussures et a abaissé ses prévisions, et son nouveau directeur général prévoit encore un an pour redresser la situation. À l'inverse, Aerovironment gagnait environ 16 % et Synopsys 5,8 % avant l'ouverture.",
+        "whyLabel": "À savoir",
+        "why": "Broadcom et Adobe publient leurs résultats après la clôture de Wall Street, et l'inflation de novembre sort jeudi.",
+        "image": "",
+        "links": [
+          {
+            "label": "The Company Chronicle",
+            "url": "https://thecompanychronicle.com/story/before-the-bell-december-9-2026",
+            "lang": "EN"
+          },
+          {
+            "label": "Bloomberg via Swissinfo",
+            "url": "https://www.swissinfo.ch/eng/stocks-rise-before-fed-decision-as-nvidia-rebounds:-markets-wrap/92509541",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "region": "Europe",
+        "category": "Europe",
+        "title": "Mercredi : ASML s'inquiète de nouvelles restrictions américaines, Meta visé par une enquête sur WhatsApp",
+        "summary": "Le fabricant néerlandais de machines à puces ASML a averti que de nouvelles limites américaines sur les ventes d'équipements à la Chine pourraient entamer son avance technologique. Meta, de son côté, fait l'objet d'une enquête pour avoir, selon les accusations, bloqué des assistants IA concurrents sur WhatsApp.",
+        "whyLabel": "À savoir",
+        "why": "Ces informations sont rapportées par Bloomberg ; elles viennent s'ajouter aux tensions déjà fortes autour des puces et de l'IA.",
+        "image": "",
+        "links": [
+          {
+            "label": "Bloomberg via Swissinfo",
+            "url": "https://www.swissinfo.ch/eng/stocks-rise-before-fed-decision-as-nvidia-rebounds:-markets-wrap/92509541",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "region": "Asie",
+        "category": "Asie",
+        "title": "Mercredi : l'Asie termine en baisse, le Kospi perd 1,3 % avec Samsung",
+        "summary": "La Bourse sud-coréenne a reculé de 1,3 %, pénalisée par une chute de 2,5 % de Samsung Electronics. Les marchés asiatiques ont terminé globalement en repli, avant la décision de la Fed.",
+        "whyLabel": "Le contexte",
+        "why": "Samsung est par ailleurs en train de racheter Modexus, spécialiste du refroidissement de centres de données, pour 14,5 milliards de dollars.",
+        "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/HBS7UVTQY5DTHGHFYJTZ2QGPQY.jpg?api_key=clickondetroit_06f87fefb2123598",
+        "links": [
+          {
+            "label": "AP via Click on Detroit",
+            "url": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "category": "Nasdaq",
+        "title": "Wall Street rebondit : le Nasdaq gagne 0,84 % et le S&P 500 0,48 %",
+        "summary": "Le Nasdaq Composite a terminé à 24 026,11 points, le S&P 500 à 7 257,08 et le Dow Jones à 50 738,80 (+0,63 %). Les investisseurs sont revenus sur la tech après plusieurs séances de ventes liées aux doutes sur la solidité de la croissance de l'IA.",
+        "whyLabel": "Pourquoi c'est important",
+        "why": "Après un lundi très négatif, le rebond reste prudent : le marché attend la Fed.",
+        "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/d2540bcca10153a9a2f972028e7f9ccf/2026-12/2026-12-04T170423Z_1656476398_RC211PAWX7G6_RTRMADP_3_USA-STOCKS.JPG",
+        "links": [
+          {
+            "label": "Reuters via The Standard",
+            "url": "https://www.thestandard.com.hk/finance/article/350832/Wall-Street-indexes-advance-as-tech-rebounds-investors-await-Fed-decision",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Tech US",
+        "title": "Microsoft (+4 %) et Cisco (+5,8 %) tirent la tech ; Fortinet bondit de 9,6 %",
+        "summary": "Microsoft a apporté le plus de points à l'indice, et Cisco a gagné pour la quatrième séance de suite. Fortinet s'est envolé après une décision de justice interdisant à Sectra d'utiliser l'IA pour examiner le code source de Cisco et Fortinet dans des litiges de brevets.",
+        "whyLabel": "En bref",
+        "why": "Le secteur technologique américain a été le meilleur de la séance (+1,4 %).",
+        "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/d2540bcca10153a9a2f972028e7f9ccf/2026-12/2026-12-04T170423Z_1656476398_RC211PAWX7G6_RTRMADP_3_USA-STOCKS.JPG",
+        "links": [
+          {
+            "label": "Reuters via The Standard",
+            "url": "https://www.thestandard.com.hk/finance/article/350832/Wall-Street-indexes-advance-as-tech-rebounds-investors-await-Fed-decision",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Tech US",
+        "title": "Nvidia recule encore (-0,8 %), cinquième baisse d'affilée",
+        "summary": "L'action a perdu plus de 16 % en quatre séances. Le groupe a retardé le dépôt de son rapport trimestriel, et son patron Jensen Huang est attendu jeudi devant la commission du renseignement de la Chambre, à cause de ses liens avec un ancien dirigeant de Megaspeed que les États-Unis soupçonnent de liens avec des services chinois, ce que Pékin dément.",
+        "whyLabel": "Le contexte",
+        "why": "Nvidia est le symbole de la bourse de l'IA : ses difficultés alimentent les doutes sur tout le secteur.",
+        "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/d2540bcca10153a9a2f972028e7f9ccf/2026-12/2026-12-04T170423Z_1656476398_RC211PAWX7G6_RTRMADP_3_USA-STOCKS.JPG",
+        "links": [
+          {
+            "label": "Reuters via The Standard",
+            "url": "https://www.thestandard.com.hk/finance/article/350832/Wall-Street-indexes-advance-as-tech-rebounds-investors-await-Fed-decision",
+            "lang": "EN"
+          },
+          {
+            "label": "AP",
+            "url": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Macro / Fed",
+        "title": "Tout le monde attend la Fed, qui devrait relever ses taux d'un quart de point mercredi",
+        "summary": "La banque centrale américaine termine mercredi sa dernière réunion de l'année. Les investisseurs suivront le graphique des projections de taux et la conférence de presse de son président Kevin Warsh. L'inflation de novembre sera publiée jeudi. Le rendement des obligations américaines à 10 ans est monté à 5,02 %.",
+        "whyLabel": "Pourquoi c'est important",
+        "why": "Des taux plus élevés rendent le crédit plus cher et pèsent souvent sur les valeurs technologiques.",
+        "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/d2540bcca10153a9a2f972028e7f9ccf/2026-12/2026-12-04T170423Z_1656476398_RC211PAWX7G6_RTRMADP_3_USA-STOCKS.JPG",
+        "links": [
+          {
+            "label": "Reuters via The Standard",
+            "url": "https://www.thestandard.com.hk/finance/article/350832/Wall-Street-indexes-advance-as-tech-rebounds-investors-await-Fed-decision",
+            "lang": "EN"
+          },
+          {
+            "label": "AP",
+            "url": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Tech US",
+        "title": "Tesla recule de 0,9 % après sa chute de plus de 10 % lundi, SpaceX gagne 5,4 %",
+        "summary": "Tesla a lâché plus de 10 % lundi après avoir mis fin à ses discussions de fusion avec SpaceX. Mardi, BNP Paribas a dégradé le titre à « sous-performance ».",
+        "whyLabel": "À savoir",
+        "why": "Un rapprochement entre deux entreprises d'Elon Musk aurait été un événement majeur : son abandon fait bouger les deux titres.",
+        "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/d2540bcca10153a9a2f972028e7f9ccf/2026-12/2026-12-04T170423Z_1656476398_RC211PAWX7G6_RTRMADP_3_USA-STOCKS.JPG",
+        "links": [
+          {
+            "label": "Reuters via The Standard",
+            "url": "https://www.thestandard.com.hk/finance/article/350832/Wall-Street-indexes-advance-as-tech-rebounds-investors-await-Fed-decision",
+            "lang": "EN"
+          },
+          {
+            "label": "AP",
+            "url": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Europe",
+        "title": "Les Bourses européennes finissent en baisse avant la Fed ; Thyssenkrupp chute de 11 %",
+        "summary": "Les indices européens ont abandonné leurs gains du début de séance : le CAC 40 a cédé 0,43 % à 8 310,46 points et le DAX 0,16 % à 25 758,99. Thyssenkrupp a plongé d'environ 11 % après avoir annoncé s'attendre à un flux de trésorerie négatif cette année. Le STOXX 600 a baissé pour la troisième séance de suite.",
+        "whyLabel": "En bref",
+        "why": "Les investisseurs européens évitent de prendre des risques avant la décision de la Fed.",
+        "image": "",
+        "links": [
+          {
+            "label": "Reuters via QNC News",
+            "url": "https://qncnews.com/2026/12/08/european-shares-give-up-early-gains-to-end-lower-as-stoxx-600-falls-to-653-23/",
+            "lang": "EN"
+          },
+          {
+            "label": "IUX",
+            "url": "https://www.iux24.com/news/european-shares-slip-and-thyssenkrupp-falls-as-investors-await-federal-reserve-decision-20261208/",
+            "lang": "EN"
+          }
+        ],
+        "region": "Europe"
+      },
+      {
+        "category": "Asie",
+        "title": "Asie en baisse mercredi : le Nikkei perd 1,1 %, les puces japonaises et coréennes décrochent",
+        "summary": "Le Nikkei 225 a terminé à 59 313,58 points. Tokyo Electron a plongé de 8,3 % et Kioxia de 6,3 % ; en Corée du Sud, SK Hynix a perdu 3 % et Samsung Electronics 2,6 %. Le Kospi a reculé de 1 % et le Hang Seng de 0,8 %. Les investisseurs s'inquiètent de la rentabilité des dépenses dans l'IA et attendent la Fed.",
+        "whyLabel": "Pourquoi c'est important",
+        "why": "L'Asie fabrique une grande partie des puces de l'IA : elle réagit fort aux doutes sur ce secteur.",
+        "image": "",
+        "links": [
+          {
+            "label": "AP",
+            "url": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/",
+            "lang": "EN"
+          }
+        ],
+        "region": "Asie"
+      }
+    ],
+    "quick": [
+      {
+        "text": "Le bitcoin gagne 6,6 % à environ 50 548 dollars et l'or 0,9 % à 3 793 dollars l'once, en séance mercredi.",
+        "url": "https://www.swissinfo.ch/eng/stocks-rise-before-fed-decision-as-nvidia-rebounds:-markets-wrap/92509541",
+        "lang": "EN"
+      },
+      {
+        "text": "Chewy relève ses prévisions de ventes et Campbell's dépasse les attentes de chiffre d'affaires.",
+        "url": "https://www.swissinfo.ch/eng/stocks-rise-before-fed-decision-as-nvidia-rebounds:-markets-wrap/92509541",
+        "lang": "EN"
+      },
+      {
+        "text": "Le pétrole reste élevé : le Brent à 90,80 dollars le baril et le brut américain à 82,33 dollars.",
+        "url": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/",
+        "lang": "EN"
+      },
+      {
+        "text": "Aux États-Unis, Toll Brothers perd 5,5 % après une baisse de son bénéfice trimestriel, entraînant D.R. Horton et Lennar (plus de 2 %).",
+        "url": "https://www.thestandard.com.hk/finance/article/350832/Wall-Street-indexes-advance-as-tech-rebounds-investors-await-Fed-decision",
+        "lang": "EN"
+      },
+      {
+        "text": "En Chine, les prix à la consommation de novembre ont progressé de 0,6 % sur un an, contre 0,7 % en octobre.",
+        "url": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/",
+        "lang": "EN"
+      }
+    ]
+  }
 }
