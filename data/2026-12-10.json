@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "intro": "Ce jeudi : Google lance ses « Gemini Minis » pour le travail, Exa lève 500 millions de dollars pour la recherche destinée aux IA, et Claude ouvre une page pour partager les outils entre collègues.",
+  "intro": "Ce jeudi : Google lance ses « Gemini Minis » pour le travail, Exa lève 500 millions de dollars pour la recherche destinée aux IA, et Claude ouvre une page pour partager les outils entre collègues. Mise à jour du soir : Meta visé par une enquête britannique sur WhatsApp, Time sacre Dario Amodei personnalité de l'année, et les premières lunettes Gemini de Google et Samsung arrivent en magasin.",
   "stories": [
     {
       "category": "Produits",
@@ -43,6 +43,66 @@
         {
           "label": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Régulation",
+      "title": "Le régulateur britannique enquête sur Meta, accusé de bloquer les IA rivales sur WhatsApp",
+      "summary": "L'autorité britannique de la concurrence (CMA) a ouvert mercredi une enquête : Meta aurait pris des mesures pour bloquer ou couper l'accès de plusieurs assistants IA concurrents à WhatsApp. L'enquête survient environ deux semaines après le lancement, au Royaume-Uni, de son propre agent IA, Muse.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "La CMA envisage d'imposer des mesures provisoires pour que Meta cesse de restreindre ces concurrents pendant l'enquête.",
+      "image": "https://s.yimg.com/lo/mysterio/api/ea75ffce790ca9341b086d46923c44eab711cfe56990209d00d7ce66f113d40f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpa_viral_news_uk_120%2F27ddafe79d9578ad7b0b5b1799747124.jpg",
+      "links": [
+        {
+          "label": "Yahoo News UK",
+          "url": "https://uk.news.yahoo.com/competition-watchdog-investigates-meta-over-161324466.html",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Société",
+      "title": "Le magazine Time désigne Dario Amodei, patron d'Anthropic, « personnalité de l'année »",
+      "summary": "Time juge que Dario Amodei, 43 ans, est celui qui a le plus contribué à faire entrer l'humanité dans l'ère de l'IA. Le magazine rappelle qu'Anthropic compte environ 5 300 salariés, prépare son introduction en Bourse et que ses sept cofondateurs ont promis de donner 80 % de leurs parts à des œuvres philanthropiques.",
+      "whyLabel": "À savoir",
+      "why": "Le choix de Time consacre l'IA comme sujet central de l'année.",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt81d7d37670e2a07c/6b1a9b97d0ef4363fe4ed7eb/social-main.jpg?branch=production&width=2133&quality=75&auto=webp&crop=16:9",
+      "links": [
+        {
+          "label": "Time",
+          "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Objets connectés",
+      "title": "Les premières lunettes Google et Samsung dotées de Gemini sont en vente aux États-Unis",
+      "summary": "Vendues via Warby Parker et Gentle Monster dès le 10 décembre à partir de 395 dollars, elles n'ont pas d'écran dans les verres mais une caméra de 12 mégapixels, quatre micros, deux haut-parleurs et environ neuf heures d'autonomie. Elles se pilotent à la voix et fonctionnent avec des Pixel, des Galaxy et des iPhone récents.",
+      "whyLabel": "En bref",
+      "why": "Les lunettes à assistant IA visent à devenir un nouvel accessoire du quotidien.",
+      "image": "https://gsmglobalnews.com/images/news/sub-20261209-ce356ab6e5.jpg",
+      "links": [
+        {
+          "label": "GSM Global News",
+          "url": "https://gsmglobalnews.com/article/d20261209-sub11283-smartglasses1.html",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Business",
+      "title": "Broadcom : ses ventes de puces d'IA bondissent, il relève ses prévisions à 125 milliards de dollars",
+      "summary": "Le fabricant de puces a annoncé un chiffre d'affaires de 35,44 milliards de dollars au dernier trimestre (+97 % sur un an), dont 22,3 milliards pour les puces d'IA. Il relève à 125 milliards de dollars sa prévision de revenus IA pour l'exercice 2027 et autorise 20 milliards de dollars de rachats d'actions.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "Ces chiffres montrent que la demande en équipements pour l'IA reste très forte.",
+      "image": "",
+      "links": [
+        {
+          "label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
           "lang": "EN"
         }
       ]
@@ -168,10 +228,20 @@
       "text": "Hugging Face publie « recall-eval », un test pour vérifier si la mémoire d'un agent IA retrouve bien les informations de conversations passées.",
       "url": "https://huggingface.co/blog/recall-eval",
       "lang": "EN"
+    },
+    {
+      "text": "Cisco confirme qu'une faille de ses passerelles de messagerie sécurisées est déjà exploitée par des pirates ; aucun contournement n'existe, il faut installer le correctif.",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "lang": "EN"
+    },
+    {
+      "text": "Le dépôt tardif des comptes de Nvidia révèle des enquêtes de la SEC, du ministère de la Justice et du Commerce liées à Jensen Huang, à Megaspeed et au respect des règles d'export.",
+      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+      "lang": "EN"
     }
   ],
   "markets": {
-    "intro": "Mercredi, la Fed a relevé ses taux d'un quart de point et prévoit d'autres hausses : le Nasdaq a terminé en hausse de 0,2 % et le S&P 500 est resté stable, après une séance très agitée. Jeudi, l'Asie progresse, portée par les valeurs des puces.",
+    "intro": "Jeudi, Wall Street plongeait en séance (selon Yahoo Finance : Nasdaq environ -1,8 %, S&P 500 environ -1,85 %), après une inflation américaine toujours à 3,7 % et la hausse de taux de la Fed ; l'Europe a clôturé en net recul (CAC 40 -1,37 %). Mercredi, le Nasdaq avait pourtant fini en hausse de 0,2 %.",
     "indices": [
       {
         "name": "Nasdaq Composite",
@@ -211,30 +281,30 @@
       {
         "name": "CAC 40",
         "region": "Europe",
-        "value": 8375.78,
-        "changePct": 0.79,
-        "session": "2026-12-09"
+        "value": 8260.81,
+        "changePct": -1.37,
+        "session": "2026-12-10"
       },
       {
         "name": "DAX",
         "region": "Europe",
-        "value": 25975.26,
-        "changePct": 0.84,
-        "session": "2026-12-09"
+        "value": 25605.05,
+        "changePct": -1.43,
+        "session": "2026-12-10"
       },
       {
         "name": "Euro Stoxx 50",
         "region": "Europe",
-        "value": 6210.3,
-        "changePct": 0.59,
-        "session": "2026-12-09"
+        "value": 6120.96,
+        "changePct": -1.44,
+        "session": "2026-12-10"
       },
       {
         "name": "Nikkei 225",
         "region": "Asie",
-        "value": 59814.04,
-        "changePct": 0.77,
-        "session": "2026-12-10"
+        "value": 59354.99,
+        "changePct": -1.1,
+        "session": "2026-12-09"
       },
       {
         "name": "Hang Seng",
@@ -296,6 +366,107 @@
       }
     ],
     "stories": [
+      {
+        "region": "Amérique",
+        "category": "Nasdaq",
+        "title": "Jeudi : Wall Street plonge après l'inflation, le Nasdaq perd près de 2 %",
+        "summary": "Dans la journée, selon Yahoo Finance, le Nasdaq Composite reculait de 1,8 % (23 630,91 points), le S&P 500 de 1,85 % (7 123,82) et le Dow Jones de 2,15 %. L'indice de la peur, le VIX, grimpait de 17,5 % à 24,35, et le bitcoin tombait vers 48 000 dollars. Les marchés digèrent la hausse de taux de la Fed et la perspective d'autres hausses en 2027.",
+        "whyLabel": "Pourquoi c'est important",
+        "why": "Des taux plus élevés pénalisent surtout les valeurs technologiques et l'IA.",
+        "image": "https://s.yimg.com/lo/mysterio/api/91ffe1fadc5963cd365b0e03022ef7fd0d21e10dc49d6f3af1998de7c7f98110/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F0d11572d-83cd-4597-a514-45d8ddd169d6",
+        "links": [
+          {
+            "label": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "region": "Amérique",
+        "category": "Macro / Fed",
+        "title": "Jeudi : l'inflation américaine reste à 3,7 % en novembre",
+        "summary": "Les prix ont reculé de 0,1 % sur le mois, grâce à l'énergie moins chère, et l'inflation sur un an reste à 3,7 %. Hors alimentation et énergie, elle atteint 2,9 % sur un an. Les inscriptions hebdomadaires au chômage sont à 193 000. Les investisseurs relèvent leurs paris sur une nouvelle hausse de taux en janvier.",
+        "whyLabel": "Le contexte",
+        "why": "Une inflation qui ne baisse pas pousse la Fed à garder la main lourde sur les taux.",
+        "image": "https://s.yimg.com/lo/mysterio/api/91ffe1fadc5963cd365b0e03022ef7fd0d21e10dc49d6f3af1998de7c7f98110/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F0d11572d-83cd-4597-a514-45d8ddd169d6",
+        "links": [
+          {
+            "label": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "region": "Amérique",
+        "category": "Tech US",
+        "title": "Jeudi : Nvidia recule d'environ 4 % après le dépôt de ses comptes",
+        "summary": "L'action Nvidia perdait 4,23 % à 127,20 dollars. Son rapport trimestriel, déposé en retard, cite parmi les risques la perte de Jensen Huang comme directeur général. Celui-ci était attendu à 14 h (heure de New York) pour une audition à huis clos devant une commission de la Chambre des représentants.",
+        "whyLabel": "À savoir",
+        "why": "Nvidia est le symbole de l'IA en Bourse : ses mouvements pèsent sur tout le Nasdaq.",
+        "image": "https://s.yimg.com/lo/mysterio/api/91ffe1fadc5963cd365b0e03022ef7fd0d21e10dc49d6f3af1998de7c7f98110/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F0d11572d-83cd-4597-a514-45d8ddd169d6",
+        "links": [
+          {
+            "label": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "region": "Europe",
+        "category": "Europe",
+        "title": "Jeudi : l'Europe termine en forte baisse, CAC 40 -1,37 %, DAX -1,45 %",
+        "summary": "Le STOXX 600 a cédé 1,24 % à 647,87 points et le FTSE 100 0,92 %. Les logiciels ont le plus souffert (SAP -3,43 %, Capgemini -3,46 %), ainsi que les banques et le luxe (LVMH -2,31 %). Seule la défense a progressé, avec Rheinmetall en hausse de 3,09 %.",
+        "whyLabel": "Pourquoi c'est important",
+        "why": "Taux élevés, inflation et inquiétudes sur les investissements dans l'IA ont pesé sur la séance.",
+        "image": "",
+        "links": [
+          {
+            "label": "MLQ.ai",
+            "url": "https://mlq.ai/news/european-stocks-fall-12-at-the-close-as-sap-drops-and-ncc-sinks-25/",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "region": "Europe",
+        "category": "Europe",
+        "title": "Jeudi : Aker chute après la pause d'un grand centre de données aux États-Unis",
+        "summary": "L'action du norvégien Aker a perdu 7,45 % après l'annonce par Nscale d'une pause par étapes de son chantier en Virginie-Occidentale, faute de financement bouclé ; la reprise est espérée après la clôture du financement, attendue au premier trimestre 2027. Des équipes restent sur place pour la sécurité.",
+        "whyLabel": "Le contexte",
+        "why": "Les difficultés de financement des centres de données inquiètent les investisseurs de l'IA.",
+        "image": "https://gray-wsaz-prod.gtv-cdn.com/resizer/v2/KEHC4GGVLNEX5P6FQMUWATVPPU.jpg?auth=6616b240ecbe466bc7ee28d0f84caa709a697bf0e01115631205f3a131d407b9&width=1200&height=600&smart=true",
+        "links": [
+          {
+            "label": "MLQ.ai",
+            "url": "https://mlq.ai/news/european-stocks-fall-12-at-the-close-as-sap-drops-and-ncc-sinks-25/",
+            "lang": "EN"
+          },
+          {
+            "label": "WSAZ",
+            "url": "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "region": "Asie",
+        "category": "Asie",
+        "title": "Jeudi : l'Asie progresse malgré la hausse des taux, Kospi +1,7 %, Nikkei +0,77 %",
+        "summary": "Le Nikkei a fini à 59 814,04 points (+0,77 %) et le Kospi à 5 351,09 (+1,7 %). SoftBank a gagné environ 4,8 %, après un bond de 9,5 % à l'ouverture. Le Hang Seng a terminé quasi stable (-0,08 %) et Shanghai a pris 0,5 %.",
+        "whyLabel": "En bref",
+        "why": "Les marchés asiatiques ont plutôt ignoré la décision de la Fed, avant la baisse de Wall Street.",
+        "image": "https://i.abcnewsfe.com/a/82c05436-07f7-4d93-a0a0-132ce0bce925/wirestory_2a6a615c765132b891b83eb692974919_16x9.jpg?w=1600",
+        "links": [
+          {
+            "label": "ABC News",
+            "url": "https://abcnews.com/US/wireStory/asian-stocks-climb-and-us-futures-fall-after-fed-138806687",
+            "lang": "EN"
+          }
+        ]
+      },
       {
         "region": "Amérique",
         "category": "Macro / Fed",
@@ -404,6 +575,16 @@
       }
     ],
     "quick": [
+      {
+        "text": "Le dollar atteint son plus haut niveau depuis mars 2025 (+0,86 % au plus fort de la séance) ; l'or recule de 1,16 % à 3 757,60 dollars.",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html",
+        "lang": "EN"
+      },
+      {
+        "text": "L'assurance contre le défaut d'Oracle coûte désormais plus cher que le surcoût moyen des obligations à haut rendement, selon Bloomberg cité par Yahoo Finance.",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html",
+        "lang": "EN"
+      },
       {
         "text": "Brent à environ 89,73 $ le baril et pétrole américain à 81,91 $ jeudi en Asie ; le dollar vaut 161,10 yens.",
         "url": "https://www.wgauradio.com/news/business/asian-stocks-climb/TYIJN2SOBM3L7OH3UXEVTVGW7U/",
