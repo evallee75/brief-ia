@@ -1,0 +1,419 @@
+{
+  "date": "2026-12-10",
+  "intro": "Ce jeudi : Google lance ses « Gemini Minis » pour le travail, Exa lève 500 millions de dollars pour la recherche destinée aux IA, et Claude ouvre une page pour partager les outils entre collègues.",
+  "stories": [
+    {
+      "category": "Produits",
+      "title": "Google lance les « Gemini Minis », des petits assistants pour le travail",
+      "summary": "Google présente des assistants spécialisés, dans la lignée des « Dots » d'OpenAI et « Muse » de Meta. Les versions d'équipe, qui collaborent entre collègues, arrivent d'abord en préversion ; les versions personnelles, qui gèrent des tâches récurrentes avec les autorisations de l'utilisateur, suivront dans les prochaines semaines.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "Après OpenAI et Meta, Google entre dans la course aux assistants qui agissent à notre place au bureau.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-4.09.26-PM.png?resize=1200,752",
+      "links": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Business",
+      "title": "Exa lève 500 millions de dollars pour des moteurs de recherche destinés aux IA",
+      "summary": "Cette start-up construit des outils de recherche pour les agents d'IA. Elle est valorisée 7 milliards de dollars, soit trois fois plus qu'il y a sept mois, et veut étendre sa recherche au-delà des sites web, vers les documents financiers, les vols ou les transports.",
+      "whyLabel": "À savoir",
+      "why": "Les IA ont besoin d'informations fraîches : la « recherche pour machines » devient un vrai marché.",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/07/Exa-founders.jpg?resize=1200,725",
+      "links": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Produits",
+      "title": "Claude lance une page « Explorer » pour retrouver les outils créés par ses collègues",
+      "summary": "Dans les entreprises, les employés pourront trouver et adapter les outils interactifs partagés par leurs collègues, par exemple modifier un suivi de projet existant. La fonction est en bêta pour les offres Team et Enterprise ; la galerie publique n'est pas disponible dans l'UE ni au Royaume-Uni.",
+      "whyLabel": "En bref",
+      "why": "Créer un petit outil avec l'IA devient une activité collective, pas seulement individuelle.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg?resize=1200,675",
+      "links": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Industrie",
+      "title": "Mazda et OpenAI testent l'IA pour concevoir des voitures",
+      "summary": "Avec l'outil Astra dans Codex, les équipes ont modifié des plans numériques et lancé des simulations physiques. En simulation, une pièce de pare-chocs absorbe presque deux fois plus d'énergie qu'au départ. Des agents d'IA estiment aussi une baisse de traînée de 9,3 % pour une Mazda CX-5 de 2017. Ces résultats restent expérimentaux.",
+      "whyLabel": "Le contexte",
+      "why": "L'IA s'invite dans les bureaux d'études de l'automobile, mais ces gains sont encore simulés.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Santé",
+      "title": "Un modèle d'IA aide les médecins à repérer les maladies rares",
+      "summary": "Dans un essai randomisé publié dans Nature Medicine, les médecins aidés par ce modèle de raisonnement ouvert ont été 21,4 points de pourcentage plus précis que ceux qui utilisaient une simple recherche sur Internet. Les chercheurs insistent : c'est une aide, pas un diagnostic autonome.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "Les maladies rares sont souvent diagnostiquées après des années d'errance médicale.",
+      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04765-0/MediaObjects/41591_2026_4765_Fig1_HTML.png",
+      "links": [
+        {
+          "label": "Nature Medicine",
+          "url": "https://www.nature.com/articles/s41591-026-04765-0",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Jeux vidéo",
+      "title": "Astrocade lève 60 millions de dollars pour créer des jeux avec l'IA",
+      "summary": "Cette plateforme de création de jeux par IA compte 15 millions d'utilisateurs mensuels, trois fois plus qu'en mai. Elle fait face à Roblox et Google, qui développent des outils similaires.",
+      "whyLabel": "En bref",
+      "why": "Créer un jeu en l'écrivant devient un terrain de concurrence entre les géants et les start-up.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-12.34.57-AM.png?resize=1200,903",
+      "links": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Objets connectés",
+      "title": "Nothing lance des écouteurs à 199 dollars qui enregistrent et transcrivent",
+      "summary": "Les Ear (note) peuvent enregistrer des conversations, et leur boîtier fait aussi office de dictaphone. Les comptes gratuits donnent droit à 300 minutes de transcription par mois.",
+      "whyLabel": "À savoir",
+      "why": "L'IA de transcription s'invite dans un objet du quotidien, avec de vraies questions de vie privée.",
+      "image": "https://www.engadget.com/img/gallery/nothings-ear-note-earbuds-cost-199-and-come-with-300-monthly-minutes-of-free-transcription/l-intro-1796744543.jpg",
+      "links": [
+        {
+          "label": "Engadget",
+          "url": "https://www.engadget.com/2339306/nothing-ear-note-earbuds-cost-199-and-come-with-300-monthly-minutes-of-free-transcription/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Vie quotidienne",
+      "title": "Nori lance « SuperNori », un assistant IA pour organiser la vie de famille",
+      "summary": "Il s'occupe des menus, des courses, des appels téléphoniques et des documents familiaux à partir des informations partagées du foyer. Il coûte 59,99 dollars par an, avec certaines fonctions payantes en plus, et démarre auprès des propriétaires de Family Hub.",
+      "whyLabel": "En bref",
+      "why": "Les assistants IA visent désormais la logistique du foyer.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/dinner-family-cooking-together-desktop-CqjF9EZ0.webp?resize=1200,593",
+      "links": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Sécurité",
+      "title": "Synthesia lance un détecteur gratuit de vidéos créées avec sa plateforme",
+      "summary": "L'outil vérifie si une vidéo vient de Synthesia grâce à des signatures d'origine et à un filigrane invisible. Il ne reconnaît que les vidéos de Synthesia : un résultat négatif ne prouve donc pas qu'une vidéo n'est pas générée par IA.",
+      "whyLabel": "À savoir",
+      "why": "Utile, mais loin de suffire face aux fausses vidéos venues d'autres outils.",
+      "image": "",
+      "links": [
+        {
+          "label": "Synthesia",
+          "url": "https://www.synthesia.io/post/synthesia-free-ai-video-detector",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Business",
+      "title": "Anthropic et Lightspeed soutiennent Punctua, qui aide les grandes entreprises à adopter l'IA",
+      "summary": "Selon Axios, cette start-up est fondée par Alex Holt, ancien vice-président d'Accenture. Son idée : le frein à l'adoption de l'IA n'est pas seulement l'accès aux modèles, mais le manque de capacité d'ingénierie dans les entreprises.",
+      "whyLabel": "Le contexte",
+      "why": "Les labos d'IA financent désormais les sociétés qui installent leurs outils chez les clients.",
+      "image": "",
+      "links": [
+        {
+          "label": "Axios",
+          "url": "https://www.axios.com/2026/12/09/anthropic-lightspeed-punctua-ai-startup",
+          "lang": "EN"
+        }
+      ]
+    }
+  ],
+  "quick": [
+    {
+      "text": "Reflection Robotics présente un modèle qui apprend de nouvelles tâches de fabrication d'électronique à des bras robotisés à partir de courtes démonstrations.",
+      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "lang": "EN"
+    },
+    {
+      "text": "WeRide dévoile GENESIS 2.0, un simulateur qui, selon l'entreprise, ramènerait l'adaptation de ses robotaxis à une nouvelle ville de 8-10 mois à 3-4 mois.",
+      "url": "https://www.weride.ai/posts/nuowgwezmoda8nt8phubcvn2",
+      "lang": "EN"
+    },
+    {
+      "text": "Hugging Face publie « recall-eval », un test pour vérifier si la mémoire d'un agent IA retrouve bien les informations de conversations passées.",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "lang": "EN"
+    }
+  ],
+  "markets": {
+    "intro": "Mercredi, la Fed a relevé ses taux d'un quart de point et prévoit d'autres hausses : le Nasdaq a terminé en hausse de 0,2 % et le S&P 500 est resté stable, après une séance très agitée. Jeudi, l'Asie progresse, portée par les valeurs des puces.",
+    "indices": [
+      {
+        "name": "Nasdaq Composite",
+        "region": "US",
+        "value": 24063.38,
+        "changePct": 0.16,
+        "session": "2026-12-09"
+      },
+      {
+        "name": "Nasdaq 100",
+        "region": "US",
+        "value": 26852.44,
+        "changePct": 0.6,
+        "session": "2026-12-09"
+      },
+      {
+        "name": "S&P 500",
+        "region": "US",
+        "value": 7258.07,
+        "changePct": 0.01,
+        "session": "2026-12-09"
+      },
+      {
+        "name": "Dow Jones",
+        "region": "US",
+        "value": 50735.17,
+        "changePct": -0.01,
+        "session": "2026-12-09"
+      },
+      {
+        "name": "VIX (peur)",
+        "region": "US",
+        "value": 20.73,
+        "changePct": -5.04,
+        "session": "2026-12-09"
+      },
+      {
+        "name": "CAC 40",
+        "region": "Europe",
+        "value": 8375.78,
+        "changePct": 0.79,
+        "session": "2026-12-09"
+      },
+      {
+        "name": "DAX",
+        "region": "Europe",
+        "value": 25975.26,
+        "changePct": 0.84,
+        "session": "2026-12-09"
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "region": "Europe",
+        "value": 6210.3,
+        "changePct": 0.59,
+        "session": "2026-12-09"
+      },
+      {
+        "name": "Nikkei 225",
+        "region": "Asie",
+        "value": 59814.04,
+        "changePct": 0.77,
+        "session": "2026-12-10"
+      },
+      {
+        "name": "Hang Seng",
+        "region": "Asie",
+        "value": 22443.29,
+        "changePct": -0.49,
+        "session": "2026-12-09"
+      }
+    ],
+    "stocks": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "value": 132.82,
+        "changePct": 2.28,
+        "session": "2026-12-09"
+      },
+      {
+        "ticker": "AAPL",
+        "name": "Apple",
+        "value": 352.27,
+        "changePct": -0.5,
+        "session": "2026-12-09"
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "value": 457.89,
+        "changePct": -3.98,
+        "session": "2026-12-09"
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "value": 282.54,
+        "changePct": -0.71,
+        "session": "2026-12-09"
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "value": 257.55,
+        "changePct": -0.72,
+        "session": "2026-12-09"
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "value": 651.17,
+        "changePct": -1.43,
+        "session": "2026-12-09"
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla",
+        "value": 349.02,
+        "changePct": -4.3,
+        "session": "2026-12-09"
+      }
+    ],
+    "stories": [
+      {
+        "region": "Amérique",
+        "category": "Macro / Fed",
+        "title": "Mercredi : la Fed relève ses taux d'un quart de point, Wall Street finit à peu près stable",
+        "summary": "La Fed a relevé son taux directeur de 0,25 point, à 4 %-4,25 %, à l'unanimité (12 voix contre 0). Ses projections tablent sur un taux médian de 4,6 % fin 2027. Le Nasdaq a gagné 0,2 % (24 063,38 points) et le S&P 500 est resté stable (7 257,99), après avoir perdu jusqu'à 1,4 % en séance.",
+        "whyLabel": "Pourquoi c'est important",
+        "why": "Une hausse de taux rend l'argent plus cher, ce qui pèse souvent sur les valeurs technologiques.",
+        "image": "",
+        "links": [
+          {
+            "label": "Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119",
+            "lang": "EN"
+          },
+          {
+            "label": "AP",
+            "url": "https://www.wgauradio.com/news/business/asian-stocks-climb/TYIJN2SOBM3L7OH3UXEVTVGW7U/",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "region": "Amérique",
+        "category": "Tech US",
+        "title": "Mercredi : Micron s'envole de 11 %, Microsoft recule de 4 %",
+        "summary": "D'après les cours relevés par Investing.com, Micron a pris 11,11 % et Super Micro 6,85 %, tandis que Microsoft a perdu 3,98 %, Adobe 5,66 % et Salesforce 4,70 %. Broadcom (+1,4 %) publiait ses résultats après la clôture.",
+        "whyLabel": "En bref",
+        "why": "Les valeurs des puces mémoire montent, les logiciels reculent : la tech n'avance pas d'un bloc.",
+        "image": "",
+        "links": [
+          {
+            "label": "Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "region": "Amérique",
+        "category": "Tech US",
+        "title": "Mercredi : Nvidia remonte d'environ 2,4 % après le dépôt tardif de ses comptes",
+        "summary": "Nvidia a déposé en urgence son rapport trimestriel, retardé en raison de « faiblesses importantes » de son contrôle interne. L'action a gagné environ 2,4 %, mais le groupe reste sous le regard des autorités.",
+        "whyLabel": "Le contexte",
+        "why": "Le retard avait contribué à la forte baisse du Nasdaq en début de semaine.",
+        "image": "",
+        "links": [
+          {
+            "label": "Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119",
+            "lang": "EN"
+          },
+          {
+            "label": "AP",
+            "url": "https://www.wgauradio.com/news/business/asian-stocks-climb/TYIJN2SOBM3L7OH3UXEVTVGW7U/",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "region": "Amérique",
+        "category": "Tech US",
+        "title": "Lundi : Tesla et SpaceX renoncent à leur fusion, Wall Street chute",
+        "summary": "Selon l'agence Anadolu, le Nasdaq avait perdu 1,69 % et le S&P 500 1,20 % lundi, après l'échec des discussions de fusion entre Tesla et SpaceX et le report des comptes de Nvidia.",
+        "whyLabel": "Le contexte",
+        "why": "Cette secousse explique la prudence des investisseurs avant la réunion de la Fed.",
+        "image": "",
+        "links": [
+          {
+            "label": "Anadolu",
+            "url": "https://aa.com.tr/en/economy/us-stocks-close-lower-on-tesla-spacex-fallout-nvidia-delay/4151203",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "region": "Asie",
+        "category": "Asie",
+        "title": "Jeudi : l'Asie monte, Kospi +2 %, Nikkei +0,9 %",
+        "summary": "À Tokyo, le Nikkei gagne 0,9 % (59 874,40), porté par SoftBank (+5,9 %). À Séoul, le Kospi progresse de 2 % (5 365,20), avec Samsung Electronics (+3,3 %) et SK Hynix (+4,4 %). Hong Kong est stable ; Shanghai gagne 1,1 %.",
+        "whyLabel": "En bref",
+        "why": "Les valeurs des puces tirent les Bourses asiatiques malgré la hausse des taux américains.",
+        "image": "",
+        "links": [
+          {
+            "label": "AP",
+            "url": "https://www.wgauradio.com/news/business/asian-stocks-climb/TYIJN2SOBM3L7OH3UXEVTVGW7U/",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "region": "Europe",
+        "category": "Europe",
+        "title": "Mercredi : le CAC 40 gagne 0,79 %, le DAX 0,84 %",
+        "summary": "À la clôture de mercredi, le CAC 40 a pris 0,79 %, le DAX 0,84 % et l'Euro Stoxx 50 0,59 %, avant la décision de la Fed.",
+        "whyLabel": "Le contexte",
+        "why": "La séance de jeudi en Europe n'avait pas encore eu lieu à la rédaction de ce brief.",
+        "image": "",
+        "links": [
+          {
+            "label": "Swissinfo (Bloomberg)",
+            "url": "https://www.swissinfo.ch/eng/stocks-rise-before-fed-decision-as-nvidia-rebounds:-markets-wrap/92509541",
+            "lang": "EN"
+          }
+        ]
+      }
+    ],
+    "quick": [
+      {
+        "text": "Brent à environ 89,73 $ le baril et pétrole américain à 81,91 $ jeudi en Asie ; le dollar vaut 161,10 yens.",
+        "url": "https://www.wgauradio.com/news/business/asian-stocks-climb/TYIJN2SOBM3L7OH3UXEVTVGW7U/",
+        "lang": "EN"
+      },
+      {
+        "text": "Le VIX, l'indice de la peur, recule de 5,04 % à 20,73 mercredi.",
+        "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119",
+        "lang": "EN"
+      }
+    ]
+  }
+}
