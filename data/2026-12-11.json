@@ -1,0 +1,419 @@
+{
+ "date": "2026-12-11",
+ "intro": "Ce vendredi : Google ajoute des « plugins » à Gemini, Adobe installe Photoshop dans Copilot et Claude, et Meta fait entrer son assistant Muse dans les outils de travail ; en toile de fond, la pause d'un grand chantier lié à Anthropic ravive les doutes sur le financement de l'IA.",
+ "stories": [
+  {
+   "category": "Business",
+   "title": "Un grand centre de données lié à Anthropic mis en pause : les doutes sur le financement de l'IA secouent la Bourse",
+   "summary": "Nscale, un développeur de centres de données soutenu par Nvidia, a suspendu temporairement le chantier d'un campus en Virginie-Occidentale lié à Anthropic, le temps de trouver des financements. L'annonce a nourri les craintes sur la manière de payer les énormes infrastructures de l'IA et pesé sur les valeurs technologiques.",
+   "whyLabel": "Pourquoi c'est important",
+   "why": "Si l'argent devient plus cher et plus rare, la course aux centres de données de l'IA pourrait ralentir.",
+   "image": "",
+   "links": [
+    {
+     "label": "Dawan Africa",
+     "url": "https://www.dawan.africa/news/wall-street-tumbles-3percent-as-ai-financing-fears-hit-tech-stocks",
+     "lang": "EN"
+    },
+    {
+     "label": "Investing.com",
+     "url": "https://uk.investing.com/news/stock-market-news/asia-stocks-tumble-as-ai-funding-fears-hammer-chipmakers-5031442",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Produits",
+   "title": "Google lance des « plugins » dans Gemini pour le travail, les voyages et les affaires",
+   "summary": "Les plugins regroupent des applications connectées et des compétences d'IA par thème (productivité, voyage, business). On les appelle en tapant @ suivi de leur nom dans l'application Gemini.",
+   "whyLabel": "En bref",
+   "why": "Gemini devient une sorte de tableau de bord où l'on convoque ses applications en une phrase.",
+   "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/A-close-up-showing-Neon-selected-in-the-Gemini-app-on-a-smartphone-scaled.jpg",
+   "links": [
+    {
+     "label": "Android Authority",
+     "url": "https://www.androidauthority.com/gemini-app-plugins-launch-3745300/",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Produits",
+   "title": "Adobe amène les outils de Photoshop dans Microsoft Copilot et Claude",
+   "summary": "Les utilisateurs pourront retoucher leurs photos directement depuis ces assistants d'IA, sans ouvrir Photoshop.",
+   "whyLabel": "À savoir",
+   "why": "Les logiciels créatifs s'installent à l'intérieur des assistants d'IA.",
+   "image": "https://cdn.theneuron.ai/adobe-copilot-cowork-claude-featured.png",
+   "links": [
+    {
+     "label": "The Neuron",
+     "url": "https://www.theneuron.ai/news/adobe-brings-photoshop-tools-to-copilot-cowork-and-expands-photo-editing-in-claude/",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Produits",
+   "title": "Meta connecte son assistant Muse à Adobe, HubSpot, Zendesk et d'autres outils d'entreprise",
+   "summary": "Muse peut désormais se brancher à des plateformes professionnelles comme Adobe, Airtable, HubSpot, Xero ou Zendesk.",
+   "whyLabel": "En bref",
+   "why": "Meta veut que son assistant serve aussi au travail, pas seulement aux réseaux sociaux.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?resize=1200,675",
+   "links": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Business",
+   "title": "Meta lance un abonnement payant à 4,99 $ par mois pour son appli de montage Edits",
+   "summary": "L'offre donne 200 Go de stockage en ligne et des limites plus élevées pour les fonctions d'IA ; une version gratuite de 10 Go reste disponible.",
+   "whyLabel": "À savoir",
+   "why": "Les géants du web cherchent à faire payer les usages d'IA les plus gourmands.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/05/meta-edits.png?resize=1200,704",
+   "links": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Produits",
+   "title": "Midjourney V9 : aperçu en direct pendant la saisie et agrandissement en 4K",
+   "summary": "Les nouveaux modèles d'images de Midjourney affichent l'image en direct pendant qu'on écrit, acceptent des descriptions plus longues et permettent un agrandissement en 4K.",
+   "whyLabel": "En bref",
+   "why": "Créer une image devient plus rapide et plus interactif.",
+   "image": "",
+   "links": [
+    {
+     "label": "The Defiant",
+     "url": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Santé",
+   "title": "Une étude : l'IA rend les radiologues plus précis sur les tumeurs au cerveau",
+   "summary": "Dans une étude menée par l'University College London, 8 radiologues sur 11 sont devenus plus précis avec l'aide de l'IA sur des IRM de tumeurs cérébrales, et le temps de lecture a baissé d'environ un tiers.",
+   "whyLabel": "Le contexte",
+   "why": "L'IA se montre utile comme assistant du médecin, pas comme remplaçant.",
+   "image": "",
+   "links": [
+    {
+     "label": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-ai-radiologists.html",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Société",
+   "title": "Google renforce son détecteur de contenus créés par IA",
+   "summary": "Le détecteur SynthID reconnaît désormais aussi les « Content Credentials » (C2PA), et l'API Verify AI est ouverte à tous pour les images.",
+   "whyLabel": "Pourquoi c'est important",
+   "why": "Repérer les images générées par IA devient un enjeu pour limiter la désinformation.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Credentials.max-1440x810.png",
+   "links": [
+    {
+     "label": "Google",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Produits",
+   "title": "Google présente deux modèles de transcription Gemini, dont un en temps réel",
+   "summary": "Gemini Transcribe Live 1 transcrit l'audio en direct et Gemini Transcribe 1 traite les enregistrements, jusqu'à huit heures.",
+   "whyLabel": "En bref",
+   "why": "Transcrire une réunion ou un cours devient plus simple et plus rapide.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+   "links": [
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Produits",
+   "title": "Xiaomi lance ses lunettes à IA « Pro » en Chine",
+   "summary": "Vendues 2 799 yuans, elles filment en 4K, suivent le regard et promettent jusqu'à 16 heures d'autonomie.",
+   "whyLabel": "À savoir",
+   "why": "Les lunettes connectées deviennent le prochain terrain de bataille de l'IA grand public.",
+   "image": "",
+   "links": [
+    {
+     "label": "Gizmochina",
+     "url": "https://www.gizmochina.com/2026/12/10/xiaomi-ai-glasses-pro-launches-with-4k-recording-and-eye-tracking/",
+     "lang": "EN"
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "text": "Databricks lance des agents d'IA pour la finance : risque de crédit, trésorerie, lutte anti-blanchiment, assurance et recherche en investissement.",
+   "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-launches-genie-financial-services",
+   "lang": "EN"
+  },
+  {
+   "text": "Flora présente Ivy, un agent créatif qui travaille sur un tableau blanc numérique et se connecte à Photoshop et Figma.",
+   "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+   "lang": "EN"
+  },
+  {
+   "text": "L'assistant Instinct fonctionne désormais dans Google Messages via RCS, en plus d'iMessage, WhatsApp et Telegram.",
+   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+   "lang": "EN"
+  }
+ ],
+ "markets": {
+  "intro": "Jeudi, Wall Street a plongé : le Nasdaq a perdu 3,03 % et le S&P 500 2,91 %, sur fond de craintes sur le financement de l'IA, d'inflation à 3,7 % et de taux plus élevés, avec Nvidia en baisse de 5,5 %. Vendredi, l'Asie a suivi, avec les valeurs de puces en tête des baisses.",
+  "indices": [
+   {
+    "name": "Nasdaq Composite",
+    "region": "US",
+    "value": 23334.34,
+    "changePct": -3.03,
+    "session": "2026-12-10"
+   },
+   {
+    "name": "Nasdaq 100",
+    "region": "US",
+    "value": 25980.12,
+    "changePct": -3.25,
+    "session": "2026-12-10"
+   },
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": 7046.57,
+    "changePct": -2.91,
+    "session": "2026-12-10"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": 49148.59,
+    "changePct": -3.13,
+    "session": "2026-12-10"
+   },
+   {
+    "name": "VIX (peur)",
+    "region": "US",
+    "value": 26.23,
+    "changePct": 26.53,
+    "session": "2026-12-10"
+   },
+   {
+    "name": "CAC 40",
+    "region": "Europe",
+    "value": 8260.81,
+    "changePct": -1.37,
+    "session": "2026-12-10"
+   },
+   {
+    "name": "DAX",
+    "region": "Europe",
+    "value": 25605.05,
+    "changePct": -1.43,
+    "session": "2026-12-10"
+   },
+   {
+    "name": "Euro Stoxx 50",
+    "region": "Europe",
+    "value": 6120.96,
+    "changePct": -1.44,
+    "session": "2026-12-10"
+   },
+   {
+    "name": "Nikkei 225",
+    "region": "Asie",
+    "value": 57564.61,
+    "changePct": -3.76,
+    "session": "2026-12-11"
+   },
+   {
+    "name": "Hang Seng",
+    "region": "Asie",
+    "value": 22424.43,
+    "changePct": -0.08,
+    "session": "2026-12-10"
+   }
+  ],
+  "stocks": [
+   {
+    "ticker": "NVDA",
+    "name": "Nvidia",
+    "value": 125.57,
+    "changePct": -5.46,
+    "session": "2026-12-10"
+   },
+   {
+    "ticker": "AAPL",
+    "name": "Apple",
+    "value": 341.43,
+    "changePct": -3.08,
+    "session": "2026-12-10"
+   },
+   {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "value": 441.6,
+    "changePct": -3.56,
+    "session": "2026-12-10"
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "value": 271.98,
+    "changePct": -3.74,
+    "session": "2026-12-10"
+   },
+   {
+    "ticker": "AMZN",
+    "name": "Amazon",
+    "value": 249.89,
+    "changePct": -2.97,
+    "session": "2026-12-10"
+   },
+   {
+    "ticker": "META",
+    "name": "Meta",
+    "value": 649.34,
+    "changePct": -0.28,
+    "session": "2026-12-10"
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "value": 347.87,
+    "changePct": -0.33,
+    "session": "2026-12-10"
+   }
+  ],
+  "stories": [
+   {
+    "category": "Nasdaq",
+    "title": "Jeudi : Wall Street s'effondre d'environ 3 %, le Nasdaq touche un plus bas de près de quatre mois",
+    "summary": "Selon les données Yahoo Finance, le Nasdaq Composite a perdu 3,03 % (23 334 points) et le S&P 500 2,91 %. Le Dow Jones a reculé de plus de 1 500 points. Tous les grands secteurs ont fini en baisse, au plus mauvais jour depuis le 20 novembre. Les investisseurs se sont réfugiés vers les obligations d'État et le dollar.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Une chute commune de la tech et du reste de la cote montre que l'inquiétude dépasse un seul titre.",
+    "image": "",
+    "links": [
+     {
+      "label": "Dawan Africa",
+      "url": "https://www.dawan.africa/news/wall-street-tumbles-3percent-as-ai-financing-fears-hit-tech-stocks",
+      "lang": "EN"
+     },
+     {
+      "label": "Nasdaq.com",
+      "url": "https://www.nasdaq.com/articles/nasdaq-plunges-nearly-four-month-low-nvidia-slumps",
+      "lang": "EN"
+     }
+    ],
+    "region": "Amérique"
+   },
+   {
+    "category": "Macro / Fed",
+    "title": "Jeudi : l'IA coûte cher à financer, et la Fed et l'inflation compliquent les choses",
+    "summary": "Après la hausse de taux de la Fed et une inflation américaine à 3,7 % sur un an en novembre, les marchés craignent des taux durablement élevés, qui renchérissent les centres de données. La pause du chantier Nscale en Virginie-Occidentale, lié à Anthropic, a ravivé ces inquiétudes.",
+    "whyLabel": "Le contexte",
+    "why": "Les projets d'IA sont financés en grande partie par de la dette : plus chère, elle freine les investissements.",
+    "image": "",
+    "links": [
+     {
+      "label": "Investing.com",
+      "url": "https://uk.investing.com/news/stock-market-news/asia-stocks-tumble-as-ai-funding-fears-hammer-chipmakers-5031442",
+      "lang": "EN"
+     }
+    ],
+    "region": "Amérique"
+   },
+   {
+    "category": "Tech US",
+    "title": "Jeudi : Nvidia recule d'environ 5,5 % après le dépôt de ses comptes en retard",
+    "summary": "Le fabricant de puces a déposé son rapport trimestriel avec retard et signalé des risques liés à ses accords de financement avec des partenaires du cloud. Selon Yahoo Finance, Microsoft a perdu 3,56 %, Alphabet 3,74 % et Apple 3,08 %.",
+    "whyLabel": "À savoir",
+    "why": "Nvidia est devenu le baromètre de la confiance des marchés dans l'IA.",
+    "image": "",
+    "links": [
+     {
+      "label": "Dawan Africa",
+      "url": "https://www.dawan.africa/news/wall-street-tumbles-3percent-as-ai-financing-fears-hit-tech-stocks",
+      "lang": "EN"
+     }
+    ],
+    "region": "Amérique"
+   },
+   {
+    "category": "Europe",
+    "title": "Jeudi : la Bourse de Paris et l'Europe finissent en nette baisse",
+    "summary": "Selon les données Yahoo Finance, le CAC 40 a cédé 1,37 % (8 261 points), le DAX 1,43 % et l'Euro Stoxx 50 1,44 %, dans le sillage de Wall Street et avant l'ouverture de vendredi.",
+    "whyLabel": "En bref",
+    "why": "L'Europe n'échappe pas aux secousses venues des États-Unis.",
+    "image": "",
+    "links": [
+     {
+      "label": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EFCHI/",
+      "lang": "EN"
+     }
+    ],
+    "region": "Europe"
+   },
+   {
+    "category": "Asie",
+    "title": "Vendredi : l'Asie dévisse, les puces en première ligne",
+    "summary": "Selon Investing.com, la Bourse de Taïwan perdait environ 5 %, avec TSMC en baisse de plus de 5 %, et le Kospi sud-coréen environ 5 %, SK Hynix reculant de plus de 7 % et Samsung de plus de 5 %. Hong Kong cédait environ 1 % et Shanghai 0,7 %.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Taïwan et la Corée du Sud abritent une grande partie de la fabrication mondiale de puces.",
+    "image": "",
+    "links": [
+     {
+      "label": "Investing.com",
+      "url": "https://uk.investing.com/news/stock-market-news/asia-stocks-tumble-as-ai-funding-fears-hammer-chipmakers-5031442",
+      "lang": "EN"
+     }
+    ],
+    "region": "Asie"
+   },
+   {
+    "category": "Asie",
+    "title": "Vendredi : le Nikkei de Tokyo chute de plus de 3 % avec SoftBank et les puces",
+    "summary": "L'indice japonais a perdu près de 2 000 points en séance, entraîné par des valeurs comme SoftBank, Advantest et Tokyo Electron. Selon nos données Yahoo Finance, il clôture à 57 565 points, en baisse de 3,76 %.",
+    "whyLabel": "À savoir",
+    "why": "Le Japon est très exposé aux valeurs liées aux puces et à l'IA.",
+    "image": "https://www.kotakneo.com/uploads/Japan_Stock_Market_Today_616e96e863.webp",
+    "links": [
+     {
+      "label": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/global-markets/japan-stock-market-today-nikkei-225-index-plunges-nearly-2000-points-as-tech-stocks-track-wall-street-sell-off/",
+      "lang": "EN"
+     }
+    ],
+    "region": "Asie"
+   }
+  ],
+  "quick": [
+   {
+    "text": "Elon Musk affirme que la crise de la dette des centres de données d'IA « est déjà là », selon Dawan Africa.",
+    "url": "https://www.dawan.africa/news/wall-street-tumbles-3percent-as-ai-financing-fears-hit-tech-stocks",
+    "lang": "EN"
+   },
+   {
+    "text": "Blue Owl Capital a mis de côté la vente prévue des actifs Asie-Pacifique de Stack Infrastructure, selon Investing.com.",
+    "url": "https://uk.investing.com/news/stock-market-news/asia-stocks-tumble-as-ai-funding-fears-hammer-chipmakers-5031442",
+    "lang": "EN"
+   }
+  ]
+ }
+}
