@@ -1,7 +1,7 @@
 window.EDITIONS = [
  {
   "date": "2026-12-11",
-  "intro": "Ce vendredi : Google ajoute des « plugins » à Gemini, Adobe installe Photoshop dans Copilot et Claude, et Meta fait entrer son assistant Muse dans les outils de travail ; en toile de fond, la pause d'un grand chantier lié à Anthropic ravive les doutes sur le financement de l'IA.",
+  "intro": "Ce vendredi : Google ajoute des « plugins » à Gemini, Adobe installe Photoshop dans Copilot et Claude, et Meta fait entrer son assistant Muse dans les outils de travail ; en toile de fond, la pause d'un grand chantier lié à Anthropic ravive les doutes sur le financement de l'IA. Mise à jour du soir : Black Forest Labs rachète une start-up de robotique, Google ouvre Gemini aux outils de programmation tiers, et OpenAI s'associe à la mode et à une association de personnes malvoyantes.",
   "stories": [
    {
     "category": "Business",
@@ -49,6 +49,66 @@ window.EDITIONS = [
      {
       "label": "The Neuron",
       "url": "https://www.theneuron.ai/news/adobe-brings-photoshop-tools-to-copilot-cowork-and-expands-photo-editing-in-claude/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "Black Forest Labs, créateur de FLUX, rachète la start-up de robotique mimic",
+    "summary": "Black Forest Labs, connue pour ses modèles d'images et de vidéos FLUX, a racheté mimic robotics, basée à Zurich, dans une opération décrite comme « à neuf chiffres » (prix non communiqué). L'objectif : transformer un partenariat de recherche, qui faisait déjà travailler des robots sur des tâches d'usine chez Audi, en activité commerciale.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Des entreprises connues pour l'image par IA se lancent dans les robots d'usine : l'IA quitte l'écran pour le monde physique.",
+    "image": "https://cdn.theneuron.ai/black-forest-labs-mimic-featured.png",
+    "links": [
+     {
+      "label": "The Neuron",
+      "url": "https://www.theneuron.ai/news/black-forest-labs-acquires-mimic-robotics/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "Google ouvre Gemini aux outils de programmation tiers pour ses abonnés Ultra",
+    "summary": "Les abonnés Google AI Ultra (offres à 99,99 $ et 199,99 $ par mois) reçoivent une enveloppe mensuelle pour utiliser des modèles Gemini dans des outils de programmation d'autres éditeurs, comme OpenCode ou Amp. Il s'agit d'un test qui court jusqu'au 9 janvier 2027.",
+    "whyLabel": "En bref",
+    "why": "Google cherche à garder les développeurs en laissant ses modèles tourner dans les outils qu'ils utilisent déjà.",
+    "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-AI-Ultra-Gemini-3P-agents.jpg?quality=82&strip=all&resize=1200,628",
+    "links": [
+     {
+      "label": "9to5Google",
+      "url": "https://9to5google.com/2026/12/09/google-ai-ultra-gemini-agents/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Société",
+    "title": "Two Blind Brothers s'associe à OpenAI : ChatGPT au quotidien pour deux frères malvoyants",
+    "summary": "L'association Two Blind Brothers, fondée par Bradford et Bryan Manning, tous deux atteints d'une maladie de la vue depuis l'enfance, annonce un partenariat avec OpenAI. Ils montrent comment ils utilisent ChatGPT pour lire un menu, remplir des formulaires ou analyser des tableaux.",
+    "whyLabel": "Le contexte",
+    "why": "Un exemple concret d'usage de l'IA comme aide à l'autonomie pour les personnes malvoyantes.",
+    "image": "http://www.visionmonday.com/CMSImagesThumbnails/2026/12/2BB-OpenAI_140.jpg",
+    "links": [
+     {
+      "label": "Vision Monday",
+      "url": "https://www.visionmonday.com/business/article/two-blind-brothers-partner-with-openai-highlighting-how-ai-innovation-furthers-their-mission-to-cure-blindness/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Société",
+    "title": "OpenAI et le CFDA présentent des projets d'IA pour la mode",
+    "summary": "Sept équipes (marques et développeurs) ont montré des projets d'IA dans la création, le stylisme et la durabilité, dans le cadre d'un pôle d'innovation lancé par OpenAI avec le CFDA, l'association des créateurs de mode américains.",
+    "whyLabel": "En bref",
+    "why": "La mode, secteur très créatif, teste l'IA pour concevoir et produire autrement.",
+    "image": "https://wwd.com/wp-content/uploads/2026/12/BFA_57172_8432314.jpg?crop=0px%2C188px%2C1998px%2C1119px&resize=1000%2C563",
+    "links": [
+     {
+      "label": "WWD",
+      "url": "https://wwd.com/fashion-news/fashion-scoops/cfda-open-ai-debut-innovation-hub-showcasing-ais-creative-potential-fashion-1239490890/",
       "lang": "EN"
      }
     ]
@@ -174,10 +234,15 @@ window.EDITIONS = [
     "text": "L'assistant Instinct fonctionne désormais dans Google Messages via RCS, en plus d'iMessage, WhatsApp et Telegram.",
     "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
     "lang": "EN"
+   },
+   {
+    "text": "FLUX 3.1 Video génère des vidéos avec le son à partir d'images ou de clips de référence, selon Gigazine.",
+    "url": "https://gigazine.net/gsc_news/en/20261210-flux-3-1-video",
+    "lang": "EN"
    }
   ],
   "markets": {
-   "intro": "Jeudi, Wall Street a plongé : le Nasdaq a perdu 3,03 % et le S&P 500 2,91 %, sur fond de craintes sur le financement de l'IA, d'inflation à 3,7 % et de taux plus élevés, avec Nvidia en baisse de 5,5 %. Vendredi, l'Asie a suivi, avec les valeurs de puces en tête des baisses.",
+   "intro": "Vendredi, vers 18 h, l'Europe a terminé en baisse (DAX −1,13 %, CAC 40 −0,37 % selon Yahoo Finance) et l'Asie a plongé avec les valeurs de puces ; les chiffres de Wall Street restent ceux de jeudi, séance où le Nasdaq a perdu 3,03 % et le S&P 500 2,91 % sur les craintes de financement de l'IA.",
    "indices": [
     {
      "name": "Nasdaq Composite",
@@ -217,30 +282,30 @@ window.EDITIONS = [
     {
      "name": "CAC 40",
      "region": "Europe",
-     "value": 8260.81,
-     "changePct": -1.37,
-     "session": "2026-12-10"
+     "value": 8230.29,
+     "changePct": -0.37,
+     "session": "2026-12-11"
     },
     {
      "name": "DAX",
      "region": "Europe",
-     "value": 25605.05,
-     "changePct": -1.43,
-     "session": "2026-12-10"
+     "value": 25315.6,
+     "changePct": -1.13,
+     "session": "2026-12-11"
     },
     {
      "name": "Euro Stoxx 50",
      "region": "Europe",
-     "value": 6120.96,
-     "changePct": -1.44,
-     "session": "2026-12-10"
+     "value": 6075.43,
+     "changePct": -0.74,
+     "session": "2026-12-11"
     },
     {
      "name": "Nikkei 225",
      "region": "Asie",
-     "value": 57564.61,
-     "changePct": -3.76,
-     "session": "2026-12-11"
+     "value": 59814.04,
+     "changePct": 0.77,
+     "session": "2026-12-10"
     },
     {
      "name": "Hang Seng",
@@ -302,6 +367,111 @@ window.EDITIONS = [
     }
    ],
    "stories": [
+    {
+     "category": "Nasdaq",
+     "title": "Vendredi : les contrats à terme sur le Nasdaq hésitent après la chute de jeudi",
+     "summary": "Après la baisse d'environ 3 % de jeudi, les contrats à terme sur le Nasdaq ont d'abord reculé de plus de 1 % avant de remonter d'environ 0,4 %, selon Reuters. Bloomberg avait relevé plus tôt une baisse de 1,2 % sur le Nasdaq 100, et note que les deux indices sont à moins de 3 % d'effacer leurs gains de l'année.",
+     "whyLabel": "À savoir",
+     "why": "Les contrats à terme donnent une première idée de l'ouverture, mais ils changent vite : la journée reste incertaine.",
+     "image": "",
+     "links": [
+      {
+       "label": "Bloomberg",
+       "url": "https://bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday",
+       "lang": "EN"
+      },
+      {
+       "label": "Investing.com",
+       "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Vendredi : Nvidia tente de rebondir après sa chute de 5,5 %",
+     "summary": "Nvidia a perdu 5,46 % jeudi à la clôture (source : Yahoo Finance). Selon la presse financière, son action regagnait environ 1 % en dehors des heures de séance, alors que la baisse est liée aux craintes sur le financement des centres de données d'IA.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Nvidia est le baromètre de l'IA en Bourse : son humeur donne le ton à toute la tech.",
+     "image": "",
+     "links": [
+      {
+       "label": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+       "lang": "EN"
+      },
+      {
+       "label": "US News",
+       "url": "https://money.usnews.com/investing/news/articles/2026-12-10/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "Vendredi : le pétrole recule de 5 % et l'inflation reste au centre des débats",
+     "summary": "Selon un titre de l'agence AP, le Brent a perdu 5 % alors que les marchés mondiaux digèrent le rapport sur l'inflation américaine. Business Standard évoque aussi le relèvement des taux de la Fed, qui pèse sur les valeurs technologiques.",
+     "whyLabel": "Le contexte",
+     "why": "Des taux plus hauts rendent l'argent plus cher pour les entreprises de l'IA, qui dépensent beaucoup.",
+     "image": "https://www.local10.com/resizer/v2/6CNB56HI7CC4BYGEPEMPICKT54.jpg?auth=f240eb781ee8e3c4cd27ed6191d1b19ee56e310a066dd01a5f12326acb046eb9&width=700",
+     "links": [
+      {
+       "label": "AP via Local10",
+       "url": "https://www.local10.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/",
+       "lang": "EN"
+      },
+      {
+       "label": "Business Standard",
+       "url": "https://www.business-standard.com/markets/news/asian-stocks-tumble-as-us-inflation-data-ai-concerns-trigger-selloff-126121100282_1.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Europe",
+     "title": "Vendredi : l'Europe termine en baisse, tirée par les craintes sur l'IA",
+     "summary": "Les Bourses européennes ont reculé : selon Yahoo Finance, le DAX perdait 1,13 %, l'Euro Stoxx 50 0,74 % et le CAC 40 0,37 %. Les stratèges de Deutsche Bank parlent d'une baisse mondiale alimentée par les craintes sur l'IA et une inflation américaine plus ferme.",
+     "whyLabel": "En bref",
+     "why": "L'Europe suit Wall Street : la peur autour de l'IA touche les marchés du monde entier.",
+     "image": "",
+     "links": [
+      {
+       "label": "Deutsche Bank via FXStreet",
+       "url": "https://www.fxstreet.com/news/equities-ai-concerns-and-rate-fears-fuel-global-selloff-deutsche-bank-202612110756",
+       "lang": "EN"
+      },
+      {
+       "label": "Trading Economics",
+       "url": "https://tradingeconomics.com/euro-area/stock-market/news",
+       "lang": "EN"
+      }
+     ],
+     "region": "Europe"
+    },
+    {
+     "category": "Asie",
+     "title": "Vendredi : les valeurs de puces plombent l'Asie, la Corée du Sud chute fortement",
+     "summary": "Selon Investing.com, les valeurs asiatiques de puces ont plongé : le Nikkei a perdu environ 3,3 % et le Hang Seng environ 1,2 % en séance, tandis que le Kospi sud-coréen reculait de plus de 4 % selon les sources. Les blue chips chinoises se dirigent vers une perte hebdomadaire.",
+     "whyLabel": "À savoir",
+     "why": "L'Asie fabrique une grande part des puces de l'IA : elle réagit en premier aux doutes sur le secteur.",
+     "image": "",
+     "links": [
+      {
+       "label": "Investing.com",
+       "url": "https://www.investing.com/news/stock-market-news/asian-chip-stocks-tumble-as-fresh-ai-fears-deepen-technology-selloff-5081052",
+       "lang": "EN"
+      },
+      {
+       "label": "Business Recorder",
+       "url": "https://brecorder.com/news/40453153/china-blue-chips-head-for-weekly-loss-as-ai-jitters-hit-tech",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    },
     {
      "category": "Nasdaq",
      "title": "Jeudi : Wall Street s'effondre d'environ 3 %, le Nasdaq touche un plus bas de près de quatre mois",
@@ -405,6 +575,11 @@ window.EDITIONS = [
     }
    ],
    "quick": [
+    {
+     "text": "Le Nasdaq 100 s'apprête à finir la semaine en baisse sur les inquiétudes de financement de l'IA, selon TalkMarkets.",
+     "url": "https://talkmarkets.com/article/nasdaq-100-forecast-ndx-set-for-weekly-fall-as-ai-financing-worries-hit",
+     "lang": "EN"
+    },
     {
      "text": "Elon Musk affirme que la crise de la dette des centres de données d'IA « est déjà là », selon Dawan Africa.",
      "url": "https://www.dawan.africa/news/wall-street-tumbles-3percent-as-ai-financing-fears-hit-tech-stocks",
