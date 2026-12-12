@@ -1,5 +1,424 @@
 window.EDITIONS = [
  {
+  "date": "2026-12-12",
+  "intro": "Ce samedi : Anthropic relève son évaluation du risque lié à l'IA et Dario Amodei est élu personnalité de l'année par Time ; le Congrès américain bloque des limites à l'export de puces, et Claude Duet s'ouvre à tous les abonnés.",
+  "stories": [
+   {
+    "category": "Sécurité & éthique",
+    "title": "Anthropic relève son évaluation du risque lié à l'IA et retarde l'entraînement de son prochain modèle",
+    "summary": "Dans une mise à jour de son rapport de risques, Anthropic passe son estimation du risque de « désalignement » catastrophique (une IA qui n'agirait pas comme voulu) de « très faible » à « faible ». L'entreprise l'attribue aux capacités croissantes d'un modèle interne, appelé Model 7, et précise que ce n'est pas lié à un incident précis. L'entraînement du prochain grand modèle est repoussé à janvier.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Rare exemple d'un grand laboratoire qui reconnaît publiquement que ses propres modèles deviennent plus difficiles à maîtriser.",
+    "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Anthropic-model-misalignment.jpg",
+    "links": [
+     {
+      "label": "Interesting Engineering",
+      "url": "https://interestingengineering.com/ai-robotics/anthropic-misalignment-risks-model-training-delay",
+      "lang": "EN"
+     },
+     {
+      "label": "AI Weekly",
+      "url": "https://aiweekly.co/alerts/anthropic-lifts-misalignment-risk-to-low-delays-pretraining",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Politique & régulation",
+    "title": "Le Congrès américain bloque le projet de loi de défense, et avec lui des limites à l'export de puces vers la Chine",
+    "summary": "Jeudi, la Chambre des représentants a rejeté la règle de procédure nécessaire pour débattre du budget de la défense, 14 républicains rejoignant les démocrates. Trois textes visant à restreindre les ventes de puces d'IA avancées à la Chine y étaient rattachés ; aucun n'a été voté sur le fond. Pékin a menacé de contre-mesures visant notamment Nvidia et ASML.",
+    "whyLabel": "Le contexte",
+    "why": "Les élus doivent retenter leur chance avant la fin décembre ; le sort des exportations de puces d'IA reste donc en suspens.",
+    "image": "",
+    "links": [
+     {
+      "label": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+      "lang": "EN"
+     },
+     {
+      "label": "AI Weekly",
+      "url": "https://aiweekly.co/alerts/house-blocks-ndaa-224-197-stalling-chip-export-bundle",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Entreprises",
+    "title": "Jensen Huang s'excuse devant le Congrès ; Nvidia veut rester propriétaire des puces livrées aux clouds régionaux",
+    "summary": "Le patron de Nvidia a présenté ses excuses lors d'une séance à huis clos de la commission du renseignement de la Chambre, sa troisième audition en dix jours, au sujet de liens jugés relevant d'un « mauvais jugement » en matière de sécurité. Nvidia prévoit aussi de rester propriétaire des systèmes fournis aux fournisseurs de cloud hors des États-Unis, pour lutter contre la contrebande de puces vers la Chine.",
+    "whyLabel": "En bref",
+    "why": "L'affaire montre la pression politique qui pèse sur la vente des puces d'IA les plus puissantes.",
+    "image": "",
+    "links": [
+     {
+      "label": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+      "lang": "EN"
+     },
+     {
+      "label": "AI Weekly",
+      "url": "https://aiweekly.co/alerts/huang-apologizes-to-congress-nvidia-to-own-regional-cloud-gpus",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Société",
+    "title": "Dario Amodei, patron d'Anthropic, élu personnalité de l'année 2026 par Time",
+    "summary": "Le magazine Time désigne Dario Amodei, 43 ans, « homme d'affaires réticent » à la tête d'une technologie « prête à transformer la planète ». Anthropic est entrée en Bourse le 19 novembre à 1 500 milliards de dollars de valorisation, et Amodei et ses six cofondateurs se sont engagés à donner 80 % de leurs parts.",
+    "whyLabel": "À savoir",
+    "why": "Cette distinction place un dirigeant de l'IA au rang des figures marquantes de l'année.",
+    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt81d7d37670e2a07c/6b1a9b97d0ef4363fe4ed7eb/social-main.jpg?branch=production&width=2133&quality=75&auto=webp&crop=16:9",
+    "links": [
+     {
+      "label": "Time",
+      "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "Claude Duet, l'agent d'Anthropic qui travaille de façon proactive, ouvert à tous les abonnés dans plus de 150 pays",
+    "summary": "Anthropic supprime la liste d'attente de Duet, un assistant qui prépare des présentations, des recherches ou des prototypes avant même qu'on le lui demande. Il fonctionne par défaut avec Claude Opus 5.5 et demande votre accord pour les actions sensibles comme un achat ou une suppression. Le déploiement en Europe (EEE), au Royaume-Uni et en Suisse n'est pas encore fait.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Les assistants qui agissent seuls arrivent chez le grand public, avec des garde-fous à surveiller.",
+    "image": "https://claude.com/resources/articles/claude-duet-waitlist-lifted/opengraph-image/og",
+    "links": [
+     {
+      "label": "Anthropic",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "Au Texas, les deux tiers des centres de données prévus n'ont pas de client",
+    "summary": "Selon l'Ercot, qui gère le réseau électrique texan, 67 % des 429 centres de données prévus sont spéculatifs : leurs promoteurs ont demandé un raccordement sans avoir de clients. Seuls 208 projets sont retenus pour l'accès au réseau. Cette information s'ajoute aux craintes sur le financement de l'IA qui ont fait chuter les Bourses cette semaine.",
+    "whyLabel": "Le contexte",
+    "why": "Elle alimente le débat : la course aux infrastructures d'IA va-t-elle plus vite que la demande réelle ?",
+    "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2299888137.jpg?resize=1200,600",
+    "links": [
+     {
+      "label": "Fortune",
+      "url": "https://fortune.com/2026/12/11/stocks-ai-financing-data-centers-texas-dont-have-customers",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Création",
+    "title": "Flora lance Ivy, un agent d'IA pour les créatifs, branché sur Photoshop et Figma",
+    "summary": "La start-up Flora présente Ivy, un agent qui réunit plusieurs modèles d'IA et des logiciels de design dans un espace de travail en forme de tableau blanc numérique. Il peut se connecter à Photoshop et à Figma.",
+    "whyLabel": "En bref",
+    "why": "Les outils d'IA se rapprochent des logiciels que les graphistes utilisent déjà.",
+    "image": "https://media.wired.com/photos/6b1a612927400ffbfdb2a675/191:100/w_1280,c_limit/Home%20Screen%20-%20SOURCE%20Reece%20Rogers.png",
+    "links": [
+     {
+      "label": "Wired",
+      "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Santé & science",
+    "title": "DeepMind publie AlphaFold Kinome : plus de 150 millions de prédictions sur la signalisation des cellules",
+    "summary": "DeepMind ajoute à sa base AlphaFold des prédictions sur les « kinases », des protéines qui commandent de nombreux mécanismes de la cellule. Elles visent les points d'action dont on ignore encore la kinase responsable, soit plus de 95 % de ceux qui sont connus.",
+    "whyLabel": "En bref",
+    "why": "Un outil de plus pour aider la recherche médicale à comprendre les maladies.",
+    "image": "https://aiweekly.co/sites/default/files/og-cards/alert-27170-666381cc8e.png",
+    "links": [
+     {
+      "label": "AI Weekly (résumé)",
+      "url": "https://aiweekly.co/alerts/deepminds-alphafold-kinome-maps-150m-kinase-signaling-hits",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Santé & science",
+    "title": "Latent Labs dévoile un modèle de conception d'anticorps et s'allie à AbbVie",
+    "summary": "La start-up Latent Labs, fondée par un ancien de DeepMind, présente Latent-X3 : le modèle a réussi sur les 24 cibles difficiles testées dès le premier essai, sans ajustement en laboratoire. Elle signe aussi un partenariat avec le laboratoire pharmaceutique AbbVie (immunologie, neurosciences, cancer).",
+    "whyLabel": "À savoir",
+    "why": "L'IA s'invite dans la conception de médicaments, un secteur où chaque essai coûte cher.",
+    "image": "https://aiweekly.co/sites/default/files/og-cards/alert-27181-adbed59a49.png",
+    "links": [
+     {
+      "label": "AI Weekly (résumé)",
+      "url": "https://aiweekly.co/alerts/latent-labs-unveils-latent-x3-signs-abbvie-antibody-pact",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "L'assistant IA Instinct arrive dans Google Messages",
+    "summary": "L'assistant Instinct fonctionne désormais dans l'appli de messagerie native d'Android via le standard RCS. Il était déjà disponible sur iMessage, WhatsApp, Telegram, SMS et par e-mail.",
+    "whyLabel": "En bref",
+    "why": "Les assistants IA s'installent directement dans nos conversations quotidiennes.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767",
+    "links": [
+     {
+      "label": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "lang": "EN"
+     }
+    ]
+   }
+  ],
+  "quick": [
+   {
+    "text": "Tether publie des modèles de reconnaissance vocale fonctionnant hors ligne, pour 25 langues européennes.",
+    "url": "https://tether.io/news/tether-introduces-transcribepsy2-for-offline-speech-recognition-across-25-european-languages/",
+    "lang": "EN"
+   },
+   {
+    "text": "Kunlun Tech lance un outil de doublage qui traduit des séries courtes en 38 langues, à partir de 2 yuans la minute d'audio.",
+    "url": "https://www.tech360.tv/kunlun-tech-adds-a-dubbing-desk-for-38-language-short-dramas",
+    "lang": "EN"
+   }
+  ],
+  "markets": {
+   "intro": "Vendredi, Wall Street a rebondi après la chute de jeudi (Nasdaq Composite +1,09 %, S&P 500 +0,28 %), portée par les puces, mais tous les grands indices finissent la semaine en baisse sur les craintes de financement de l'IA ; l'Europe a reculé et la Corée comme le Japon ont plongé.",
+   "indices": [
+    {
+     "name": "Nasdaq Composite",
+     "region": "US",
+     "value": 23587.96,
+     "changePct": 1.09,
+     "session": "2026-12-11"
+    },
+    {
+     "name": "Nasdaq 100",
+     "region": "US",
+     "value": 26312.85,
+     "changePct": 1.28,
+     "session": "2026-12-11"
+    },
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": 7066.17,
+     "changePct": 0.28,
+     "session": "2026-12-11"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": 48993.88,
+     "changePct": -0.31,
+     "session": "2026-12-11"
+    },
+    {
+     "name": "VIX (peur)",
+     "region": "US",
+     "value": 23.25,
+     "changePct": -11.36,
+     "session": "2026-12-11"
+    },
+    {
+     "name": "CAC 40",
+     "region": "Europe",
+     "value": 8230.29,
+     "changePct": -0.37,
+     "session": "2026-12-11"
+    },
+    {
+     "name": "DAX",
+     "region": "Europe",
+     "value": 25315.6,
+     "changePct": -1.13,
+     "session": "2026-12-11"
+    },
+    {
+     "name": "Euro Stoxx 50",
+     "region": "Europe",
+     "value": 6075.43,
+     "changePct": -0.74,
+     "session": "2026-12-11"
+    },
+    {
+     "name": "Nikkei 225",
+     "region": "Asie",
+     "value": 57564.61,
+     "changePct": -3.76,
+     "session": "2026-12-11"
+    },
+    {
+     "name": "Hang Seng",
+     "region": "Asie",
+     "value": 22227.41,
+     "changePct": -0.88,
+     "session": "2026-12-11"
+    }
+   ],
+   "stocks": [
+    {
+     "ticker": "NVDA",
+     "name": "Nvidia",
+     "value": 127.53,
+     "changePct": 1.56,
+     "session": "2026-12-11"
+    },
+    {
+     "ticker": "AAPL",
+     "name": "Apple",
+     "value": 338.65,
+     "changePct": -0.81,
+     "session": "2026-12-11"
+    },
+    {
+     "ticker": "MSFT",
+     "name": "Microsoft",
+     "value": 439.91,
+     "changePct": -0.38,
+     "session": "2026-12-11"
+    },
+    {
+     "ticker": "GOOGL",
+     "name": "Alphabet",
+     "value": 268.85,
+     "changePct": -1.15,
+     "session": "2026-12-11"
+    },
+    {
+     "ticker": "AMZN",
+     "name": "Amazon",
+     "value": 252.39,
+     "changePct": 1.0,
+     "session": "2026-12-11"
+    },
+    {
+     "ticker": "META",
+     "name": "Meta",
+     "value": 687.34,
+     "changePct": 5.85,
+     "session": "2026-12-11"
+    },
+    {
+     "ticker": "TSLA",
+     "name": "Tesla",
+     "value": 349.17,
+     "changePct": 0.37,
+     "session": "2026-12-11"
+    }
+   ],
+   "stories": [
+    {
+     "category": "Nasdaq",
+     "title": "Vendredi : le Nasdaq rebondit de 1,09 %, porté par les puces, mais finit la semaine en baisse",
+     "summary": "Après la chute de jeudi, les valeurs de puces ont mené le rebond : Broadcom a gagné 8,72 %, Micron 6,62 % et ASML 5,30 %. Les taux d'intérêt américains ont reculé. Malgré cela, les cinq grands indices ont terminé la semaine en baisse ; le Nasdaq Composite a perdu 2,48 % et le S&P 500 3,16 %, selon InvestingLive.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Un rebond d'une séance ne compense pas la secousse de la semaine liée aux craintes sur le financement de l'IA.",
+     "image": "https://investinglive.com/cms/media/Processed/Categories/featured/2026-12-11_14-49-36-featured-1797025798-featured-1797025839.jpg?width=960&format=webp",
+     "links": [
+      {
+       "label": "InvestingLive",
+       "url": "https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Meta bondit de près de 6 %, tandis que CoreWeave et Nebius reculent",
+     "summary": "Parmi les géants de la tech, Meta a gagné 5,85 % et Nvidia 1,56 %, alors qu'Alphabet (−1,15 %), Apple (−0,81 %) et Microsoft (−0,38 %) ont reculé. Les sociétés de cloud pour l'IA CoreWeave (−7,24 %) et Nebius (−6,58 %) ont encore chuté, de même que Datadog (−5,19 %).",
+     "whyLabel": "En bref",
+     "why": "Les marchés distinguent désormais les géants rentables des acteurs endettés de l'infrastructure IA.",
+     "image": "https://investinglive.com/cms/media/Processed/Categories/featured/2026-12-11_14-49-36-featured-1797025798-featured-1797025839.jpg?width=960&format=webp",
+     "links": [
+      {
+       "label": "InvestingLive",
+       "url": "https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "Le pétrole s'effondre de 6 % et soulage les compagnies aériennes",
+     "summary": "Le baril de WTI a perdu 6,04 % à 76,96 dollars, sous la barre des 80 dollars. Les compagnies aériennes en ont profité : United a gagné 10,81 %, American 9,31 %, Southwest 6,84 % et Delta 6,76 %.",
+     "whyLabel": "À savoir",
+     "why": "Un carburant moins cher pèse directement sur les marges des compagnies aériennes.",
+     "image": "https://investinglive.com/cms/media/Processed/Categories/featured/2026-12-11_14-49-36-featured-1797025798-featured-1797025839.jpg?width=960&format=webp",
+     "links": [
+      {
+       "label": "InvestingLive",
+       "url": "https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Europe",
+     "title": "Vendredi : l'Europe termine en baisse, l'énergie en tête des reculs",
+     "summary": "L'indice STOXX 600 a fini en baisse d'environ 0,6 à 0,7 % selon les sources, à son plus bas niveau en deux semaines, après avoir perdu plus de 2 % en début de séance. Les valeurs de l'énergie ont reculé de 4,3 % avec le pétrole, et les banques ont aussi pesé. Le DAX a cédé 1,13 % et le CAC 40 0,37 % selon Yahoo Finance.",
+     "whyLabel": "En bref",
+     "why": "Sur la semaine, le STOXX 600 perd environ 2 %, et interrompt deux semaines de hausse.",
+     "image": "",
+     "links": [
+      {
+       "label": "QNC News",
+       "url": "https://qncnews.com/2026/12/11/stoxx-600-ends-at-two-week-low-as-energy-and-bank-shares-weigh-on-europe/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Europe"
+    },
+    {
+     "category": "Asie",
+     "title": "Vendredi : la Corée et le Japon plongent avec les valeurs de puces",
+     "summary": "Le Kospi sud-coréen a perdu 5,36 %, avec une interruption momentanée des échanges à l'ouverture ; SK Hynix a chuté d'environ 8 % et Samsung de 5,89 %. Le Nikkei 225 a reculé de 3,76 %. Les craintes sur le coût du financement de l'IA et sur de possibles hausses de taux américains ont pesé.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "L'Asie concentre une grande part de la production mondiale de puces : elle réagit fortement à toute inquiétude sur l'IA.",
+     "image": "",
+     "links": [
+      {
+       "label": "Investing.com",
+       "url": "https://uk.investing.com/news/stock-market-news/asia-stocks-tumble-as-ai-funding-fears-hammer-chipmakers-5031442",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    },
+    {
+     "category": "Asie",
+     "title": "TSMC recule de 4,7 % à Taïwan malgré un chiffre d'affaires en hausse de 63,5 % en novembre",
+     "summary": "Le géant taïwanais des puces a cédé 4,74 % à 2 010 dollars taïwanais, alors que son chiffre d'affaires de novembre a progressé de 63,5 % sur un an. L'indice Taiex a fini environ 5,3 % plus bas.",
+     "whyLabel": "Le contexte",
+     "why": "Même de bons résultats n'ont pas suffi à rassurer les investisseurs cette semaine.",
+     "image": "https://startupfortune.com/wp-content/uploads/2026/12/tsmc-nscale-mediatek.jpg",
+     "links": [
+      {
+       "label": "Startup Fortune",
+       "url": "https://startupfortune.com/why-taiwan-stocks-fell-5-today-as-mediatek-and-tsmc-slid-despite-record-sales/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    }
+   ],
+   "quick": [
+    {
+     "text": "Le Nasdaq 100 s'apprête à finir la semaine en baisse sur les inquiétudes de financement de l'IA, selon TalkMarkets.",
+     "url": "https://talkmarkets.com/article/nasdaq-100-forecast-ndx-set-for-weekly-fall-as-ai-financing-worries-hit",
+     "lang": "EN"
+    },
+    {
+     "text": "La Banque du Japon se réunit les 17 et 18 décembre ; Goldman Sachs table sur une hausse de taux de 0,25 point à 1,50 %, selon InvestingLive.",
+     "url": "https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/",
+     "lang": "EN"
+    }
+   ]
+  }
+ },
+ {
   "date": "2026-12-11",
   "intro": "Ce vendredi : Google ajoute des « plugins » à Gemini, Adobe installe Photoshop dans Copilot et Claude, et Meta fait entrer son assistant Muse dans les outils de travail ; en toile de fond, la pause d'un grand chantier lié à Anthropic ravive les doutes sur le financement de l'IA. Mise à jour du soir : Black Forest Labs rachète une start-up de robotique, Google ouvre Gemini aux outils de programmation tiers, et OpenAI s'associe à la mode et à une association de personnes malvoyantes.",
   "stories": [
