@@ -1,0 +1,469 @@
+{
+  "date": "2026-12-13",
+  "intro": "Ce dimanche : OpenAI lance GPT-6.3 Astra, le Maryland déclare l'état d'urgence après des cyberattaques liées à l'IA, et Washington comme Sacramento avancent sur l'encadrement des modèles les plus puissants.",
+  "stories": [
+    {
+      "category": "Produits",
+      "title": "OpenAI lance GPT-6.3 Astra : un modèle qui comprend le son et la vidéo et peut travailler 24 heures d'affilée",
+      "summary": "OpenAI a lancé vendredi GPT-6.3 Astra, son nouveau modèle phare, disponible dans ChatGPT et Codex pour les abonnés payants. Pour la première fois, il traite directement l'audio et la vidéo, et un « mode persistant » lui permet de travailler jusqu'à 24 heures sur une seule demande. Les tarifs de l'API restent inchangés.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "OpenAI classe ce modèle au niveau « critique » pour les risques en cybersécurité : ses capacités sont jugées assez fortes pour exiger des restrictions plus strictes.",
+      "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "lang": "EN"
+        },
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+          "lang": "EN"
+        },
+        {
+          "label": "VentureBeat",
+          "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Sécurité & éthique",
+      "title": "Le Maryland déclare l'état d'urgence après des cyberattaques contre ses services publics, que les autorités attribuent en partie à des outils d'IA",
+      "summary": "Le gouverneur Wes Moore a signé vendredi un décret d'état d'urgence, une première aux États-Unis pour ce type d'attaques. Le portail d'assurance chômage de l'État, hors service depuis mardi, ne peut plus enregistrer de nouvelles demandes. Plus d'une douzaine d'États seraient touchés ; le ministère du Travail mène une enquête criminelle fédérale.",
+      "whyLabel": "À savoir",
+      "why": "Selon le gouverneur, environ 90 % des bénéficiaires avaient déjà validé leur dossier de la semaine, et leurs paiements devraient arriver à temps.",
+      "image": "https://opb-opb-prod.cdn.arcpublishing.com/resizer/v2/UHYJSTWWCRDWPKBVZ5K35QQ4ZQ.jpg?auth=5b52bd28830a6be071c6b29a601fb039513882372d14d3c3b31d8b86ef28b3f1&width=1200&height=675&smart=true",
+      "links": [
+        {
+          "label": "OPB (AP)",
+          "url": "https://www.opb.org/article/2026/12/11/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/",
+          "lang": "EN"
+        },
+        {
+          "label": "Fox 5 DC",
+          "url": "https://www.fox5dc.com/news/maryland-declares-state-of-emergency-over-cyberattacks-unemployment-portal",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Politique & régulation",
+      "title": "Cyberattaques : le Premier ministre australien va rencontrer les patrons d'OpenAI, d'Anthropic et de Google",
+      "summary": "Anthony Albanese a déclaré vendredi que le développement rapide de l'IA était un facteur majeur de la hausse des cyberincidents dans le monde, sans en être la cause de chacun. Il doit se rendre aux États-Unis ce week-end pour y voir Sam Altman, Dario Amodei et Sundar Pichai. Il a aussi redit son intention de légiférer sur des normes nationales d'IA début 2027.",
+      "whyLabel": "En bref",
+      "why": "Les gouvernements commencent à convoquer directement les dirigeants de l'IA face aux attaques informatiques.",
+      "image": "https://www.businessnews.com.au/sites/default/files/2026-12/20261211173482852634-original%20%281%29.jpg",
+      "links": [
+        {
+          "label": "Business News",
+          "url": "https://businessnews.com.au/article/Albanese-to-confront-AI-bosses-over-cyber-surge-as-businesses-push-for-frontier-model",
+          "lang": "EN"
+        },
+        {
+          "label": "Forbes Australia",
+          "url": "https://www.forbes.com.au/news/innovation/albanese-cyberattacks-openai-anthropic-google-ceos/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Politique & régulation",
+      "title": "Washington discuterait d'un contrôle fédéral renforcé de l'IA de pointe, mais l'habilitation de sécurité des chercheurs pose problème",
+      "summary": "Selon Axios, des responsables de la sécurité nationale et de grandes entreprises d'IA discutent en privé d'une forme de « nationalisation douce » : agents fédéraux dans les entreprises, voire autorisation avant le déploiement des modèles les plus puissants. Obstacle : beaucoup de chercheurs auraient du mal à obtenir les habilitations de sécurité, et les non-Américains n'y ont pas droit.",
+      "whyLabel": "Le contexte",
+      "why": "Rien n'est décidé : tout repose sur des sources anonymes citées par Axios, et aucune politique officielle n'a été annoncée.",
+      "image": "https://www.unite.ai/wp-content/uploads/2026/12/us-officials-discuss-ai-soft-nationalization-amid-clearance-hurdles.webp",
+      "links": [
+        {
+          "label": "Axios",
+          "url": "https://axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
+          "lang": "EN"
+        },
+        {
+          "label": "Unite.AI",
+          "url": "https://www.unite.ai/us-officials-discuss-ai-soft-nationalization-amid-clearance-hurdles/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Politique & régulation",
+      "title": "Californie : Newsom ordonne à ses agences de préparer des procédures d'arrêt d'urgence pour les IA dangereuses",
+      "summary": "Le gouverneur Gavin Newsom a signé l'ordre exécutif N-16-26, qui charge des agences de l'État de préparer des procédures d'arrêt d'urgence pour les systèmes d'IA et de renforcer la sécurité des systèmes chiffrés face aux menaces liées à l'IA. Le texte s'appuie sur les recommandations d'experts publiées en novembre.",
+      "whyLabel": "À savoir",
+      "why": "Selon Crypto Briefing, l'ordre vise les agences publiques, pas les entreprises privées ; un vrai pouvoir d'arrêt exigerait une loi encore en discussion.",
+      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/11125131/library-newsom-signs-executive-order-advancing-emergency-shutoff.jpg",
+      "links": [
+        {
+          "label": "Texte officiel (gov.ca.gov)",
+          "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+          "lang": "EN"
+        },
+        {
+          "label": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/newsom-executive-order-ai-emergency-shutoffs/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Société",
+      "title": "Un cofondateur d'Anthropic offre des actions à près de 20 millions d'enfants américains",
+      "summary": "Tom Brown et son épouse ont annoncé vendredi qu'ils offriraient des actions Anthropic personnelles aux enfants nés de 2022 à 2026 qui ont un « compte Trump » (compte d'épargne ouvert par l'État). Cela représente environ une action par enfant, soit autour de 2,4 milliards de dollars selon les estimations.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "Ces actions ne pourront pas être vendues avant cinq ans ou la fin de l'année des 17 ans de l'enfant, selon les règles du Trésor rapportées par CNBC.",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2297779411-e1797009642230.jpg?resize=1200,600",
+      "links": [
+        {
+          "label": "Fortune",
+          "url": "https://fortune.com/2026/12/11/dad-little-money-savings-anthropic-cofounder-tom-brown-stock-20-million-kids/",
+          "lang": "EN"
+        },
+        {
+          "label": "SF Standard",
+          "url": "https://sfstandard.com/2026/12/11/tom-brown-anthropic-shares-donate-kids-trump-accounts/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Politique & régulation",
+      "title": "33 organisations demandent au Congrès d'adopter la loi SAFE AI, qui encadrerait les développeurs d'IA de pointe",
+      "summary": "Une coalition de 33 groupes, dont Americans for Responsible Innovation, Encode, Common Sense Media et Public Citizen, soutient ce texte bipartisan dans une lettre adressée aux dirigeants du Congrès. Elle juge l'autorégulation des entreprises peu fiable. Le député Don Beyer indique que la commission de l'Énergie et du Commerce se penchera sur l'IA fin janvier ou début février.",
+      "whyLabel": "Le contexte",
+      "why": "Le texte fixerait des règles fédérales pour les développeurs d'IA de pointe ; il n'est pas encore voté.",
+      "image": "",
+      "links": [
+        {
+          "label": "Axios",
+          "url": "https://axios.com/2026/12/11/exclusive-support-mounts-for-safe-ai-act",
+          "lang": "EN"
+        },
+        {
+          "label": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/advocacy-groups-back-safe-ai-act/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Science",
+      "title": "OpenAI publie des manuscrits qui prétendent prouver des problèmes de maths ouverts, sans vérification indépendante",
+      "summary": "OpenAI a ajouté 12 manuscrits, écrits par un modèle interne, à son dépôt public, dont des preuves revendiquées de l'hypothèse de Riemann étendue et de la conjecture abc. L'entreprise parle de « données de recherche brutes ». Deux mathématiciens du MIT ont confirmé qu'une preuve passe la vérification informatique, mais celle-ci contrôle l'énoncé d'OpenAI, pas forcément le problème tel que l'entendent les mathématiciens.",
+      "whyLabel": "À savoir",
+      "why": "Aucune relecture par des pairs pour l'instant, et aucune vérification indépendante de la preuve de la conjecture abc n'a été trouvée.",
+      "image": "",
+      "links": [
+        {
+          "label": "OpenAI (GitHub)",
+          "url": "https://github.com/openai/math/blob/main/history.md",
+          "lang": "EN"
+        },
+        {
+          "label": "Vérification MIT",
+          "url": "https://math.mit.edu/~drew/erh/",
+          "lang": "EN"
+        },
+        {
+          "label": "The Independent AI",
+          "url": "https://theindependentai.com/news/2026-12-13",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Société",
+      "title": "SpaceX construit un mur de 19 mètres contre le bruit de la centrale qui alimente ses centres de données d'IA",
+      "summary": "Autour de la centrale à gaz de Southaven (Mississippi), qui alimente les centres de données Colossus, le mur de 64 pieds (environ 19 mètres) doit limiter le bruit. Des riverains ont déposé une action collective en juin, et un autre recours a suivi en septembre ; l'entreprise affirme que ses installations ne constituent pas une nuisance publique.",
+      "whyLabel": "Le contexte",
+      "why": "Les plaintes sont des allégations, pas des jugements ; les habitants estiment que les mesures déjà prises ont peu aidé.",
+      "image": "https://cdn.credaily.com/uploads/2026/12/WordPress-Article-Images-2026-12-11T114834.823.webp",
+      "links": [
+        {
+          "label": "CRE Daily",
+          "url": "https://www.credaily.com/briefs/musks-64-foot-wall-targets-mississippi-data-center-noise/",
+          "lang": "EN"
+        },
+        {
+          "label": "Bloomberg Law",
+          "url": "https://news.bgov.com/esg/data-center-neighbors-take-their-noise-complaints-to-court",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Produits",
+      "title": "GPT-6.3 Astra : un premier week-end à la deuxième place du classement des agents d'IA, et déjà chez Perplexity",
+      "summary": "Selon l'Agent Arena, GPT-6.3 Astra se classe deuxième sur 76 modèles, derrière Claude Fable 5.2. Perplexity l'a ajouté pour ses abonnés Max et Enterprise Max. Ces chiffres viennent de l'Arena et des entreprises elles-mêmes ; un responsable d'OpenAI a fait état d'une adoption record et de ralentissements temporaires, depuis rétablis.",
+      "whyLabel": "En bref",
+      "why": "Les classements des laboratoires sont à prendre avec prudence tant qu'ils ne sont pas confirmés indépendamment.",
+      "image": "",
+      "links": [
+        {
+          "label": "Arena",
+          "url": "https://arena.ai/leaderboard/agent/models/gpt-6.3-astra-max-uaqj",
+          "lang": "EN"
+        },
+        {
+          "label": "The Independent AI",
+          "url": "https://theindependentai.com/news/2026-12-13",
+          "lang": "EN"
+        }
+      ]
+    }
+  ],
+  "quick": [
+    {
+      "text": "LG présentera au CES 2027 en janvier un écran 3D de 8 pouces destiné aux visages de robots humanoïdes, déjà distingué par les CES Innovation Awards.",
+      "url": "https://www.ces.tech/ces-innovation-awards/2027/8-inch-light-field-display-humanoid-face/",
+      "lang": "EN"
+    }
+  ],
+  "markets": {
+    "intro": "Les marchés sont fermés ce dimanche : vendredi, le Nasdaq Composite a gagné 1,09 % et le S&P 500 0,28 %, mais la semaine reste difficile sur fond de craintes liées au financement de l'IA. Tous les regards se tournent vers Oracle lundi, Micron jeudi et les banques centrales.",
+    "indices": [
+      {
+        "name": "Nasdaq Composite",
+        "region": "US",
+        "value": 23587.96,
+        "changePct": 1.09,
+        "session": "2026-12-11"
+      },
+      {
+        "name": "Nasdaq 100",
+        "region": "US",
+        "value": 26312.85,
+        "changePct": 1.28,
+        "session": "2026-12-11"
+      },
+      {
+        "name": "S&P 500",
+        "region": "US",
+        "value": 7066.17,
+        "changePct": 0.28,
+        "session": "2026-12-11"
+      },
+      {
+        "name": "Dow Jones",
+        "region": "US",
+        "value": 48993.88,
+        "changePct": -0.31,
+        "session": "2026-12-11"
+      },
+      {
+        "name": "VIX (peur)",
+        "region": "US",
+        "value": 23.25,
+        "changePct": -11.36,
+        "session": "2026-12-11"
+      },
+      {
+        "name": "CAC 40",
+        "region": "Europe",
+        "value": 8230.29,
+        "changePct": -0.37,
+        "session": "2026-12-11"
+      },
+      {
+        "name": "DAX",
+        "region": "Europe",
+        "value": 25315.6,
+        "changePct": -1.13,
+        "session": "2026-12-11"
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "region": "Europe",
+        "value": 6075.43,
+        "changePct": -0.74,
+        "session": "2026-12-11"
+      },
+      {
+        "name": "Nikkei 225",
+        "region": "Asie",
+        "value": 57564.61,
+        "changePct": -3.76,
+        "session": "2026-12-11"
+      },
+      {
+        "name": "Hang Seng",
+        "region": "Asie",
+        "value": 22227.41,
+        "changePct": -0.88,
+        "session": "2026-12-11"
+      }
+    ],
+    "stocks": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "value": 127.53,
+        "changePct": 1.56,
+        "session": "2026-12-11"
+      },
+      {
+        "ticker": "AAPL",
+        "name": "Apple",
+        "value": 338.65,
+        "changePct": -0.81,
+        "session": "2026-12-11"
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "value": 439.91,
+        "changePct": -0.38,
+        "session": "2026-12-11"
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "value": 268.85,
+        "changePct": -1.15,
+        "session": "2026-12-11"
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "value": 252.39,
+        "changePct": 1.0,
+        "session": "2026-12-11"
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "value": 687.34,
+        "changePct": 5.85,
+        "session": "2026-12-11"
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla",
+        "value": 349.17,
+        "changePct": 0.37,
+        "session": "2026-12-11"
+      }
+    ],
+    "stories": [
+      {
+        "category": "Nasdaq",
+        "title": "Semaine à venir : Oracle lundi, Micron jeudi, avec l'IA au centre des inquiétudes",
+        "summary": "Wall Street aborde la semaine après une chute de deux mois depuis les records : jeudi, le S&P 500 finissait près de 10 % sous son sommet du 6 octobre. Oracle publie ses résultats lundi : les investisseurs scruteront la croissance de son cloud et le financement de ses centres de données. Micron suit jeudi.",
+        "whyLabel": "Pourquoi c'est important",
+        "why": "Ces deux publications diront si les craintes sur le financement de l'IA se calment ou s'aggravent.",
+        "image": "",
+        "links": [
+          {
+            "label": "Reuters (Devdiscourse)",
+            "url": "https://www.devdiscourse.com/article/international/4019979-wall-st-week-ahead-investors-seek-balm-in-tech-earnings-after-rocky-week",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Tech US",
+        "title": "Anthropic entrera au Nasdaq 100 le 21 décembre",
+        "summary": "Nasdaq a confirmé qu'Anthropic (code ANT, cotée depuis le 19 novembre) rejoindra l'indice avant l'ouverture du 21 décembre, via sa règle d'entrée accélérée. JPMorgan estime à environ 12,7 milliards de dollars les achats mécaniques des fonds qui répliquent l'indice.",
+        "whyLabel": "À savoir",
+        "why": "Cette estimation est celle d'une banque, pas un chiffre officiel.",
+        "image": "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-to-join-nasdaq-100-through-fast-entry-process.jpg",
+        "links": [
+          {
+            "label": "Unite.AI",
+            "url": "https://www.unite.ai/anthropic-set-for-december-nasdaq-100-debut-under-accelerated-rules/",
+            "lang": "EN"
+          },
+          {
+            "label": "AI Weekly",
+            "url": "https://aiweekly.co/alerts/anthropic-joins-nasdaq-100-dec-21-127b-passive-bid-seen",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Macro / Fed",
+        "title": "La Fed a relevé ses taux et laisse entrevoir d'autres hausses en 2027",
+        "summary": "La banque centrale américaine a relevé ses taux comme prévu cette semaine mais a signalé de nouvelles hausses possibles l'an prochain, ce qui a inquiété les investisseurs. Mercredi, les ventes au détail seront scrutées : des chiffres solides pourraient ramener l'attention sur la santé de l'économie.",
+        "whyLabel": "Le contexte",
+        "why": "Des taux plus élevés pèsent souvent sur les valeurs technologiques, qui dépendent de financements coûteux.",
+        "image": "",
+        "links": [
+          {
+            "label": "Reuters (Devdiscourse)",
+            "url": "https://www.devdiscourse.com/article/international/4019979-wall-st-week-ahead-investors-seek-balm-in-tech-earnings-after-rocky-week",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Tech US",
+        "title": "Nvidia : le ministre du Commerce devant le Sénat jeudi sur les exportations de puces",
+        "summary": "Howard Lutnick témoigne jeudi 17 décembre devant la commission bancaire du Sénat sur les contrôles à l'exportation. Jensen Huang avait été entendu par la même commission deux semaines plus tôt, au sujet d'une controverse liée à une femme que les autorités américaines accusent de liens avec le renseignement chinois.",
+        "whyLabel": "En bref",
+        "why": "Le sort des ventes de puces d'IA à la Chine reste un point sensible pour Nvidia.",
+        "image": "",
+        "links": [
+          {
+            "label": "Reuters (Devdiscourse)",
+            "url": "https://www.devdiscourse.com/article/international/4019979-wall-st-week-ahead-investors-seek-balm-in-tech-earnings-after-rocky-week",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Europe",
+        "title": "Europe : une hausse des taux de la BCE et de la Banque d'Angleterre attendue cette semaine",
+        "summary": "Selon l'aperçu de Saxo Bank pour la semaine du 14 au 18 décembre, la BCE devrait relever ses taux, peut-être pour la dernière fois de ce cycle. Du côté de la Banque d'Angleterre, une hausse en décembre est « en jeu » d'après sa sous-gouverneure Sarah Breeden.",
+        "whyLabel": "À savoir",
+        "why": "Ce sont des attentes avant les réunions : les décisions réelles peuvent différer.",
+        "image": "https://www.home.saxo/-/media/digital-engagement/london_j5/week_ahead_l.png",
+        "links": [
+          {
+            "label": "Saxo Bank",
+            "url": "https://www.home.saxo/en-gb/content/articles/equities/uk-week-ahead-14-18-dec-11122026",
+            "lang": "EN"
+          }
+        ],
+        "region": "Europe"
+      },
+      {
+        "category": "Asie",
+        "title": "Asie : la Banque du Japon attendue en hausse de taux le 18 décembre",
+        "summary": "La Banque du Japon se réunit le 18 décembre ; un relèvement de taux est largement attendu. Au Japon, les prix de gros ont progressé de 7,7 % sur un an, au-delà des prévisions. En Corée du Sud, le Kospi avait rebondi d'environ 2 % mercredi après la Fed, après une forte chute des valeurs de puces en novembre.",
+        "whyLabel": "Le contexte",
+        "why": "Un yen plus fort ou des taux japonais plus élevés peuvent aussi peser sur les marchés mondiaux.",
+        "image": "https://investinglive.com/cms/media/Processed/Categories/featured/asia-wrap-10-december-2026-fed-hawkish-kospi-ai-funding-headline-featured-1796876988.jpg?width=960&format=webp",
+        "links": [
+          {
+            "label": "investingLive",
+            "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-ai-funding-strains-build/",
+            "lang": "EN"
+          },
+          {
+            "label": "GO Markets",
+            "url": "https://gomarkets.com/en-eu/articles/december-2026-apac-market-calendar-key-rba-boj-china-and-fed-dates-to-watch",
+            "lang": "EN"
+          }
+        ],
+        "region": "Asie"
+      }
+    ],
+    "quick": [
+      {
+        "text": "Cette semaine aussi : ventes au détail américaines mercredi, résultats de Nike, General Mills et Lennar.",
+        "url": "https://www.devdiscourse.com/article/international/4019979-wall-st-week-ahead-investors-seek-balm-in-tech-earnings-after-rocky-week",
+        "lang": "EN"
+      },
+      {
+        "text": "Les marchés sont fermés ce week-end : les chiffres affichés sont ceux de la clôture de vendredi 11 décembre.",
+        "url": "https://www.devdiscourse.com/article/international/4019979-wall-st-week-ahead-investors-seek-balm-in-tech-earnings-after-rocky-week",
+        "lang": "EN"
+      }
+    ]
+  }
+}
