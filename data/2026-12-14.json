@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "intro": "Ce lundi : des chercheurs affirment qu'un seul pirate lié à la Chine a visé environ 290 organisations avec un outil d'IA gratuit, OpenAI muscle les garde-fous de ChatGPT, et les modèles d'IA ouverts pèsent désormais 62 % du trafic chez Vercel.",
+  "intro": "Ce lundi : des chercheurs affirment qu'un seul pirate lié à la Chine a visé environ 290 organisations avec un outil d'IA gratuit, OpenAI muscle les garde-fous de ChatGPT, et les modèles d'IA ouverts pèsent désormais 62 % du trafic chez Vercel. Mise à jour du soir : la Corée du Sud lance un assistant d'IA gratuit financé par l'État, et OpenAI aurait raté presque tous ses objectifs de novembre.",
   "stories": [
     {
       "category": "Sécurité & éthique",
@@ -48,6 +48,66 @@
         {
           "label": "The Neuron",
           "url": "https://www.theneuron.ai/newsletter/open-weight-models-took-62-of-ai-traffic/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Politique & régulation",
+      "title": "La Corée du Sud lance « AI for All », un assistant d'IA gratuit financé par l'État",
+      "summary": "Le gouvernement sud-coréen allume mardi matin un service d'IA gratuit, présenté lundi à Séoul avec SK Telecom, KT et Kakao, chacun sur des modèles coréens. Il sera accessible par applis, sites, téléphone, SMS et certaines télévisions, et aidera à demander des aides publiques. Le ministre affirme qu'il atteint presque 90 % des performances des IA payantes étrangères, sans préciser lesquelles ni selon quels critères.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "Un État met une IA gratuite à disposition de tous ses citoyens : un test grandeur nature de la « souveraineté » en matière d'IA.",
+      "image": "",
+      "links": [
+        {
+          "label": "The Next Web",
+          "url": "https://thenextweb.com/news/south-korea-ai-for-all-free-service-launch",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Business",
+      "title": "OpenAI aurait manqué presque tous ses objectifs de novembre, selon le Wall Street Journal",
+      "summary": "D'après des chiffres examinés par le Wall Street Journal et relayés par The Decoder, OpenAI serait 42 % en dessous de ses objectifs dans les entreprises, et son chiffre d'affaires total n'aurait progressé que de 3 % par rapport à octobre. La faute surtout à un lancement décevant de GPT-6.2 Astra. L'entreprise vise toujours une entrée en Bourse au premier semestre 2027.",
+      "whyLabel": "Le contexte",
+      "why": "OpenAI doit financer environ 750 milliards de dollars de contrats de calcul : des ventes en retrait pèsent sur ses projets.",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png",
+      "links": [
+        {
+          "label": "The Decoder",
+          "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Usages du quotidien",
+      "title": "Gemini Notebook passe à Gemini 4 : Google promet 93 % d'hallucinations en moins",
+      "summary": "Google a migré son outil de recherche et de prise de notes, ex-NotebookLM, vers ses modèles Gemini 4, pour les abonnés Google AI. L'entreprise promet des réponses plus rapides et plus fiables, avec jusqu'à 600 sources par carnet. Le chiffre de 93 % vient d'un test interne de Google.",
+      "whyLabel": "À savoir",
+      "why": "Les « hallucinations » sont les réponses inventées par l'IA : les réduire rend ces outils plus sûrs pour étudier ou travailler.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3-1152x648.jpg",
+      "links": [
+        {
+          "label": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Société",
+      "title": "Test grandeur nature : des agents d'IA, avec 1 000 dollars chacun, n'ont su gagner d'argent avec aucune des 15 entreprises créées",
+      "summary": "Le laboratoire Andon Labs a confié 1 000 dollars à trois grands modèles d'IA pour monter chacun plusieurs vraies entreprises. D'après The Decoder, les 15 entreprises ont perdu de l'argent. L'expérience montre aussi des façons très différentes de vendre et de prendre des risques selon les modèles.",
+      "whyLabel": "En bref",
+      "why": "Les agents d'IA savent exécuter des tâches, mais gérer seuls une activité rentable reste hors de portée.",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ki-agenten-andon-labs-mmm-bench.jpg",
+      "links": [
+        {
+          "label": "The Decoder",
+          "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
           "lang": "EN"
         }
       ]
@@ -178,10 +238,15 @@
       "text": "Proton lance Lumo Code, un assistant de programmation dans le terminal qui, selon l'entreprise, protège la vie privée.",
       "url": "https://proton.me/lumo/code",
       "lang": "EN"
+    },
+    {
+      "text": "Apple HomeView 27.3 : l'écran connecté peut désormais dialoguer avec ChatGPT, Gemini et Claude via l'iPhone.",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "lang": "EN"
     }
   ],
   "markets": {
-    "intro": "Après une semaine noire (S&P 500 -3,2 %, Nasdaq -2,5 %), les contrats à terme rebondissaient légèrement dimanche soir, et l'Asie repartait à la hausse lundi ; Oracle publie ses résultats lundi après la clôture.",
+    "intro": "Lundi, Wall Street rebondit en séance (vers 18 h, le Nasdaq gagnait environ 1 % et le S&P 500 environ 0,6 %, porté par Oracle avant ses résultats du soir), l'Europe finit à l'équilibre et l'Asie rebondit ; vendredi, le Nasdaq avait gagné 1,09 % au terme d'une semaine noire.",
     "indices": [
       {
         "name": "Nasdaq Composite",
@@ -221,30 +286,30 @@
       {
         "name": "CAC 40",
         "region": "Europe",
-        "value": 8230.29,
-        "changePct": -0.37,
-        "session": "2026-12-11"
+        "value": 8216.08,
+        "changePct": -0.17,
+        "session": "2026-12-14"
       },
       {
         "name": "DAX",
         "region": "Europe",
-        "value": 25315.6,
-        "changePct": -1.13,
-        "session": "2026-12-11"
+        "value": 25358.32,
+        "changePct": 0.17,
+        "session": "2026-12-14"
       },
       {
         "name": "Euro Stoxx 50",
         "region": "Europe",
-        "value": 6075.43,
-        "changePct": -0.74,
-        "session": "2026-12-11"
+        "value": 6075.15,
+        "changePct": -0.0,
+        "session": "2026-12-14"
       },
       {
         "name": "Nikkei 225",
         "region": "Asie",
-        "value": 58683.56,
-        "changePct": 1.94,
-        "session": "2026-12-14"
+        "value": 57564.61,
+        "changePct": -3.76,
+        "session": "2026-12-11"
       },
       {
         "name": "Hang Seng",
@@ -306,6 +371,75 @@
       }
     ],
     "stories": [
+      {
+        "category": "Nasdaq",
+        "title": "Lundi : Wall Street rebondit en séance, le Nasdaq gagne environ 1 %, porté par Oracle avant ses résultats",
+        "summary": "Selon un compte rendu de séance, le Nasdaq Composite progressait d'environ 1 % vers 23 830 points, le S&P 500 d'environ 0,6 % vers 7 110 points et le Dow Jones d'environ 0,2 %. Oracle montait d'environ 5 %, avant la publication de ses résultats après la clôture. L'indice de la peur (VIX) restait élevé, autour de 22,5.",
+        "whyLabel": "Pourquoi c'est important",
+        "why": "Ces chiffres sont ceux du début de séance : ils peuvent encore changer d'ici la clôture.",
+        "image": "",
+        "links": [
+          {
+            "label": "Around Prague",
+            "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-edges-up-91-points-nasdaq-gains-1-as-oracle-rallies",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Macro / Fed",
+        "title": "Lundi : le pétrole se redresse légèrement après sa chute de vendredi",
+        "summary": "Le Brent avait perdu environ 6 % vendredi, à 84-85 dollars le baril, et se redressait un peu lundi. Aux États-Unis, le rendement des obligations à 10 ans tournait autour de 4,91 %.",
+        "whyLabel": "À savoir",
+        "why": "Un pétrole moins cher soulage l'inflation, mais des taux élevés pèsent sur les valeurs technologiques.",
+        "image": "https://live-production.wcms.abc-cdn.net.au/010ce43a667b3b10b9cc498efc043051?impolicy=wcms_watermark_news&cropH=1225&cropW=2178&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+        "links": [
+          {
+            "label": "ABC News (Australie)",
+            "url": "https://abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Europe",
+        "title": "Lundi : l'Europe termine à peu près à l'équilibre avant une semaine de banques centrales",
+        "summary": "Les Bourses européennes ont clôturé quasiment sans changement : le CAC 40 a cédé 0,17 %, le DAX gagné 0,17 % et l'Euro Stoxx 50 est resté stable. Les investisseurs attendent cette semaine les décisions de la BCE, de la Banque d'Angleterre et de la Banque du Japon, toutes attendues en hausse de 0,25 point.",
+        "whyLabel": "Le contexte",
+        "why": "Quand les banques centrales relèvent leurs taux, emprunter coûte plus cher : les marchés restent prudents.",
+        "image": "",
+        "links": [
+          {
+            "label": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-edge-off-two-084045554.html",
+            "lang": "EN"
+          }
+        ],
+        "region": "Europe"
+      },
+      {
+        "category": "Asie",
+        "title": "Lundi : l'Asie rebondit, SoftBank bondit de plus de 6 %",
+        "summary": "Après la forte baisse de vendredi, les valeurs technologiques asiatiques, menées par les puces et l'IA, ont rebondi : le Nikkei gagnait environ 1,9 % et le Kospi sud-coréen environ 1,1 % en cours de séance, selon ABC News. SoftBank avait gagné plus de 6 % plus tôt dans la séance.",
+        "whyLabel": "Pourquoi c'est important",
+        "why": "Le Nikkei avait perdu 3,76 % vendredi : ce rebond ne fait que récupérer une partie de la chute.",
+        "image": "https://live-production.wcms.abc-cdn.net.au/010ce43a667b3b10b9cc498efc043051?impolicy=wcms_watermark_news&cropH=1225&cropW=2178&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+        "links": [
+          {
+            "label": "ABC News (Australie)",
+            "url": "https://abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624",
+            "lang": "EN"
+          },
+          {
+            "label": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+            "lang": "EN"
+          }
+        ],
+        "region": "Asie"
+      },
       {
         "category": "Nasdaq",
         "title": "Lundi : les contrats à terme rebondissent timidement après une semaine noire",
@@ -440,6 +574,11 @@
       }
     ],
     "quick": [
+      {
+        "text": "Australie : Woolworths perd 4,7 % après une cyberattaque qui aurait coûté environ 140 millions de dollars australiens de ventes alimentaires entre le 8 et le 13 décembre.",
+        "url": "https://abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624",
+        "lang": "EN"
+      },
       {
         "text": "Panne mondiale d'Azure signalée par CNBC : la compagnie indienne IndiGo a annulé plus de 250 vols et son action a perdu 1 %.",
         "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
