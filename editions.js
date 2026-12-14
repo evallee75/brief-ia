@@ -1,5 +1,460 @@
 window.EDITIONS = [
  {
+  "date": "2026-12-14",
+  "intro": "Ce lundi : des chercheurs affirment qu'un seul pirate lié à la Chine a visé environ 290 organisations avec un outil d'IA gratuit, OpenAI muscle les garde-fous de ChatGPT, et les modèles d'IA ouverts pèsent désormais 62 % du trafic chez Vercel.",
+  "stories": [
+   {
+    "category": "Sécurité & éthique",
+    "title": "Un pirate présumé lié à la Chine a visé environ 290 organisations avec un outil d'IA gratuit, selon CrowdStrike",
+    "summary": "La société de cybersécurité CrowdStrike affirme qu'un groupe qu'elle relie au gouvernement chinois, « Vapor Panda », a utilisé depuis octobre un logiciel d'IA gratuit nommé Artex pour attaquer environ 290 organisations dans près de 60 pays : administrations, centres de recherche, aérospatiale, défense, énergie. Un seul opérateur aurait donné environ 200 consignes courtes, les agents d'IA faisant le reste.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "La facture de calcul n'aurait pas dépassé 3 000 dollars : l'IA met des attaques à grande échelle à la portée de très peu de personnes.",
+    "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Hacker-decrypt-style-02-gID_7.png",
+    "links": [
+     {
+      "label": "Decrypt",
+      "url": "https://decrypt.co/384992/free-ai-tool",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Sécurité & éthique",
+    "title": "ChatGPT pourra mettre fin à une conversation ou suspendre un compte 24 heures en cas d'intérêt persistant pour la violence",
+    "summary": "OpenAI, avec l'organisation de prévention Moonshot, ajoute des avertissements dans la conversation, la possibilité de clore l'échange en orientant vers une aide, et des suspensions temporaires de 24 heures. Parler de violence ne suffit pas : seuls les cas persistants sont visés. Les parents de comptes d'ados liés peuvent être prévenus.",
+    "whyLabel": "À savoir",
+    "why": "Selon OpenAI, les comptes dotés de ces protections ont envoyé environ 43 % de messages à risque en moins ; ce chiffre vient de l'entreprise elle-même.",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill",
+    "links": [
+     {
+      "label": "OpenAI",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business & marché",
+    "title": "Les modèles d'IA ouverts représentent désormais 62 % du trafic IA chez Vercel, contre 7 % il y a un an",
+    "summary": "Dans son bilan annuel, la plateforme Vercel observe que la part des modèles à poids ouverts (que chacun peut télécharger et héberger) est passée de 7 % à 62 % des « tokens » traités sur sa passerelle entre décembre 2025 et novembre 2026. Ils coûtent en moyenne environ trois fois moins cher par token que les modèles fermés, mais ne représentent que 31 % des dépenses.",
+    "whyLabel": "Le contexte",
+    "why": "Ce sont les données d'une seule plateforme, pas du marché entier. Anthropic reste en tête des dépenses, mais sa part est passée de 69 % à 40 %.",
+    "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/37v2WyEPDVwrflQg9H5WnR/7458491edaaf5877f1f2fe08a1759e55/dec-og-blog-streamgraph_2x.png",
+    "links": [
+     {
+      "label": "Vercel",
+      "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+      "lang": "EN"
+     },
+     {
+      "label": "The Neuron",
+      "url": "https://www.theneuron.ai/newsletter/open-weight-models-took-62-of-ai-traffic/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Sécurité & éthique",
+    "title": "Un modèle chinois ouvert égale Claude Mythos 5 dans des tests de piratage informatique, selon l'institut britannique de sécurité de l'IA",
+    "summary": "L'AI Security Institute britannique a testé Kimi K3.1 Pro, de Moonshot AI, sur trois parcours d'attaque simulés. Il réussit à peu près aussi bien que Claude Mythos 5 d'Anthropic : l'institut parle du « premier modèle ouvert » à ce niveau. Il n'a refusé aucune tâche et n'a pas eu besoin d'être détourné.",
+    "whyLabel": "À savoir",
+    "why": "Les tests n'ont pas de défenseurs actifs et portent sur 10 à 12 essais seulement : de petites différences entre modèles ne sont pas exclues.",
+    "image": "",
+    "links": [
+     {
+      "label": "AISI",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "Google Search Live affiche désormais des réponses à l'écran pendant que vous parlez",
+    "summary": "Dans l'appli Google, la recherche vocale en direct peut maintenant montrer des étapes, des comparaisons ou une liste de magasins proches, avec des liens web, en plus de la voix. Le déploiement est mondial sur Android et iOS depuis le 10 décembre, grâce au nouveau modèle Gemini 4 Live.",
+    "whyLabel": "En bref",
+    "why": "Pour utiliser la fonction : touchez l'icône « Live », activez la vidéo et posez votre question.",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-1440x810.png",
+    "links": [
+     {
+      "label": "Google",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "Gemini dans Chrome : on peut créer ses propres « skills » en discutant avec l'IA",
+    "summary": "Google permet de fabriquer, en conversant avec Gemini, des séries d'instructions réutilisables pour les tâches répétitives sur le web (comparer des produits, résumer des recherches), d'y joindre ses fichiers, et laisse Gemini les appliquer seul quand c'est pertinent. Le déploiement concerne Chrome sur ordinateur.",
+    "whyLabel": "À savoir",
+    "why": "Les skills sont analysés par VirusTotal avant d'être enregistrés, et Gemini demande confirmation avant les actions sensibles, comme envoyer un e-mail.",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Skills_Blog_Thumbnail.width-1300.png",
+    "links": [
+     {
+      "label": "Google",
+      "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "Google embauche un ex-designer de l'appareil photo de l'iPhone pour rendre ses images d'IA plus « adultes »",
+    "summary": "Johnnie Manzari, ancien responsable du design de l'appli Appareil photo d'Apple et maintenant chez DeepMind, a repensé l'onglet Images de Gemini : on y choisit un style avant d'écrire sa demande. Selon Wired, il estime que les outils d'images doivent aller au-delà des seules instructions écrites.",
+    "whyLabel": "Le contexte",
+    "why": "L'enjeu : rendre la création d'images accessible à ceux qui ne savent pas rédiger de longues consignes.",
+    "image": "https://media.wired.com/photos/6b1a82e64e5b09ca347c4ca6/191:100/w_1280,c_limit/Styles_%20Bruna%20Bismara.jpg",
+    "links": [
+     {
+      "label": "Wired",
+      "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Santé",
+    "title": "Un capteur d'IA peut détecter qu'une personne prend un antidépresseur rien qu'en analysant sa respiration pendant le sommeil",
+    "summary": "Des chercheurs du laboratoire CSAIL du MIT ont conçu un modèle capable de repérer la prise d'antidépresseurs à partir d'une seule nuit de données respiratoires. L'idée est de surveiller à distance, sans rien porter, les oublis de traitement avant le retour des symptômes.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Les arrêts de traitement sont une cause fréquente de rechute ; il s'agit pour l'instant d'une recherche, pas d'un produit.",
+    "image": "https://news.mit.edu/sites/default/files/images/202612/MIT-CSAIL-sleep-01-press.jpg",
+    "links": [
+     {
+      "label": "MIT News",
+      "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Société",
+    "title": "Une police de caractères qui rend le texte illisible pour les robots d'IA, mais pas pour les humains",
+    "summary": "« Sans AI », conçue par Eino Korkala et Daniel Coull de Public Letters (Helsinki) et hébergée par l'université australienne RMIT, remplace chaque caractère par un code que seule la copie du document sait afficher. À l'écran le texte est normal ; copié ou aspiré par un robot, il devient du charabia. L'outil existe en extension Chrome gratuite.",
+    "whyLabel": "À savoir",
+    "why": "Elle ne bloque pas les captures d'écran lues par reconnaissance de texte, ni les copies déjà aspirées ; la page la dit encore expérimentale et incompatible avec les lecteurs d'écran.",
+    "image": "",
+    "links": [
+     {
+      "label": "RMIT",
+      "url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai",
+      "lang": "EN"
+     },
+     {
+      "label": "The Neuron",
+      "url": "https://www.theneuron.ai/newsletter/open-weight-models-took-62-of-ai-traffic/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "Cohere lance Transcribe 2, un outil de transcription vocale ouvert, avec une version qui tient sur un appareil",
+    "summary": "Cohere annonce la deuxième version de son modèle de reconnaissance vocale. Elle affirme avoir le plus faible taux d'erreur en anglais parmi les modèles ouverts à ce jour, ajoute un horodatage pour chaque mot et propose un petit modèle de 450 millions de paramètres.",
+    "whyLabel": "En bref",
+    "why": "Le classement est établi par Cohere elle-même (décembre 2026) : à prendre avec prudence.",
+    "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
+    "links": [
+     {
+      "label": "Cohere",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "lang": "EN"
+     }
+    ]
+   }
+  ],
+  "quick": [
+   {
+    "text": "Meta lance « Muse for Small Business » en Australie : son assistant se connecte aux outils des petits commerçants.",
+    "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
+    "lang": "EN"
+   },
+   {
+    "text": "Labcorp permet de relier ses résultats d'analyses à ChatGPT, Apple Santé et CommonHealth.",
+    "url": "https://www.labcorp.com/patients/tests/results/integrations",
+    "lang": "EN"
+   },
+   {
+    "text": "Proton lance Lumo Code, un assistant de programmation dans le terminal qui, selon l'entreprise, protège la vie privée.",
+    "url": "https://proton.me/lumo/code",
+    "lang": "EN"
+   }
+  ],
+  "markets": {
+   "intro": "Après une semaine noire (S&P 500 -3,2 %, Nasdaq -2,5 %), les contrats à terme rebondissaient légèrement dimanche soir, et l'Asie repartait à la hausse lundi ; Oracle publie ses résultats lundi après la clôture.",
+   "indices": [
+    {
+     "name": "Nasdaq Composite",
+     "region": "US",
+     "value": 23587.96,
+     "changePct": 1.09,
+     "session": "2026-12-11"
+    },
+    {
+     "name": "Nasdaq 100",
+     "region": "US",
+     "value": 26312.85,
+     "changePct": 1.28,
+     "session": "2026-12-11"
+    },
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": 7066.17,
+     "changePct": 0.28,
+     "session": "2026-12-11"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": 48993.88,
+     "changePct": -0.31,
+     "session": "2026-12-11"
+    },
+    {
+     "name": "VIX (peur)",
+     "region": "US",
+     "value": 23.25,
+     "changePct": -11.36,
+     "session": "2026-12-11"
+    },
+    {
+     "name": "CAC 40",
+     "region": "Europe",
+     "value": 8230.29,
+     "changePct": -0.37,
+     "session": "2026-12-11"
+    },
+    {
+     "name": "DAX",
+     "region": "Europe",
+     "value": 25315.6,
+     "changePct": -1.13,
+     "session": "2026-12-11"
+    },
+    {
+     "name": "Euro Stoxx 50",
+     "region": "Europe",
+     "value": 6075.43,
+     "changePct": -0.74,
+     "session": "2026-12-11"
+    },
+    {
+     "name": "Nikkei 225",
+     "region": "Asie",
+     "value": 58683.56,
+     "changePct": 1.94,
+     "session": "2026-12-14"
+    },
+    {
+     "name": "Hang Seng",
+     "region": "Asie",
+     "value": 22227.41,
+     "changePct": -0.88,
+     "session": "2026-12-11"
+    }
+   ],
+   "stocks": [
+    {
+     "ticker": "NVDA",
+     "name": "Nvidia",
+     "value": 127.53,
+     "changePct": 1.56,
+     "session": "2026-12-11"
+    },
+    {
+     "ticker": "AAPL",
+     "name": "Apple",
+     "value": 338.65,
+     "changePct": -0.81,
+     "session": "2026-12-11"
+    },
+    {
+     "ticker": "MSFT",
+     "name": "Microsoft",
+     "value": 439.91,
+     "changePct": -0.38,
+     "session": "2026-12-11"
+    },
+    {
+     "ticker": "GOOGL",
+     "name": "Alphabet",
+     "value": 268.85,
+     "changePct": -1.15,
+     "session": "2026-12-11"
+    },
+    {
+     "ticker": "AMZN",
+     "name": "Amazon",
+     "value": 252.39,
+     "changePct": 1.0,
+     "session": "2026-12-11"
+    },
+    {
+     "ticker": "META",
+     "name": "Meta",
+     "value": 687.34,
+     "changePct": 5.85,
+     "session": "2026-12-11"
+    },
+    {
+     "ticker": "TSLA",
+     "name": "Tesla",
+     "value": 349.17,
+     "changePct": 0.37,
+     "session": "2026-12-11"
+    }
+   ],
+   "stories": [
+    {
+     "category": "Nasdaq",
+     "title": "Lundi : les contrats à terme rebondissent timidement après une semaine noire",
+     "summary": "Dimanche soir, les contrats à terme sur le Dow Jones gagnaient environ 0,55 %, ceux du S&P 500 0,57 % et ceux du Nasdaq-100 0,39 %. Ce n'est qu'un petit rebond : la semaine dernière, le Dow a perdu 3,5 %, le S&P 500 3,2 % et le Nasdaq Composite 2,5 %.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Les contrats à terme ne sont qu'une indication avant l'ouverture : ils peuvent s'inverser à la séance.",
+     "image": "https://dr46azxe5rdcu.cloudfront.net/wp-content/uploads/2026/11/09120001/futures-market-852x485-1.webp",
+     "links": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+       "lang": "EN"
+      },
+      {
+       "label": "FX Leaders",
+       "url": "https://www.fxleaders.com/news/2026/12/13/nasdaq-and-dow-futures-attempt-rebound-as-oracle-and-micron-earnings-approach/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Oracle publie ses résultats lundi après la clôture : le test du financement de l'IA",
+     "summary": "Les investisseurs veulent voir si la croissance du cloud d'Oracle justifie ses énormes dépenses en centres de données. CNBC rappelle que l'arrêt d'un chantier lié à Anthropic par Nscale a ravivé les craintes sur le financement de l'IA. Micron suit jeudi.",
+     "whyLabel": "Le contexte",
+     "why": "Les attentes varient selon les sources (environ 21,3 milliards de dollars de chiffre d'affaires attendus) ; certains médias placent même la publication mardi.",
+     "image": "https://dr46azxe5rdcu.cloudfront.net/wp-content/uploads/2026/11/09120001/futures-market-852x485-1.webp",
+     "links": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+       "lang": "EN"
+      },
+      {
+       "label": "Seeking Alpha / TradingView",
+       "url": "https://www.tradingview.com/news/seekingalpha:0f27b9c6f094b:0-earnings-week-ahead-orcl-mu-bb-gis-nke-acn-ccl-and-more/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "La Fed a relevé ses taux et vise deux hausses de plus l'an prochain ; l'inflation reste le sujet",
+     "summary": "Selon CNBC, une inflation tenace et des responsables de la Fed qui prévoient deux nouvelles hausses de taux l'an prochain ont pesé sur les actions la semaine dernière. Cette semaine : prix à la production mardi, ventes au détail mercredi.",
+     "whyLabel": "À savoir",
+     "why": "Des taux plus élevés pèsent surtout sur les valeurs de croissance, comme celles de la tech.",
+     "image": "",
+     "links": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+       "lang": "EN"
+      },
+      {
+       "label": "FXEmpire",
+       "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-oracle-micron-earnings-and-retail-sales-test-stocks-1651899",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Nvidia a perdu plus de 8 % la semaine dernière ; Alphabet près de 6 %",
+     "summary": "CNBC chiffre les reculs hebdomadaires : Nvidia plus de 8 %, Alphabet 5,6 %. Jeudi, le ministre du Commerce Howard Lutnick est auditionné au Sénat sur les exportations de puces.",
+     "whyLabel": "En bref",
+     "why": "Aucune de ces données n'est un conseil d'investissement : ce sont des variations passées.",
+     "image": "",
+     "links": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+       "lang": "EN"
+      },
+      {
+       "label": "FXEmpire",
+       "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-oracle-micron-earnings-and-retail-sales-test-stocks-1651899",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Europe",
+     "title": "L'Europe aborde la semaine sans élan : les contrats à terme sont à peu près stables",
+     "summary": "Avant l'ouverture, ceux de l'Euro Stoxx 50 reculaient de 0,17 % et ceux du FTSE 100 de 0,14 %, tandis que le DAX était attendu en hausse de 0,13 % et le CAC 40 quasi stable, selon CNBC. Vendredi, le CAC 40 avait perdu 0,37 % et le DAX 1,13 %.",
+     "whyLabel": "En bref",
+     "why": "Les marchés européens suivent surtout l'évolution de la tech américaine et des taux.",
+     "image": "",
+     "links": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Europe"
+    },
+    {
+     "category": "Asie",
+     "title": "Tokyo et Séoul rebondissent portés par les puces : SoftBank bondit de plus de 6 %",
+     "summary": "La tech a mené les gains en Asie lundi : SoftBank +6,66 %, Lasertec +6,16 %, Advantest +4,02 %, SK Hynix environ +4 %. Le Nikkei 225 gagnait près de 2 % et le Kospi sud-coréen entre 1,3 et 2 % selon les points de la matinée.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Ce rebond fait suite à une chute des valeurs de puces vendredi en Asie.",
+     "image": "",
+     "links": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    },
+    {
+     "category": "Asie",
+     "title": "Japon : la confiance des grands industriels au plus haut depuis des décennies",
+     "summary": "L'indice Tankan des grands fabricants japonais atteint 27, un niveau décrit par CNBC comme un sommet de plusieurs décennies. Ailleurs, le Hang Seng de Hong Kong gagnait 0,2 % et le CSI 300 chinois 0,13 %, tandis que l'ASX 200 australien perdait 0,11 %.",
+     "whyLabel": "Le contexte",
+     "why": "Le Tankan est une grande enquête trimestrielle de la Banque du Japon auprès des entreprises.",
+     "image": "",
+     "links": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    }
+   ],
+   "quick": [
+    {
+     "text": "Panne mondiale d'Azure signalée par CNBC : la compagnie indienne IndiGo a annulé plus de 250 vols et son action a perdu 1 %.",
+     "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+     "lang": "EN"
+    },
+    {
+     "text": "Lutnick, ministre américain du Commerce, sera entendu jeudi au Sénat sur le contrôle des exportations de puces.",
+     "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-oracle-micron-earnings-and-retail-sales-test-stocks-1651899",
+     "lang": "EN"
+    }
+   ]
+  }
+ },
+ {
   "date": "2026-12-13",
   "intro": "Ce dimanche : OpenAI lance GPT-6.3 Astra, le Maryland déclare l'état d'urgence après des cyberattaques liées à l'IA, et Washington comme Sacramento avancent sur l'encadrement des modèles les plus puissants.",
   "stories": [
