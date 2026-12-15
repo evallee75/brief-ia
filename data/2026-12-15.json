@@ -1,0 +1,459 @@
+{
+ "date": "2026-12-15",
+ "intro": "Ce mardi : OpenAI lance Skydive pour piloter un Mac à la voix, Google déploie son agent Gemini autonome, et le Royaume-Uni force Meta à laisser les IA rivales opérer sur WhatsApp.",
+ "stories": [
+  {
+   "category": "Produits & usages",
+   "title": "OpenAI lance Skydive : ChatGPT peut piloter votre Mac en direct, à la voix ou au texte",
+   "summary": "OpenAI présente Skydive, une interface qui laisse ChatGPT agir sur un Mac en temps réel. L'entreprise affirme qu'elle exécute les actions plus de dix fois plus vite que les outils de contrôle d'ordinateur actuels de ChatGPT. Elle est d'abord réservée à certains abonnés ChatGPT Pro et Business Premium sur macOS ; Windows est prévu ensuite.",
+   "whyLabel": "Pourquoi c'est important",
+   "why": "On passe d'un assistant qui répond à un assistant qui agit à votre place sur l'ordinateur. Le chiffre de vitesse vient d'OpenAI.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+   "links": [
+    {
+     "label": "OpenAI",
+     "url": "https://openai.com/index/meet-skydive/",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Produits & usages",
+   "title": "Google lance un agent Gemini autonome et déploie Gemini 4 Live dans plus de 190 pays",
+   "summary": "Le nouvel agent Gemini gère des tâches en arrière-plan, se connecte aux applications Google et envoie des mises à jour proactives le matin. Il est d'abord gratuit pour certains utilisateurs aux États-Unis, au Canada, en Australie et en Corée du Sud. Les nouveautés de Gemini Live arrivent dans plus de 190 pays et plus de 70 langues.",
+   "whyLabel": "À savoir",
+   "why": "Google répond à la concurrence des assistants « qui font les choses seuls », comme celui de Meta.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_agent.png",
+   "links": [
+    {
+     "label": "The Decoder",
+     "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+     "lang": "EN"
+    },
+    {
+     "label": "Semafor",
+     "url": "https://www.semafor.com/article/12/14/2026/google-takes-on-metas-muse-with-gemini-ai-assistant",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Régulation",
+   "title": "Le Royaume-Uni oblige Meta à laisser les IA concurrentes fonctionner sur WhatsApp",
+   "summary": "Le régulateur britannique de la concurrence impose, à titre temporaire, que Meta laisse des agents d'IA rivaux continuer à opérer sur WhatsApp. Une enquête doit déterminer si Meta favorise injustement ses propres services d'IA.",
+   "whyLabel": "Pourquoi c'est important",
+   "why": "WhatsApp est une porte d'entrée géante vers des milliards d'utilisateurs : qui peut y proposer de l'IA est un enjeu commercial majeur.",
+   "image": "https://www.engadget.com/img/gallery/uk-orders-meta-to-open-whatsapp-to-third-party-ai-agents/l-intro-1797302228.jpg",
+   "links": [
+    {
+     "label": "Engadget",
+     "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+     "lang": "EN"
+    },
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Produits & usages",
+   "title": "Apple Intelligence arrive enfin en Chine, avec des fonctions Siri élargies",
+   "summary": "Avec la mise à jour iOS 27.3, Apple lance Apple Intelligence en Chine. Les mises à jour étendent aussi les capacités de Siri à des tâches dans des applications comme Mail et Photos, et apportent Siri IA au HomePod mini 2.",
+   "whyLabel": "À savoir",
+   "why": "La Chine est l'un des plus grands marchés d'Apple, où l'IA du groupe n'était pas disponible jusqu'ici.",
+   "image": "https://images.macrumors.com/t/6IhAN8cFSbUneI8wFqZDD6CVN8w=/1780x/article-new/2026/12/apple-intelligence-china.jpg",
+   "links": [
+    {
+     "label": "MacRumors",
+     "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
+     "lang": "EN"
+    },
+    {
+     "label": "MacRumors (Siri)",
+     "url": "https://www.macrumors.com/2026/12/14/apple-siri-ai-10-suggestions/",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Produits & usages",
+   "title": "Claude peut désormais créer des widgets personnalisés sur l'écran d'accueil du téléphone",
+   "summary": "Il suffit de décrire en langage naturel ce que l'on veut voir : Claude fabrique un widget pour iPhone, iPad ou Android, alimenté par les applications connectées. La fonction est en bêta pour les abonnés Pro, Max et Ultra.",
+   "whyLabel": "En bref",
+   "why": "Un exemple concret d'IA qui personnalise l'écran de son téléphone sans écrire une ligne de code.",
+   "image": "https://images.macrumors.com/t/XEHnW2Opq2jUl2T2CxpUSKtPXls=/1920x/article-new/2026/12/claude-widgets-ios.jpg",
+   "links": [
+    {
+     "label": "MacRumors",
+     "url": "https://www.macrumors.com/2026/12/14/claude-custom-home-screen-widgets-iphone/",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Sécurité & éthique",
+   "title": "Une vague de cyberattaques assistées par l'IA touche la NASA, le département de l'Énergie et près de 80 autres agences américaines",
+   "summary": "Selon Reuters, relayé par The Neuron, des attaques ont visé la NASA, le département américain de l'Énergie, l'Office des brevets et près de 80 autres agences, après la divulgation d'une faille dans un logiciel Microsoft.",
+   "whyLabel": "Le contexte",
+   "why": "Les administrations sont une cible de choix, et l'IA accélère les attaques.",
+   "image": "",
+   "links": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/",
+     "lang": "EN"
+    },
+    {
+     "label": "The Neuron",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Régulation",
+   "title": "Aux États-Unis, une proposition bipartisane donnerait au gouvernement le pouvoir de bloquer certains modèles d'IA",
+   "summary": "Le texte confierait au département du Commerce une autorité sur la mise à disposition de certains modèles d'IA, avec la possibilité d'en empêcher le déploiement.",
+   "whyLabel": "À savoir",
+   "why": "Ce n'est qu'une proposition : elle doit encore passer par le Congrès.",
+   "image": "https://img.semafor.com/d722aa80a59d7045a45390bb8e69a208204b9072-5500x3738.jpg?rect=0,425,5500,2888&w=1200&h=630&q=75&auto=format",
+   "links": [
+    {
+     "label": "Semafor",
+     "url": "https://www.semafor.com/article/12/14/2026/bipartisan-proposal-could-block-ai-models",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Business & marché",
+   "title": "Cloudflare signe un contrat de 8,6 milliards de dollars de puissance de calcul avec un laboratoire d'IA américain",
+   "summary": "L'accord, sur sept ans, est avec une entreprise d'IA américaine non nommée. C'est le premier contrat de Cloudflare qui réserve du matériel informatique à un seul client.",
+   "whyLabel": "Le contexte",
+   "why": "La course à la puissance de calcul continue d'attirer des acteurs inattendus.",
+   "image": "",
+   "links": [
+    {
+     "label": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
+     "lang": "EN"
+    },
+    {
+     "label": "The Neuron",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Sécurité & éthique",
+   "title": "Meta aurait détruit des livres physiques pour fabriquer des données d'entraînement, en invoquant le « fair use »",
+   "summary": "Selon CNET, le « Project Vellum » de Meta aurait consisté à détruire des livres pour les numériser et entraîner ses IA, Meta s'appuyant sur le « fair use » (usage équitable) comme justification légale.",
+   "whyLabel": "Le contexte",
+   "why": "Le débat sur les droits d'auteur et l'entraînement des IA reste très vif.",
+   "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2207798306.jpg",
+   "links": [
+    {
+     "label": "CNET",
+     "url": "https://www.cnet.com/tech/services-and-software/project-vellum-meta-destroys-books-ai-training-meta-fair-use/",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Business & marché",
+   "title": "Perplexity annonce un chiffre d'affaires multiplié par 4,5 en un an et moins de pertes",
+   "summary": "Son patron Aravind Srinivas indique que les revenus ont été multipliés par 4,5 sur un an, que les dépenses de trésorerie ont reculé de 47 % et que la marge brute a gagné 19 points. La dernière levée de fonds valorise l'entreprise 35 milliards de dollars.",
+   "whyLabel": "En bref",
+   "why": "Ces chiffres sont communiqués par l'entreprise elle-même.",
+   "image": "",
+   "links": [
+    {
+     "label": "Aravind Srinivas (X)",
+     "url": "https://x.com/AravSrinivas/status/2132504862579716497",
+     "lang": "EN"
+    },
+    {
+     "label": "The Neuron",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/",
+     "lang": "EN"
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "text": "Apple repousse Siri Recap et Live Rewind sur Apple Watch après des inquiétudes sur la vie privée (écoute des conversations voisines).",
+   "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/",
+   "lang": "EN"
+  },
+  {
+   "text": "Kling 4.5 Preview génère jusqu'à 45 secondes de vidéo d'un coup, avec un mode brouillon moins cher.",
+   "url": "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/",
+   "lang": "EN"
+  },
+  {
+   "text": "DeepSeek publie une version mise à jour de son modèle V4.1-Flash, améliorée en pilotage d'ordinateur et en code.",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "lang": "EN"
+  }
+ ],
+ "markets": {
+  "intro": "Lundi, Wall Street a terminé en baisse : le Nasdaq a perdu 1,18 % et le S&P 500 1,15 %, la tech pesant avant les résultats d'Oracle et sur fond de crainte de nouvelles hausses de taux de la Fed.",
+  "indices": [
+   {
+    "name": "Nasdaq Composite",
+    "region": "US",
+    "value": 23308.75,
+    "changePct": -1.18,
+    "session": "2026-12-14"
+   },
+   {
+    "name": "Nasdaq 100",
+    "region": "US",
+    "value": 25951.63,
+    "changePct": -1.37,
+    "session": "2026-12-14"
+   },
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": 6984.58,
+    "changePct": -1.15,
+    "session": "2026-12-14"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": 48499.55,
+    "changePct": -1.01,
+    "session": "2026-12-14"
+   },
+   {
+    "name": "VIX (peur)",
+    "region": "US",
+    "value": 24.61,
+    "changePct": 5.85,
+    "session": "2026-12-14"
+   },
+   {
+    "name": "CAC 40",
+    "region": "Europe",
+    "value": 8216.08,
+    "changePct": -0.17,
+    "session": "2026-12-14"
+   },
+   {
+    "name": "DAX",
+    "region": "Europe",
+    "value": 25358.32,
+    "changePct": 0.17,
+    "session": "2026-12-14"
+   },
+   {
+    "name": "Euro Stoxx 50",
+    "region": "Europe",
+    "value": 6075.15,
+    "changePct": -0.0,
+    "session": "2026-12-14"
+   },
+   {
+    "name": "Nikkei 225",
+    "region": "Asie",
+    "value": 58198.21,
+    "changePct": -0.83,
+    "session": "2026-12-15"
+   },
+   {
+    "name": "Hang Seng",
+    "region": "Asie",
+    "value": 22332.37,
+    "changePct": 0.47,
+    "session": "2026-12-14"
+   }
+  ],
+  "stocks": [
+   {
+    "ticker": "NVDA",
+    "name": "Nvidia",
+    "value": 123.62,
+    "changePct": -3.07,
+    "session": "2026-12-14"
+   },
+   {
+    "ticker": "AAPL",
+    "name": "Apple",
+    "value": 332.67,
+    "changePct": -1.77,
+    "session": "2026-12-14"
+   },
+   {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "value": 428.19,
+    "changePct": -2.66,
+    "session": "2026-12-14"
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "value": 266.59,
+    "changePct": -0.84,
+    "session": "2026-12-14"
+   },
+   {
+    "ticker": "AMZN",
+    "name": "Amazon",
+    "value": 253.28,
+    "changePct": 0.35,
+    "session": "2026-12-14"
+   },
+   {
+    "ticker": "META",
+    "name": "Meta",
+    "value": 659.14,
+    "changePct": -4.1,
+    "session": "2026-12-14"
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "value": 362.57,
+    "changePct": 3.84,
+    "session": "2026-12-14"
+   }
+  ],
+  "stories": [
+   {
+    "category": "Nasdaq",
+    "title": "Lundi : Wall Street termine en baisse, le Nasdaq perd 1,18 %, la tech lâche avant les résultats d'Oracle",
+    "summary": "Selon Xinhua, le Nasdaq Composite a cédé 1,18 % à 23 308,75 points, le S&P 500 1,15 % à 6 984,58 et le Dow Jones 1,01 % à 48 499,55. Les gains du début de séance ont fondu. La tech a été le secteur le plus faible (-1,97 %), Nvidia et Meta reculant.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Les investisseurs s'inquiètent de l'endettement lié aux dépenses d'IA ; Oracle publiait ses résultats après la clôture.",
+    "image": "https://investinglive.com/cms/media/Processed/Categories/featured/Stocks%20close%20lower_-featured-1797284069.jpg?width=960&format=webp",
+    "links": [
+     {
+      "label": "Xinhua",
+      "url": "https://english.news.cn/20261215/d64aabaaf62a4a33b0b1c989d1a02bca/c.html",
+      "lang": "EN"
+     },
+     {
+      "label": "InvestingLive",
+      "url": "https://investinglive.com/stocks/u-s-stocks-fall-as-chip-shares-slide-nasdaq-100-leads-the-declines/",
+      "lang": "EN"
+     }
+    ],
+    "region": "Amérique"
+   },
+   {
+    "category": "Tech US",
+    "title": "Oracle : résultats très attendus après la clôture, le titre monte d'environ 4 % après la séance",
+    "summary": "Oracle a gagné 1,46 % pendant la séance avant de publier ses résultats. Selon Squawk/Bloomberg, la croissance du cloud a dépassé les attentes des analystes, et l'action montait d'environ 4 % en après-Bourse.",
+    "whyLabel": "En bref",
+    "why": "Le marché surveillait surtout les signes de rentabilité des investissements dans l'IA et la dette qui les finance.",
+    "image": "",
+    "links": [
+     {
+      "label": "Xinhua",
+      "url": "https://english.news.cn/20261215/d64aabaaf62a4a33b0b1c989d1a02bca/c.html",
+      "lang": "EN"
+     },
+     {
+      "label": "Squawk News",
+      "url": "https://squawknews.com/news/1059204-with-an-emphasis-on-the-oracle-report-stocks-close-the-day-lower-us-market-wrap",
+      "lang": "EN"
+     }
+    ],
+    "region": "Amérique"
+   },
+   {
+    "category": "Macro / Fed",
+    "title": "Un responsable de la Fed prône de nouvelles hausses de taux jusqu'au printemps",
+    "summary": "Selon Xinhua, Alberto Musalem (Fed de Saint-Louis) estime qu'il faut continuer à relever les taux pour freiner l'inflation. Les investisseurs anticipent des hausses d'un quart de point en janvier et en mars. Les prix à la production sortent mardi.",
+    "whyLabel": "À savoir",
+    "why": "Des taux plus hauts pèsent en général sur les valeurs technologiques.",
+    "image": "",
+    "links": [
+     {
+      "label": "Xinhua",
+      "url": "https://english.news.cn/20261215/d64aabaaf62a4a33b0b1c989d1a02bca/c.html",
+      "lang": "EN"
+     }
+    ],
+    "region": "Amérique"
+   },
+   {
+    "category": "Tech US",
+    "title": "Anthropic monte en Bourse à la veille de la fin de son blocage post-introduction",
+    "summary": "Le titre a progressé avant l'expiration, mardi, des restrictions sur jusqu'à 303 millions d'actions. Selon The Neuron, plusieurs banques ont publié des avis favorables.",
+    "whyLabel": "Le contexte",
+    "why": "Quand un blocage prend fin, davantage d'actions peuvent être vendues, ce qui peut peser sur le cours.",
+    "image": "",
+    "links": [
+     {
+      "label": "Xinhua",
+      "url": "https://english.news.cn/20261215/d64aabaaf62a4a33b0b1c989d1a02bca/c.html",
+      "lang": "EN"
+     },
+     {
+      "label": "Semafor",
+      "url": "https://www.semafor.com/article/12/14/2026/wall-street-banks-bullish-on-anthropic",
+      "lang": "EN"
+     }
+    ],
+    "region": "Amérique"
+   },
+   {
+    "category": "Europe",
+    "title": "Europe : la Bourse de Paris recule légèrement, Francfort progresse",
+    "summary": "Selon les données de Yahoo Finance, le CAC 40 a clôturé à 8 216,08 points (-0,17 %), le DAX à 25 358,32 (+0,17 %) et l'Euro Stoxx 50 est resté stable à 6 075,15.",
+    "whyLabel": "En bref",
+    "why": "Séance calme en Europe, avant la baisse de Wall Street à l'ouverture américaine.",
+    "image": "",
+    "links": [
+     {
+      "label": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EFCHI/",
+      "lang": "EN"
+     }
+    ],
+    "region": "Europe"
+   },
+   {
+    "category": "Asie",
+    "title": "Asie : le Nikkei recule de 0,83 % sur fond de ventes dans l'IA et les puces",
+    "summary": "Selon un compte rendu relayant Reuters, l'indice Nikkei 225 a perdu 485,35 points, à 58 198,21. Le même article évoque des replis de 2,5 % à Taïwan et de 2,36 % à Séoul, sur la baisse des valeurs de puces après Wall Street.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Les valeurs asiatiques des puces suivent de près l'humeur de la tech américaine.",
+    "image": "",
+    "links": [
+     {
+      "label": "Antigua News",
+      "url": "https://antigua.news/2026/12/15/asian-stocks-taiwan-kospi-nikkei-chipmakers-wall-street-oracle",
+      "lang": "EN"
+     },
+     {
+      "label": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EN225/",
+      "lang": "EN"
+     }
+    ],
+    "region": "Asie"
+   }
+  ],
+  "quick": [
+   {
+    "text": "Boeing a chuté de 5,44 % : un correctif proposé pour un moteur du 777X a échoué aux tests de validation.",
+    "url": "https://english.news.cn/20261215/d64aabaaf62a4a33b0b1c989d1a02bca/c.html",
+    "lang": "EN"
+   },
+   {
+    "text": "Bristol Myers Squibb a perdu 8,4 % après l'échec d'un anticoagulant expérimental dans un essai contre l'AVC.",
+    "url": "https://english.news.cn/20261215/d64aabaaf62a4a33b0b1c989d1a02bca/c.html",
+    "lang": "EN"
+   }
+  ]
+ }
+}
