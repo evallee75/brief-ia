@@ -1,7 +1,7 @@
 window.EDITIONS = [
  {
   "date": "2026-12-15",
-  "intro": "Ce mardi : OpenAI lance Skydive pour piloter un Mac à la voix, Google déploie son agent Gemini autonome, et le Royaume-Uni force Meta à laisser les IA rivales opérer sur WhatsApp.",
+  "intro": "Ce mardi : OpenAI lance Skydive pour piloter un Mac à la voix, Google déploie son agent Gemini autonome, et le Royaume-Uni force Meta à laisser les IA rivales opérer sur WhatsApp. Mise à jour du soir : OpenAI et ses futurs centres de données au Texas, Microsoft qui réclame plus de régulation et un G20 à Miami où l'IA est à l'ordre du jour.",
   "stories": [
    {
     "category": "Produits & usages",
@@ -54,6 +54,66 @@ window.EDITIONS = [
      {
       "label": "Reuters",
       "url": "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "OpenAI prévoirait de nouveaux centres de données au Texas, sur des terres d'une famille de magnats du pétrole de schiste",
+    "summary": "Selon Semafor, OpenAI projette de bâtir de nouveaux centres de données au Texas, sur des terrains appartenant à la famille Wilks, des milliardaires de la fracturation hydraulique connus pour leurs soutiens à des causes conservatrices.",
+    "whyLabel": "Le contexte",
+    "why": "La course à la puissance de calcul se joue de plus en plus sur le terrain : l'IA a besoin de terres, d'énergie et d'alliés locaux. Il s'agit d'informations rapportées par la presse, non d'une annonce d'OpenAI.",
+    "image": "https://img.semafor.com/f780ee15bcc55bb7ca90473c3f8e04422cbbf06d-2200x1407.jpg?rect=0,127,2200,1155&w=1200&h=630&q=75&auto=format",
+    "links": [
+     {
+      "label": "Semafor",
+      "url": "https://www.semafor.com/article/12/13/2026/openai-plans-new-texas-data-centers-on-land-owned-by-billionaire-fracking-family",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Régulation",
+    "title": "Le président de Microsoft réclame une régulation plus stricte de l'IA",
+    "summary": "Brad Smith, président de Microsoft, appelle à durcir l'encadrement de l'intelligence artificielle, après la publication par l'entreprise d'un document de politique publique qui plaide pour des mesures réglementaires supplémentaires.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Quand l'un des plus gros acteurs du secteur demande plus de règles, le débat sur l'encadrement de l'IA gagne en poids, d'autant qu'une proposition américaine veut aussi pouvoir bloquer certains modèles.",
+    "image": "https://img.semafor.com/e3cd8e4a92be7848ab8ca91a08c510ecf053c505-7573x4975.jpg?rect=0,500,7573,3976&w=1200&h=630&q=75&auto=format",
+    "links": [
+     {
+      "label": "Semafor",
+      "url": "https://www.semafor.com/article/12/14/2026/microsoft-president-joins-growing-calls-for-ai-regulation",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Politique",
+    "title": "Le G20 se réunit à Miami, avec l'IA, le commerce et les conflits au programme",
+    "summary": "Les dirigeants du G20, divisés sur plusieurs dossiers, sont réunis à Miami. La gouvernance de l'IA doit être discutée, et le Royaume-Uni espère obtenir un accord entre grandes puissances sur la régulation des technologies.",
+    "whyLabel": "À savoir",
+    "why": "Il n'existe toujours pas de règles mondiales communes pour l'IA ; ce sommet montre à quel point les pays peinent à s'accorder.",
+    "image": "https://img.semafor.com/c080a5866d260b507a91d25db4df9257fbf2b805-5500x3667.jpg?rect=0,390,5500,2888&w=1200&h=630&q=75&auto=format",
+    "links": [
+     {
+      "label": "Semafor",
+      "url": "https://www.semafor.com/article/12/14/2026/divided-g20-meets-in-miami-with-ai-trade-and-global-conflict-discussions-expected",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Éthique",
+    "title": "OpenAI s'engage à garder la recherche en IA sous direction humaine",
+    "summary": "Dans un texte intitulé « Préserver la compréhension humaine », OpenAI affirme vouloir que sa recherche en IA reste pilotée par des humains, plutôt que de viser une IA qui s'améliore seule de façon totalement autonome.",
+    "whyLabel": "En bref",
+    "why": "Il s'agit d'un engagement affiché par l'entreprise elle-même : à suivre dans les faits.",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill",
+    "links": [
+     {
+      "label": "OpenAI",
+      "url": "https://openai.com/index/preserving-human-understanding/",
       "lang": "EN"
      }
     ]
@@ -199,10 +259,20 @@ window.EDITIONS = [
     "text": "DeepSeek publie une version mise à jour de son modèle V4.1-Flash, améliorée en pilotage d'ordinateur et en code.",
     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "lang": "EN"
+   },
+   {
+    "text": "Meta publie en open source des outils de vérification de code assistée par IA (« Leanified Hoare Logic »), pour prouver qu'un logiciel respecte des règles données.",
+    "url": "https://x.com/AIatMeta/status/2132592826097807736",
+    "lang": "EN"
+   },
+   {
+    "text": "Cloudflare estime que l'IA rendra Internet plus sûr à terme, mais qu'il faut s'attendre à une période de perturbations.",
+    "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
+    "lang": "EN"
    }
   ],
   "markets": {
-   "intro": "Lundi, Wall Street a terminé en baisse : le Nasdaq a perdu 1,18 % et le S&P 500 1,15 %, la tech pesant avant les résultats d'Oracle et sur fond de crainte de nouvelles hausses de taux de la Fed.",
+   "intro": "Mardi, vers 18 h, Wall Street était partagée : le Nasdaq gagnait environ 0,2 % grâce à Oracle (+9 %), tandis que le S&P 500 perdait 0,5 % et le Dow 1,1 %, sur fond de prix à la production plus chauds que prévu. L'Europe a clôturé en baisse et l'Asie a nettement reculé. La veille, le Nasdaq avait déjà perdu 1,18 % et le S&P 500 1,15 %.",
    "indices": [
     {
      "name": "Nasdaq Composite",
@@ -242,30 +312,30 @@ window.EDITIONS = [
     {
      "name": "CAC 40",
      "region": "Europe",
-     "value": 8216.08,
-     "changePct": -0.17,
-     "session": "2026-12-14"
+     "value": 8124.02,
+     "changePct": -1.12,
+     "session": "2026-12-15"
     },
     {
      "name": "DAX",
      "region": "Europe",
-     "value": 25358.32,
-     "changePct": 0.17,
-     "session": "2026-12-14"
+     "value": 25141.77,
+     "changePct": -0.85,
+     "session": "2026-12-15"
     },
     {
      "name": "Euro Stoxx 50",
      "region": "Europe",
-     "value": 6075.15,
-     "changePct": -0.0,
-     "session": "2026-12-14"
+     "value": 6008.3,
+     "changePct": -1.1,
+     "session": "2026-12-15"
     },
     {
      "name": "Nikkei 225",
      "region": "Asie",
-     "value": 58198.21,
-     "changePct": -0.83,
-     "session": "2026-12-15"
+     "value": 58683.56,
+     "changePct": 1.94,
+     "session": "2026-12-14"
     },
     {
      "name": "Hang Seng",
@@ -327,6 +397,111 @@ window.EDITIONS = [
     }
    ],
    "stories": [
+    {
+     "region": "Amérique",
+     "category": "Nasdaq",
+     "title": "Mardi : Oracle bondit d'environ 9 %, le Nasdaq résiste mais le Dow recule",
+     "summary": "Vers 17 h 50 à Paris (11 h 49 à New York), selon CNBC, le Nasdaq Composite gagnait environ 0,2 %, le S&P 500 perdait 0,5 % et le Dow Jones reculait de 1,1 % (511 points). Oracle montait d'environ 9 % après des résultats et des prévisions supérieurs aux attentes (cloud en hausse de 80 % sur un an).",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Les chiffres de Wall Street sont ceux de la séance en cours et peuvent changer d'ici la clôture. La dette d'Oracle, proche de 135 milliards de dollars, reste un sujet d'inquiétude.",
+     "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe9b35aa8cfeef54f9e0a18459291bc8b6d144c25-2120x1414.jpg&w=1200&op=resize",
+     "links": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+       "lang": "EN"
+      },
+      {
+       "label": "Motley Fool",
+       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-midday-dec-15-stocks-slide-as-inflation-remains-sticky-despite-oracle-s-10-surge/",
+       "lang": "EN"
+      },
+      {
+       "label": "24/7 Wall St.",
+       "url": "https://247wallst.com/investing/2026/12/15/stock-market-today-oracle-dampens-stocks-inflation-fears-before-the-opening-bell/",
+       "lang": "EN"
+      }
+     ]
+    },
+    {
+     "region": "Amérique",
+     "category": "Tech US",
+     "title": "Mardi : Nvidia à un nouveau plus bas de l'année, Cloudflare, Micron et Anthropic en hausse",
+     "summary": "Selon CNBC, Nvidia perdait près de 2 % en séance et touchait un nouveau plus bas de 2026, avec plus de 35 % de baisse depuis janvier. À l'inverse, Micron gagnait environ 4 %, Anthropic plus de 5 % et Meta environ 1 %. Cloudflare progressait après son contrat de 8,6 milliards de dollars.",
+     "whyLabel": "Le contexte",
+     "why": "La période de blocage des actions d'Anthropic après son introduction en Bourse expire aujourd'hui, ce qui met plus de 300 millions de titres sur le marché (24/7 Wall St.). Micron publie ses résultats cette semaine.",
+     "image": "",
+     "links": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+       "lang": "EN"
+      },
+      {
+       "label": "24/7 Wall St.",
+       "url": "https://247wallst.com/investing/2026/12/15/stock-market-today-oracle-dampens-stocks-inflation-fears-before-the-opening-bell/",
+       "lang": "EN"
+      }
+     ]
+    },
+    {
+     "region": "Amérique",
+     "category": "Macro / Fed",
+     "title": "Mardi : les prix à la production « de fond » ressortent plus chauds que prévu, la crainte de hausses de taux persiste",
+     "summary": "Les prix à la production de novembre ont reculé de 0,1 % sur l'ensemble (énergie moins chère), mais la hausse hors énergie et alimentation atteint 0,4 %, contre 0,2 % attendu. Cela intervient après la hausse de taux de 0,25 point de la Fed, décidée à l'unanimité, et un responsable de la Fed, Alberto Musalem, juge que « quelques hausses supplémentaires » seront nécessaires.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Plus l'inflation de fond résiste, plus les taux restent élevés longtemps, ce qui pèse sur les actions, surtout la tech.",
+     "image": "",
+     "links": [
+      {
+       "label": "Motley Fool",
+       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-midday-dec-15-stocks-slide-as-inflation-remains-sticky-despite-oracle-s-10-surge/",
+       "lang": "EN"
+      },
+      {
+       "label": "24/7 Wall St.",
+       "url": "https://247wallst.com/investing/2026/12/15/stock-market-today-oracle-dampens-stocks-inflation-fears-before-the-opening-bell/",
+       "lang": "EN"
+      }
+     ]
+    },
+    {
+     "region": "Europe",
+     "category": "Europe",
+     "title": "Mardi : les Bourses européennes reculent, plombées par les inquiétudes sur l'IA avant la BCE et la Banque d'Angleterre",
+     "summary": "Selon les données de clôture de Yahoo Finance, le CAC 40 a cédé 1,12 %, le DAX 0,85 % et l'Euro Stoxx 50 1,1 %. En milieu de journée, les baisses étaient plus modérées (Stoxx 600 autour de -0,2 à -0,3 %), signe d'une dégradation en cours de séance.",
+     "whyLabel": "Le contexte",
+     "why": "Les investisseurs craignent un nouvel accès de faiblesse de la tech américaine et attendent jeudi les décisions de la BCE et de la Banque d'Angleterre, toutes deux données comme probables à la hausse de 0,25 point.",
+     "image": "",
+     "links": [
+      {
+       "label": "Gazewire",
+       "url": "https://gazewire.com/economy/capital-markets/european-stocks-slip-as-oracle-earnings-reignite-ai-spending-doubts-ahead-of-ecb-boe-rate-decisions",
+       "lang": "EN"
+      },
+      {
+       "label": "RTTNews",
+       "url": "https://www.rttnews.com/story.aspx?Id=3723295",
+       "lang": "EN"
+      }
+     ]
+    },
+    {
+     "region": "Asie",
+     "category": "Asie",
+     "title": "Mardi : l'Asie chute, la Corée du Sud en tête, malgré les résultats d'Oracle",
+     "summary": "Le Kospi sud-coréen a perdu 2,36 % à 5 010 points, SK Hynix et Samsung reculant. Le Hang Seng a cédé environ 0,9 % et l'indice Asie-Pacifique hors Japon de MSCI a baissé d'environ 1,4 %, à son plus bas depuis le 25 novembre. Reuters rapporte que le carnet de commandes d'Oracle a reculé après de nouvelles règles américaines sur l'accès à distance aux puces d'IA avancées.",
+     "whyLabel": "À savoir",
+     "why": "Les fabricants de puces asiatiques sont très exposés aux humeurs de la tech américaine ; ce sont eux qui ont le plus souffert.",
+     "image": "https://s.yimg.com/lo/mysterio/api/edf5c2edc98855ad28cb7b79c219723baacb5dcae79f83487022a32b8e56c13b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fe5e42b506a38fefd47486a4968e3f33e.jpg_up.jpg",
+     "links": [
+      {
+       "label": "Business Recorder (Reuters)",
+       "url": "https://brecorder.com/news/40453692/asia-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries",
+       "lang": "EN"
+      }
+     ]
+    },
     {
      "category": "Nasdaq",
      "title": "Lundi : Wall Street termine en baisse, le Nasdaq perd 1,18 %, la tech lâche avant les résultats d'Oracle",
@@ -445,6 +620,16 @@ window.EDITIONS = [
     }
    ],
    "quick": [
+    {
+     "text": "Pfizer perdait environ 4,6 % en séance, sur la voie de sa pire journée depuis mai 2025.",
+     "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+     "lang": "EN"
+    },
+    {
+     "text": "Le suisse Partners Group chutait d'environ 5,4 % à Zurich après une prise de position vendeuse du fonds Grizzly Research ; Logitech perdait plus de 3 % après le lancement de la nouvelle interface d'OpenAI.",
+     "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+     "lang": "EN"
+    },
     {
      "text": "Boeing a chuté de 5,44 % : un correctif proposé pour un moteur du 777X a échoué aux tests de validation.",
      "url": "https://english.news.cn/20261215/d64aabaaf62a4a33b0b1c989d1a02bca/c.html",
