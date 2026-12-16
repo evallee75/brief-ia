@@ -1,5 +1,357 @@
 window.EDITIONS = [
  {
+  "date": "2026-12-16",
+  "intro": "Ce mercredi : OpenAI viserait une Bourse dès 2027, Anthropic entre dans le Nasdaq-100 et affirme avoir plus d'agents IA que d'employés, tandis que Google lance un modèle de musique et un modèle de décision.",
+  "stories": [
+   {
+    "category": "Business",
+    "title": "OpenAI viserait une introduction en Bourse dès le premier semestre 2027",
+    "summary": "Selon Business Insider, OpenAI dit aux acteurs de l'introduction en Bourse qu'elle espère être prête à entrer en Bourse au premier semestre 2027, voire dès le début de l'année. Ses dirigeants avaient déjà évoqué publiquement 2027. L'entreprise devrait viser une valorisation supérieure aux 1 250 milliards de dollars de sa dernière levée de fonds.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Après la réussite de l'introduction d'Anthropic en novembre, une entrée en Bourse d'OpenAI serait l'un des plus gros événements financiers du secteur. Information de presse, OpenAI n'a pas commenté.",
+    "image": "",
+    "links": [
+     {
+      "label": "Business Insider",
+      "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "Anthropic entre dans le Nasdaq-100 le 21 décembre, CoreWeave en sort",
+    "summary": "Le Nasdaq a annoncé vendredi qu'Anthropic rejoindra son indice Nasdaq-100 avant l'ouverture des marchés le 21 décembre, via une règle d'inclusion accélérée, environ un mois après son introduction en Bourse. General Motors, Hilton, Kimberly-Clark et Medline entrent aussi, tandis que CoreWeave et quatre autres sociétés sortent.",
+    "whyLabel": "Le contexte",
+    "why": "Les fonds qui copient l'indice, comme l'ETF QQQ, devront acheter le titre automatiquement.",
+    "image": "",
+    "links": [
+     {
+      "label": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle",
+      "lang": "EN"
+     },
+     {
+      "label": "AI Weekly (résumé)",
+      "url": "https://aiweekly.co/alerts/anthropic-to-join-nasdaq-100-on-dec-21-as-coreweave-gets-kicked-out-in-annual",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Économie & emploi",
+    "title": "L'IA a-t-elle fait grimper la productivité ? Anthropic le pense, sans effet visible sur l'emploi ni les salaires",
+    "summary": "Dans son rapport « Economic Index », Anthropic estime que la croissance de la productivité a accéléré davantage, depuis 2025, dans les secteurs américains les plus exposés à l'IA, comme l'informatique et la finance. Elle ne constate en revanche aucun effet visible sur le chômage ni sur les salaires. L'entreprise précise que l'IA n'est probablement pas la seule cause.",
+    "whyLabel": "À savoir",
+    "why": "L'étude vient d'un acteur du secteur : ses conclusions sont à prendre avec recul.",
+    "image": "https://assets.claude.com/c4d57c1e4b675f80b6dd1f22d5e57aadbfcecf9f.jpg",
+    "links": [
+     {
+      "label": "Anthropic",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits & usages",
+    "title": "Chez Anthropic, il y a désormais bien plus d'agents IA que d'employés",
+    "summary": "Anthropic indique que sa principale plateforme interne faisait tourner environ 43 000 agents IA en même temps en octobre, pour environ 5 300 salariés. Ces agents travaillent surtout en équipes de dix ou plus. L'entreprise y voit aussi un moyen d'accélérer la recherche scientifique.",
+    "whyLabel": "En bref",
+    "why": "Un aperçu de la façon dont les entreprises d'IA utilisent déjà leurs propres outils. Les chiffres viennent d'Anthropic.",
+    "image": "https://assets.claude.com/9341cab71ae66992d47c072afcb355570a4ad140.jpg",
+    "links": [
+     {
+      "label": "Anthropic",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Science",
+    "title": "OpenAI affirme qu'un de ses modèles a démontré la conjecture de Beal",
+    "summary": "D'après TechStartups, OpenAI a publié le 14 décembre des travaux selon lesquels un modèle interne non commercialisé a prouvé ce problème de théorie des nombres posé en 1993, doté d'un prix d'un million de dollars. La preuve est écrite dans un langage de vérification formelle. Un mathématicien du MIT, Andrew Sutherland, rapporte que des contrôles par calcul indépendants sont concluants, mais une relecture formelle par les pairs reste nécessaire.",
+    "whyLabel": "À savoir",
+    "why": "Annonce d'OpenAI, pas encore validée par la communauté mathématique.",
+    "image": "https://techstartups.com/wp-content/uploads/2026/12/AI-News-Today-OpenAI-Claims-Math-Breakthrough-Anthropic-Says-the-Singularity-Has-Begun-Google-Launches-Lyria-4-960x602.jpg",
+    "links": [
+     {
+      "label": "TechStartups",
+      "url": "https://techstartups.com/2026/12/15/ai-news-today-openai-claims-math-breakthrough-anthropic-says-the-singularity-has-begun-google-launches-lyria-4/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits & usages",
+    "title": "Google lance Lyria 4, son modèle de création musicale",
+    "summary": "Lyria 4 permet, d'après Google et TechStartups, d'importer un enregistrement, de composer à partir d'une mélodie fredonnée, de modifier des paroles ou de changer d'instrument, pour des morceaux jusqu'à cinq minutes. Il arrive dans Flow Music, AI Studio, l'API Gemini et l'application Gemini. Les morceaux portent le filigrane SynthID.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Les questions de droits d'auteur et de rémunération des artistes restent ouvertes.",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
+    "links": [
+     {
+      "label": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "lang": "EN"
+     },
+     {
+      "label": "TechStartups",
+      "url": "https://techstartups.com/2026/12/15/ai-news-today-openai-claims-math-breakthrough-anthropic-says-the-singularity-has-begun-google-launches-lyria-4/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits & usages",
+    "title": "Google dévoile Gemini Decision 2, une IA qui choisit plutôt qu'elle n'écrit",
+    "summary": "Ce modèle spécialisé ne rédige pas de texte : il attribue des scores de probabilité à des choix prédéfinis. D'après TechStartups, il répond en 120 à 170 millisecondes et est disponible en préversion publique via Google AI Studio.",
+    "whyLabel": "En bref",
+    "why": "Un outil pensé pour les entreprises qui doivent trier ou décider très vite à grande échelle.",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+    "links": [
+     {
+      "label": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "lang": "EN"
+     },
+     {
+      "label": "TechStartups",
+      "url": "https://techstartups.com/2026/12/15/ai-news-today-openai-claims-math-breakthrough-anthropic-says-the-singularity-has-begun-google-launches-lyria-4/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "Irregular lève 200 millions de dollars pour tester la sécurité des IA de pointe",
+    "summary": "Selon le résumé d'AI Weekly de l'article de CNBC, la start-up israélienne Irregular lève 200 millions de dollars, valorisée 1,5 milliard, lors d'un tour mené par Greenoaks avec Thrive, Sequoia et Redpoint. Elle teste la résistance des IA aux attaques pour les grands laboratoires.",
+    "whyLabel": "Le contexte",
+    "why": "La sécurité des IA devient un vrai marché, que les investisseurs financent massivement.",
+    "image": "",
+    "links": [
+     {
+      "label": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+      "lang": "EN"
+     },
+     {
+      "label": "AI Weekly (résumé)",
+      "url": "https://aiweekly.co/alerts/irregular-raises-200m-at-15b-to-expand-red-team-testing-for-frontier-ai-labs",
+      "lang": "EN"
+     }
+    ]
+   }
+  ],
+  "quick": [
+   {
+    "text": "Meta présente un système expérimental qui reconstitue approximativement des images, sons et paroles à partir de scanners cérébraux (IRM) ; la démo publique repose sur quatre participants et ne lit pas des pensées quelconques (selon TechStartups).",
+    "url": "https://techstartups.com/2026/12/15/ai-news-today-openai-claims-math-breakthrough-anthropic-says-the-singularity-has-begun-google-launches-lyria-4/",
+    "lang": "EN"
+   }
+  ],
+  "markets": {
+   "intro": "Mardi, Wall Street a clôturé en nette baisse : le Dow a perdu 1,62 %, le S&P 500 1,3 % et le Nasdaq 0,87 %, malgré le bond d'Oracle, sur fond d'inflation de fond plus forte que prévu et de craintes de hausse de taux. Les chiffres des tableaux ci-dessous sont ceux fournis par Yahoo Finance au moment de la préparation et peuvent dater de la séance précédente.",
+   "indices": [
+    {
+     "name": "Nasdaq Composite",
+     "region": "US",
+     "value": 23308.75,
+     "changePct": -1.18,
+     "session": "2026-12-14"
+    },
+    {
+     "name": "Nasdaq 100",
+     "region": "US",
+     "value": 25951.63,
+     "changePct": -1.37,
+     "session": "2026-12-14"
+    },
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": 6984.58,
+     "changePct": -1.15,
+     "session": "2026-12-14"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": 48499.55,
+     "changePct": -1.01,
+     "session": "2026-12-14"
+    },
+    {
+     "name": "VIX (peur)",
+     "region": "US",
+     "value": 24.61,
+     "changePct": 5.85,
+     "session": "2026-12-14"
+    },
+    {
+     "name": "CAC 40",
+     "region": "Europe",
+     "value": 8216.08,
+     "changePct": -0.17,
+     "session": "2026-12-14"
+    },
+    {
+     "name": "DAX",
+     "region": "Europe",
+     "value": 25358.32,
+     "changePct": 0.17,
+     "session": "2026-12-14"
+    },
+    {
+     "name": "Euro Stoxx 50",
+     "region": "Europe",
+     "value": 6075.15,
+     "changePct": -0.0,
+     "session": "2026-12-14"
+    },
+    {
+     "name": "Nikkei 225",
+     "region": "Asie",
+     "value": 58033.11,
+     "changePct": -1.11,
+     "session": "2026-12-16"
+    },
+    {
+     "name": "Hang Seng",
+     "region": "Asie",
+     "value": 22332.37,
+     "changePct": 0.47,
+     "session": "2026-12-14"
+    }
+   ],
+   "stocks": [
+    {
+     "ticker": "NVDA",
+     "name": "Nvidia",
+     "value": 123.62,
+     "changePct": -3.07,
+     "session": "2026-12-14"
+    },
+    {
+     "ticker": "AAPL",
+     "name": "Apple",
+     "value": 332.67,
+     "changePct": -1.77,
+     "session": "2026-12-14"
+    },
+    {
+     "ticker": "MSFT",
+     "name": "Microsoft",
+     "value": 428.19,
+     "changePct": -2.66,
+     "session": "2026-12-14"
+    },
+    {
+     "ticker": "GOOGL",
+     "name": "Alphabet",
+     "value": 266.59,
+     "changePct": -0.84,
+     "session": "2026-12-14"
+    },
+    {
+     "ticker": "AMZN",
+     "name": "Amazon",
+     "value": 253.28,
+     "changePct": 0.35,
+     "session": "2026-12-14"
+    },
+    {
+     "ticker": "META",
+     "name": "Meta",
+     "value": 659.14,
+     "changePct": -4.1,
+     "session": "2026-12-14"
+    },
+    {
+     "ticker": "TSLA",
+     "name": "Tesla",
+     "value": 362.57,
+     "changePct": 3.84,
+     "session": "2026-12-14"
+    }
+   ],
+   "stories": [
+    {
+     "category": "Nasdaq",
+     "title": "Mardi : Wall Street recule nettement, le Dow perd 1,62 %",
+     "summary": "Selon Xinhua, le Dow Jones a perdu 786,04 points (-1,62 %) à 47 713,51, le S&P 500 a reculé de 1,3 % à 6 893,46 et le Nasdaq Composite de 0,87 % à 23 106,43. Les marchés avaient ouvert en hausse mais ont tout rendu ; les 11 grands secteurs du S&P 500 ont terminé en baisse, banques et énergie en tête.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "« Nous sommes dans une tendance baissière », a dit un stratège d'Interactive Brokers cité par Xinhua. Ceci n'est pas un conseil d'investissement.",
+     "image": "",
+     "links": [
+      {
+       "label": "Xinhua",
+       "url": "https://english.news.cn/20261216/8c021c9ac60e4c04af34063cbfb5503b/c.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Oracle bondit de près de 10 % grâce au cloud, Cloudflare gagne 10 %",
+     "summary": "Oracle a gagné près de 10 % après un chiffre d'affaires trimestriel en hausse de 38 % et un cloud en hausse de 80 %. Cloudflare a pris 10,27 % après un contrat d'IA de plus de 8,6 milliards de dollars sur sept ans.",
+     "whyLabel": "En bref",
+     "why": "Malgré ces deux hausses, la tech n'a pas suffi à tirer le marché.",
+     "image": "",
+     "links": [
+      {
+       "label": "Xinhua",
+       "url": "https://english.news.cn/20261216/8c021c9ac60e4c04af34063cbfb5503b/c.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Nvidia au plus bas de l'année après des informations sur l'arrêt de livraisons de puces d'IA vers la Chine",
+     "summary": "Nvidia a touché un nouveau plus bas annuel après des informations selon lesquelles elle aurait suspendu certaines expéditions de puces d'IA vers la Chine. Pfizer a perdu 4,9 % après des prévisions 2027 plus prudentes.",
+     "whyLabel": "À savoir",
+     "why": "Ces informations de presse sont rapportées par Xinhua, sans détail supplémentaire.",
+     "image": "",
+     "links": [
+      {
+       "label": "Xinhua",
+       "url": "https://english.news.cn/20261216/8c021c9ac60e4c04af34063cbfb5503b/c.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "Les prix à la production restent élevés, une nouvelle hausse de taux en janvier est jugée probable",
+     "summary": "En novembre, les prix à la production ont reculé de 0,1 % sur un mois et progressé de 5,7 % sur un an ; hors alimentation et énergie, ils ont gagné 0,4 %, soit deux fois les attentes. Le président de la Fed de New York, John Williams, juge qu'un nouveau resserrement sera probablement approprié l'an prochain. D'après CME FedWatch, les opérateurs voient environ 80 % de chances d'une hausse en janvier.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Des taux plus élevés pèsent en général sur les actions, surtout technologiques.",
+     "image": "",
+     "links": [
+      {
+       "label": "Xinhua",
+       "url": "https://english.news.cn/20261216/8c021c9ac60e4c04af34063cbfb5503b/c.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    }
+   ],
+   "quick": [
+    {
+     "text": "Pétrole : le WTI de janvier a reculé vers 76,08 dollars le baril et le Brent de février a perdu 1,9 % à 83,17 dollars, à un plus bas de quatre mois (Xinhua).",
+     "url": "https://english.news.cn/20261216/8c021c9ac60e4c04af34063cbfb5503b/c.html",
+     "lang": "EN"
+    }
+   ]
+  }
+ },
+ {
   "date": "2026-12-15",
   "intro": "Ce mardi : OpenAI lance Skydive pour piloter un Mac à la voix, Google déploie son agent Gemini autonome, et le Royaume-Uni force Meta à laisser les IA rivales opérer sur WhatsApp. Mise à jour du soir : OpenAI et ses futurs centres de données au Texas, Microsoft qui réclame plus de régulation et un G20 à Miami où l'IA est à l'ordre du jour.",
   "stories": [
