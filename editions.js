@@ -1,5 +1,480 @@
 window.EDITIONS = [
  {
+  "date": "2026-12-17",
+  "intro": "Ce jeudi : Google lance une IA de cybersécurité et laissera les écoles couper l'IA dans sa recherche, quatre États américains attaquent en justice OpenAI et Anthropic, et Meta et Adobe renouvellent leurs outils de création.",
+  "stories": [
+   {
+    "category": "Cybersécurité",
+    "title": "Google dévoile Gemini Titanium, une IA qui traque les failles informatiques",
+    "summary": "Google présente Gemini Titanium, un modèle conçu pour trouver des failles dans les logiciels, aider à les corriger et simuler des attaques. Selon Google, son équipe Chrome a ainsi découvert 140 failles jusque-là inconnues. L'accès est réservé à des partenaires validés, via un programme restreint.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Une IA capable de chercher des failles aide les défenseurs, mais ce type d'outil intéresse aussi les pirates, d'où l'accès limité.",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+    "links": [
+     {
+      "label": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Société",
+    "title": "Google laissera les écoles désactiver l'IA dans son moteur de recherche",
+    "summary": "Google va permettre aux établissements scolaires de garder la recherche tout en coupant ses fonctions d'IA, ce qui revient sur sa position de novembre. Ce changement suit un accord à 1 milliard de dollars avec l'autorité américaine du commerce (FTC) sur la protection des données des enfants. Les parents auront des options similaires via Family Link.",
+    "whyLabel": "À savoir",
+    "why": "Selon TechCrunch, les contrôles arriveront « dans les prochains mois », et l'accord doit encore être validé par un tribunal.",
+    "image": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800",
+    "links": [
+     {
+      "label": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "lang": "EN"
+     },
+     {
+      "label": "BBC",
+      "url": "https://www.bbc.com/news/articles/cr782p8756ggo",
+      "lang": "EN"
+     },
+     {
+      "label": "FTC",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Régulation",
+    "title": "Quatre États américains attaquent en justice OpenAI, Anthropic et d'autres géants de l'IA",
+    "summary": "Une coalition de quatre États américains, de tous bords politiques, poursuit de grandes entreprises d'IA dont OpenAI et Anthropic au sujet des risques de leurs modèles les plus avancés. Elle réclame des contrôles de sécurité indépendants et une pause de l'entraînement ou de la sortie des systèmes jugés à haut risque.",
+    "whyLabel": "Le contexte",
+    "why": "Il s'agit d'une demande en justice : aucune décision n'a été rendue à ce stade.",
+    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+    "links": [
+     {
+      "label": "BBC",
+      "url": "https://www.bbc.com/news/articles/c3pw4glkp202o",
+      "lang": "EN"
+     },
+     {
+      "label": "Procureur général du Rhode Island",
+      "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Éthique",
+    "title": "D'anciens chercheurs accusent OpenAI et Anthropic d'avoir assoupli leurs règles de sécurité",
+    "summary": "Selon TechCrunch, d'anciens chercheurs des deux entreprises affirment que la concurrence et les intérêts financiers ont affaibli certaines décisions de sécurité. Les deux sociétés ont ensuite élargi le recours à des évaluations externes.",
+    "whyLabel": "À savoir",
+    "why": "Ce sont des accusations d'anciens salariés, rapportées par la presse.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
+    "links": [
+     {
+      "label": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "Meta lance Muse Video 2 et Muse Image 2, ses nouveaux outils de création",
+    "summary": "Muse Video 2 crée des clips jusqu'à 30 secondes avec le son synchronisé et peut enchaîner plusieurs scènes. Muse Image 2 améliore la création et la retouche d'images. Meta les intègre à ses applications et les ouvre aux développeurs.",
+    "whyLabel": "En bref",
+    "why": "Meta renforce sa concurrence avec Google et OpenAI sur la vidéo et l'image générées par IA.",
+    "image": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Social-Share.png?w=1200",
+    "links": [
+     {
+      "label": "Meta",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "Adobe ajoute un interrupteur pour désactiver l'IA générative dans Photoshop et Lightroom",
+    "summary": "Une nouvelle préférence permet de couper les outils d'IA générative tout en gardant des fonctions comme « Sélectionner le sujet ». Il faut passer à Photoshop 28.1 ou à la version équivalente de Lightroom. Le réglage ne concerne pas les modules tiers.",
+    "whyLabel": "En bref",
+    "why": "Une réponse aux utilisateurs qui veulent garder le contrôle sur l'IA dans leurs outils créatifs.",
+    "image": "https://blog.adobe.com/en/publish/2026/12/16/media_1237fea1e79590fed1dfa31dc7eb86e2d3ac0e617.png?width=1200&format=pjpg&optimize=medium",
+    "links": [
+     {
+      "label": "Adobe",
+      "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+      "lang": "EN"
+     },
+     {
+      "label": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "Les sites bloquent deux fois moins les agents ChatGPT, affirme OpenAI",
+    "summary": "OpenAI indique que le blocage de ses agents ChatGPT a reculé de plus de moitié sur les 1 000 sites les plus visités en quelques semaines, en novembre. Amazon, eBay et United Airlines continuent d'interdire les agents tiers. OpenAI travaille à prouver qu'un agent agit pour un vrai utilisateur et discute avec Shopify de validations au paiement.",
+    "whyLabel": "À savoir",
+    "why": "OpenAI n'a pas donné les taux de départ et d'arrivée : la mesure est difficile à vérifier.",
+    "image": "",
+    "links": [
+     {
+      "label": "The Next Web",
+      "url": "https://thenextweb.com/news/openai-chatgpt-agents-website-bot-blocking-halved",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Politique",
+    "title": "Hakeem Jeffries présente une « déclaration des droits de l'IA » démocrate",
+    "summary": "Le chef des démocrates à la Chambre expose les priorités de son camp pour réguler l'IA, avec un cadre sur la sécurité et la protection des Américains. Selon l'annonce officielle, la Chambre votera une résolution en début de prochain Congrès.",
+    "whyLabel": "Le contexte",
+    "why": "C'est une feuille de route politique, pas encore une loi.",
+    "image": "",
+    "links": [
+     {
+      "label": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+      "lang": "EN"
+     },
+     {
+      "label": "Jeffries",
+      "url": "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Géopolitique",
+    "title": "Un sénateur américain enquête sur de possibles trafics de puces Nvidia vers la Chine",
+    "summary": "Selon Bloomberg, le sénateur Mark Warner veut vérifier si de possibles détournements de puces Nvidia ont touché d'autres entreprises liées à la maison mère de Megaspeed.",
+    "whyLabel": "À savoir",
+    "why": "Il s'agit d'un élargissement de l'enquête, pas d'une conclusion que toutes ces entreprises sont impliquées.",
+    "image": "",
+    "links": [
+     {
+      "label": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-chip-smuggling-may-have-been-broader-problem-warner-says",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "OpenAI veut des agents plus simples dans ChatGPT en 2027",
+    "summary": "Un responsable produit d'OpenAI, Thibault Sottiaux, explique vouloir regrouper davantage de fonctions dans une seule interface ChatGPT pour déléguer les tâches du quotidien avec moins d'applications distinctes.",
+    "whyLabel": "En bref",
+    "why": "Ce sont des intentions annoncées en entretien, pas un produit lancé.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "links": [
+     {
+      "label": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "lang": "EN"
+     }
+    ]
+   }
+  ],
+  "quick": [
+   {
+    "text": "Meta lance en bêta aux États-Unis son assistant Muse sur ses lunettes connectées : rappels et ajout d'un événement au calendrier à la voix (anglais, adultes américains, hors Illinois et Texas).",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+    "lang": "EN"
+   },
+   {
+    "text": "Google présente Gemini Live Duplex 1, une voix d'IA qui continue d'écouter et de regarder pendant qu'elle parle, pour qu'on puisse l'interrompre.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "lang": "EN"
+   },
+   {
+    "text": "Anthropic publie en bêta publique un kit Rust pour que les développeurs utilisent Claude dans leurs programmes.",
+    "url": "https://github.com/anthropics/anthropic-sdk-rust",
+    "lang": "EN"
+   }
+  ],
+  "markets": {
+   "intro": "Mercredi, Wall Street a fortement rebondi : le Nasdaq a gagné 1,48 % et le S&P 500 1,17 %, portés par les puces électroniques. L'Europe a reculé, puis l'Asie a suivi la hausse américaine jeudi.",
+   "indices": [
+    {
+     "name": "Nasdaq Composite",
+     "region": "US",
+     "value": 23448.5,
+     "changePct": 1.48,
+     "session": "2026-12-16"
+    },
+    {
+     "name": "Nasdaq 100",
+     "region": "US",
+     "value": 26252.68,
+     "changePct": 2.04,
+     "session": "2026-12-16"
+    },
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": 6974.08,
+     "changePct": 1.17,
+     "session": "2026-12-16"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": 47916.42,
+     "changePct": 0.43,
+     "session": "2026-12-16"
+    },
+    {
+     "name": "VIX (peur)",
+     "region": "US",
+     "value": 23.77,
+     "changePct": -6.42,
+     "session": "2026-12-16"
+    },
+    {
+     "name": "CAC 40",
+     "region": "Europe",
+     "value": 8012.95,
+     "changePct": -1.37,
+     "session": "2026-12-16"
+    },
+    {
+     "name": "DAX",
+     "region": "Europe",
+     "value": 24823.37,
+     "changePct": -1.27,
+     "session": "2026-12-16"
+    },
+    {
+     "name": "Euro Stoxx 50",
+     "region": "Europe",
+     "value": 5948.72,
+     "changePct": -0.99,
+     "session": "2026-12-16"
+    },
+    {
+     "name": "Nikkei 225",
+     "region": "Asie",
+     "value": 59765.96,
+     "changePct": 2.99,
+     "session": "2026-12-17"
+    },
+    {
+     "name": "Hang Seng",
+     "region": "Asie",
+     "value": 21956.81,
+     "changePct": -0.77,
+     "session": "2026-12-16"
+    }
+   ],
+   "stocks": [
+    {
+     "ticker": "NVDA",
+     "name": "Nvidia",
+     "value": 123.28,
+     "changePct": 3.41,
+     "session": "2026-12-16"
+    },
+    {
+     "ticker": "AAPL",
+     "name": "Apple",
+     "value": 326.57,
+     "changePct": -0.34,
+     "session": "2026-12-16"
+    },
+    {
+     "ticker": "MSFT",
+     "name": "Microsoft",
+     "value": 422.29,
+     "changePct": 0.0,
+     "session": "2026-12-16"
+    },
+    {
+     "ticker": "GOOGL",
+     "name": "Alphabet",
+     "value": 266.0,
+     "changePct": 1.31,
+     "session": "2026-12-16"
+    },
+    {
+     "ticker": "AMZN",
+     "name": "Amazon",
+     "value": 250.29,
+     "changePct": -0.23,
+     "session": "2026-12-16"
+    },
+    {
+     "ticker": "META",
+     "name": "Meta",
+     "value": 677.91,
+     "changePct": 3.07,
+     "session": "2026-12-16"
+    },
+    {
+     "ticker": "TSLA",
+     "name": "Tesla",
+     "value": 363.56,
+     "changePct": -0.72,
+     "session": "2026-12-16"
+    }
+   ],
+   "stories": [
+    {
+     "category": "Nasdaq",
+     "title": "Mercredi : le Nasdaq rebondit de 1,48 %, porté par les puces électroniques",
+     "summary": "Le Nasdaq Composite a gagné 1,48 % à 23 448,50 points et le S&P 500 1,17 % à 6 974,08 (Dow Jones : +0,43 %). Selon HDFC Sky, l'indice des semi-conducteurs a bondi de 6 % et la tech a été le meilleur des 11 secteurs du S&P 500 (+2,5 %), aidée par des informations évoquant un assouplissement de certaines restrictions d'export de puces vers la Chine.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Selon La Nación, c'est la plus forte hausse depuis le lendemain de Thanksgiving. Ceci n'est pas un conseil d'investissement.",
+     "image": "",
+     "links": [
+      {
+       "label": "HDFC Sky",
+       "url": "https://hdfcsky.com/news/global-markets-today-december-17-2026-asia-rises-after-wall-street-rebound-oil-spikes-india-may-open-lower",
+       "lang": "EN"
+      },
+      {
+       "label": "La Nación",
+       "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-12162026-nid16122026/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Nvidia gagne 3,4 % et Micron 7,9 % après un accord à 8,5 milliards de dollars avec Apple",
+     "summary": "Selon HDFC Sky, Micron a pris 7,9 % après un accord de 8,5 milliards de dollars avec Apple pour fabriquer des puces mémoire aux États-Unis. Nvidia a gagné 3,41 % à 123,28 dollars et Meta 3,07 % ; Alphabet progresse de 1,31 %, tandis qu'Apple (−0,34 %) et Tesla (−0,72 %) reculent.",
+     "whyLabel": "À savoir",
+     "why": "Chiffres de clôture du 16 décembre ; l'accord Micron-Apple n'est rapporté que par cette source.",
+     "image": "",
+     "links": [
+      {
+       "label": "HDFC Sky",
+       "url": "https://hdfcsky.com/news/global-markets-today-december-17-2026-asia-rises-after-wall-street-rebound-oil-spikes-india-may-open-lower",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "Les marchés parient sur une hausse des taux de la Fed en janvier",
+     "summary": "Toujours selon HDFC Sky, les investisseurs anticipent de plus en plus une nouvelle hausse des taux de la Fed en janvier, ce qui inquiète pour la liquidité mondiale. Les ventes au détail américaines ont été stables en novembre et l'activité a ralenti en décembre.",
+     "whyLabel": "Le contexte",
+     "why": "Des taux plus élevés pèsent souvent sur les valeurs technologiques. Ceci n'est pas un conseil d'investissement.",
+     "image": "",
+     "links": [
+      {
+       "label": "HDFC Sky",
+       "url": "https://hdfcsky.com/news/global-markets-today-december-17-2026-asia-rises-after-wall-street-rebound-oil-spikes-india-may-open-lower",
+       "lang": "EN"
+      },
+      {
+       "label": "InvestingLive",
+       "url": "https://investinglive.com/stock-market-update/nikkei-jumps-more-than-2-as-chip-shares-rebound-but-foreign-investors-sell-korea/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "Le pétrole repart à la hausse : le Brent à 87,7 dollars",
+     "summary": "Le Brent a gagné 1,7 % à 87,7 dollars le baril et le WTI 1,7 % à 79,7 dollars, après presque 3 % la veille. Selon HDFC Sky, la hausse vient d'une baisse inattendue des stocks de brut américains et de nouvelles attaques de pétroliers dans le Golfe. Les compagnies aériennes ont reculé, selon La Nación.",
+     "whyLabel": "À savoir",
+     "why": "Un pétrole plus cher alimente les craintes d'inflation.",
+     "image": "",
+     "links": [
+      {
+       "label": "HDFC Sky",
+       "url": "https://hdfcsky.com/news/global-markets-today-december-17-2026-asia-rises-after-wall-street-rebound-oil-spikes-india-may-open-lower",
+       "lang": "EN"
+      },
+      {
+       "label": "La Nación",
+       "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-12162026-nid16122026/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Europe",
+     "title": "Mercredi : l'Europe recule pendant que Wall Street rebondit",
+     "summary": "Selon les données de clôture du 16 décembre, le CAC 40 a perdu 1,37 % à 8 012,95 points, le DAX 1,27 % et l'Euro Stoxx 50 0,99 %. L'Europe a ainsi manqué le rebond de la tech américaine, qui s'est joué après sa clôture.",
+     "whyLabel": "À savoir",
+     "why": "Les Bourses européennes pèsent peu de valeurs de puces comparées aux géants américains. Ceci n'est pas un conseil d'investissement.",
+     "image": "",
+     "links": [
+      {
+       "label": "La Nación",
+       "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-12162026-nid16122026/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Europe"
+    },
+    {
+     "category": "Asie",
+     "title": "Jeudi : le Nikkei bondit de près de 3 % dans le sillage de la tech américaine",
+     "summary": "Le Nikkei 225 a gagné 2,99 % à 59 765,96 points. Selon HDFC Sky, Taïwan (Taiex) a pris 3,4 % et la Corée du Sud (Kospi) 2 %. Les investisseurs asiatiques ont suivi le rebond des puces à Wall Street.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Les marchés asiatiques sont très liés aux fabricants de puces. Ceci n'est pas un conseil d'investissement.",
+     "image": "",
+     "links": [
+      {
+       "label": "HDFC Sky",
+       "url": "https://hdfcsky.com/news/global-markets-today-december-17-2026-asia-rises-after-wall-street-rebound-oil-spikes-india-may-open-lower",
+       "lang": "EN"
+      },
+      {
+       "label": "Kaohoon",
+       "url": "https://www.kaohooninternational.com/markets/596594",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    },
+    {
+     "category": "Asie",
+     "title": "Hong Kong à contre-courant : le Hang Seng recule de 0,77 %",
+     "summary": "Pendant que Tokyo, Taipei et Séoul montaient, l'indice Hang Seng a cédé 0,77 % à 21 956,81 points, selon les données de marché et Kaohoon. Selon InvestingLive, les investisseurs étrangers ont par ailleurs vendu des actions sud-coréennes et le rebond reste étroit, mené par les puces.",
+     "whyLabel": "À savoir",
+     "why": "Analystes prudents : trop tôt pour parler de reprise durable de la tech.",
+     "image": "",
+     "links": [
+      {
+       "label": "Kaohoon",
+       "url": "https://www.kaohooninternational.com/markets/596594",
+       "lang": "EN"
+      },
+      {
+       "label": "InvestingLive",
+       "url": "https://investinglive.com/stock-market-update/nikkei-jumps-more-than-2-as-chip-shares-rebound-but-foreign-investors-sell-korea/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    }
+   ],
+   "quick": [
+    {
+     "text": "Selon Kaohoon, la Corée du Sud gagne environ 1,7 à 1,9 % et le Nikkei environ 2,3 % en séance ; les sources varient légèrement sur l'ampleur exacte.",
+     "url": "https://www.kaohooninternational.com/markets/596594",
+     "lang": "EN"
+    },
+    {
+     "text": "Selon La Nación, les rendements des obligations du Trésor américain ont augmenté mercredi, et l'indice Nasdaq repasse en hausse depuis le début de l'année.",
+     "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-12162026-nid16122026/",
+     "lang": "EN"
+    }
+   ]
+  }
+ },
+ {
   "date": "2026-12-16",
   "intro": "Ce mercredi : OpenAI viserait une Bourse dès 2027, Anthropic entre dans le Nasdaq-100 et affirme avoir plus d'agents IA que d'employés, tandis que Google lance un modèle de musique et un modèle de décision. Mise à jour du soir : Anthropic, OpenAI et Meta dénoncent une opération russe de recrutement, Trump refuse un régulateur mondial de l'IA et le Pentagone demanderait 50 milliards de dollars pour le calcul.",
   "stories": [
