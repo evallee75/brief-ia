@@ -1,7 +1,7 @@
 window.EDITIONS = [
  {
   "date": "2026-12-17",
-  "intro": "Ce jeudi : Google lance une IA de cybersécurité et laissera les écoles couper l'IA dans sa recherche, quatre États américains attaquent en justice OpenAI et Anthropic, et Meta et Adobe renouvellent leurs outils de création.",
+  "intro": "Ce jeudi : Google lance une IA de cybersécurité et laissera les écoles couper l'IA dans sa recherche, quatre États américains attaquent en justice OpenAI et Anthropic, et Meta et Adobe renouvellent leurs outils de création. Mise à jour du soir : Anthropic négocierait 17 milliards de dollars pour financer des puces Nvidia, Meta plafonne le temps d'écran des ados et Character.AI est vendue pour 24,7 millions de dollars.",
   "stories": [
    {
     "category": "Cybersécurité",
@@ -59,6 +59,66 @@ window.EDITIONS = [
      {
       "label": "Procureur général du Rhode Island",
       "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "Anthropic négocierait 17 milliards de dollars pour acheter des puces Nvidia",
+    "summary": "Selon Bloomberg, relayé par Reuters, Anthropic discute d'un financement d'environ 17 milliards de dollars, via la plateforme de financement d'infrastructures IA de Nvidia. Goldman Sachs, Apollo et Blackstone figureraient parmi les prêteurs, et la signature est attendue début 2027.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "L'IA de pointe coûte des sommes colossales en puces et en centres de données, et ces besoins se financent de plus en plus par la dette.",
+    "image": "",
+    "links": [
+     {
+      "label": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Société",
+    "title": "Meta limitera par défaut le temps d'écran des ados à deux heures par jour",
+    "summary": "À partir de février, les adolescents américains sur Instagram et Facebook verront leur fil bloqué après deux heures de défilement quotidien. Meta ajoute aussi des rappels de pause, un « mode école » et un « mode nuit ».",
+    "whyLabel": "Le contexte",
+    "why": "Ces mesures font suite à un accord judiciaire de plusieurs milliards de dollars sur la protection des jeunes.",
+    "image": "https://www.engadget.com/img/gallery/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/l-intro-1797377819.jpg",
+    "links": [
+     {
+      "label": "Engadget",
+      "url": "https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Régulation",
+    "title": "Des entreprises chinoises cherchent encore à accéder aux puces Nvidia les plus avancées",
+    "summary": "Selon Reuters, Tencent et Alibaba exploreraient l'accès à distance à des puces Nvidia hébergées dans des centres de données américains. Des puces Blackwell, pourtant interdites à l'export, seraient proposées à Shenzhen et Hong Kong.",
+    "whyLabel": "À savoir",
+    "why": "Les restrictions américaines sur les puces sont régulièrement contournées, ce qui alimente le débat politique à Washington.",
+    "image": "",
+    "links": [
+     {
+      "label": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/chinese-companies-hunt-access-ai-chips-cat-and-mouse-game-with-us-2026-12-17/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "Character.AI : la vente de son activité pour 24,7 millions de dollars approuvée",
+    "summary": "Un juge américain des faillites a validé la vente de l'application et des robots conversationnels de Character.AI pour 24,7 millions de dollars. Selon Reuters, la société perdait plus de 8 millions de dollars par mois.",
+    "whyLabel": "En bref",
+    "why": "Un rappel que toutes les start-up de l'IA grand public ne trouvent pas leur modèle économique.",
+    "image": "",
+    "links": [
+     {
+      "label": "Reuters",
+      "url": "https://www.reuters.com/legal/government/characterai-gets-court-approval-sell-its-business-25-million-2026-12-16/",
       "lang": "EN"
      }
     ]
@@ -194,10 +254,15 @@ window.EDITIONS = [
     "text": "Anthropic publie en bêta publique un kit Rust pour que les développeurs utilisent Claude dans leurs programmes.",
     "url": "https://github.com/anthropics/anthropic-sdk-rust",
     "lang": "EN"
+   },
+   {
+    "text": "Cognition, l'éditeur de Devin, rachète la société de cybersécurité Zellic, son deuxième rachat du genre en moins de deux mois.",
+    "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+    "lang": "EN"
    }
   ],
   "markets": {
-   "intro": "Mercredi, Wall Street a fortement rebondi : le Nasdaq a gagné 1,48 % et le S&P 500 1,17 %, portés par les puces électroniques. L'Europe a reculé, puis l'Asie a suivi la hausse américaine jeudi.",
+   "intro": "Jeudi, vers 18 h, Wall Street s'envolait en séance : le Nasdaq gagnait environ 3,6 % et le S&P 500 environ 2,8 %, portés par les puces électroniques. L'Europe a clôturé en hausse malgré la hausse de taux de la BCE. Mercredi, le Nasdaq avait déjà rebondi de 1,48 %.",
    "indices": [
     {
      "name": "Nasdaq Composite",
@@ -237,30 +302,30 @@ window.EDITIONS = [
     {
      "name": "CAC 40",
      "region": "Europe",
-     "value": 8012.95,
-     "changePct": -1.37,
-     "session": "2026-12-16"
+     "value": 8074.45,
+     "changePct": 0.77,
+     "session": "2026-12-17"
     },
     {
      "name": "DAX",
      "region": "Europe",
-     "value": 24823.37,
-     "changePct": -1.27,
-     "session": "2026-12-16"
+     "value": 25175.51,
+     "changePct": 1.42,
+     "session": "2026-12-17"
     },
     {
      "name": "Euro Stoxx 50",
      "region": "Europe",
-     "value": 5948.72,
-     "changePct": -0.99,
-     "session": "2026-12-16"
+     "value": 6051.28,
+     "changePct": 1.72,
+     "session": "2026-12-17"
     },
     {
      "name": "Nikkei 225",
      "region": "Asie",
-     "value": 59765.96,
-     "changePct": 2.99,
-     "session": "2026-12-17"
+     "value": 58033.11,
+     "changePct": -0.28,
+     "session": "2026-12-16"
     },
     {
      "name": "Hang Seng",
@@ -322,6 +387,75 @@ window.EDITIONS = [
     }
    ],
    "stories": [
+    {
+     "category": "Nasdaq",
+     "title": "Jeudi : Wall Street s'envole en séance, le Nasdaq gagne plus de 3 %",
+     "summary": "Selon Yahoo Finance, vers 17 h 55 (heure de Paris), le Nasdaq gagnait environ 3,6 %, le S&P 500 environ 2,8 % et le Dow Jones environ 1,9 %. Les puces électroniques tirent la hausse, avec des chiffres de l'emploi américain meilleurs qu'attendu : 181 000 nouvelles demandes d'allocation chômage, contre 195 000 prévues.",
+     "whyLabel": "À savoir",
+     "why": "Chiffres en séance, susceptibles de changer d'ici la clôture.",
+     "image": "https://s.yimg.com/lo/mysterio/api/fc399706cbb38dcf2bd31ef46dc54a0dff0661bc97915b78ee173dc0c8e6741d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F10d0e8ea-54b7-4614-b7ec-b9b02034a780",
+     "links": [
+      {
+       "label": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Jeudi : Nvidia grimpe d'environ 10 % en séance, Micron annonce 25 milliards de dollars d'investissement",
+     "summary": "Selon Yahoo Finance, Nvidia gagnait environ 10 % en séance à 136 dollars. Micron, qui publie ses résultats après la clôture, annonce un investissement de 25 milliards de dollars dans un site d'assemblage de puces à New York, et Wolfspeed s'envole d'environ 30 %.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Les puces sont le moteur de la remontée de la tech après un mois de décembre difficile.",
+     "image": "",
+     "links": [
+      {
+       "label": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "Jeudi : la Banque centrale européenne relève son taux à 2,75 %",
+     "summary": "Selon Yahoo Finance, la BCE a relevé son taux de dépôt de 0,25 point, à 2,75 %, et relevé sa prévision d'inflation pour l'an prochain à 3,1 %, contre 2,5 % auparavant. Les actions européennes ont pourtant fini en hausse : CAC 40 +0,77 %, DAX +1,42 %, Euro Stoxx 50 +1,72 %.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Des taux plus élevés renchérissent les crédits, mais les marchés ont suivi le rebond de la tech américaine.",
+     "image": "",
+     "links": [
+      {
+       "label": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+       "lang": "EN"
+      },
+      {
+       "label": "The Company Chronicle",
+       "url": "https://thecompanychronicle.com/story/before-the-bell-december-17-2026",
+       "lang": "EN"
+      }
+     ],
+     "region": "Europe"
+    },
+    {
+     "category": "Asie",
+     "title": "Jeudi : Taïwan, Tokyo et Séoul en nette hausse, Hong Kong recule",
+     "summary": "Selon The Company Chronicle, Taïwan gagnait environ 3,8 %, le Nikkei 3,0 % et le Kospi sud-coréen 2,3 %, dans le sillage de la tech américaine. Hong Kong reculait de 0,4 %.",
+     "whyLabel": "À savoir",
+     "why": "Les marchés asiatiques de la tech suivent de près Wall Street.",
+     "image": "https://thecompanychronicle.com/assets/stories/before-the-bell-december-17-2026.png",
+     "links": [
+      {
+       "label": "The Company Chronicle",
+       "url": "https://thecompanychronicle.com/story/before-the-bell-december-17-2026",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    },
     {
      "category": "Nasdaq",
      "title": "Mercredi : le Nasdaq rebondit de 1,48 %, porté par les puces électroniques",
@@ -461,6 +595,11 @@ window.EDITIONS = [
     }
    ],
    "quick": [
+    {
+     "text": "Selon The Company Chronicle, le Brent évoluait vers 86,6 dollars avant l'ouverture, avec des informations non confirmées de pétroliers en feu près du détroit d'Ormuz.",
+     "url": "https://thecompanychronicle.com/story/before-the-bell-december-17-2026",
+     "lang": "EN"
+    },
     {
      "text": "Selon Kaohoon, la Corée du Sud gagne environ 1,7 à 1,9 % et le Nikkei environ 2,3 % en séance ; les sources varient légèrement sur l'ampleur exacte.",
      "url": "https://www.kaohooninternational.com/markets/596594",
