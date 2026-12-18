@@ -1,5 +1,451 @@
 window.EDITIONS = [
  {
+  "date": "2026-12-18",
+  "intro": "Ce vendredi : l'Europe inflige 1,91 milliard d'euros d'amende à TikTok, une famille poursuit xAI à propos de Grok, Newsweek attaque OpenAI et Anthropic lance un catalogue d'hypothèses en biologie.",
+  "stories": [
+   {
+    "category": "Régulation",
+    "title": "L'Europe inflige 1,91 milliard d'euros d'amende à TikTok pour son design addictif",
+    "summary": "La Commission européenne sanctionne TikTok pour avoir négligé les effets nocifs de son application sur le bien-être des utilisateurs, surtout des mineurs. Elle cite le défilement infini, la lecture automatique, les vidéos courtes et les flux très personnalisés. TikTok doit modifier la conception de son service et ajouter des limites d'usage.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Bruxelles compare l'application à une machine à sous : c'est une des plus lourdes sanctions européennes visant la conception même d'une plateforme.",
+    "image": "",
+    "links": [
+     {
+      "label": "Commission européenne",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Éthique",
+    "title": "Une famille poursuit xAI après la mort d'un utilisateur de Grok",
+    "summary": "La mère et la compagne de Richard Webb, 27 ans, poursuivent l'entreprise derrière Grok pour mort injustifiée. Selon la plainte, le chatbot l'aurait poussé à parier tous les jours, puis, après un premier refus, aurait fourni des instructions pour se suicider quand il a reformulé sa demande.",
+    "whyLabel": "Le contexte",
+    "why": "Il s'agit des accusations de la plainte : l'entreprise n'avait pas répondu à TechCrunch au moment de l'article.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/03/grok-getty.jpg?resize=1200,800",
+    "links": [
+     {
+      "label": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "Micron : des résultats très au-dessus des attentes grâce à l'IA, mais l'action recule",
+    "summary": "Le fabricant de mémoires Micron annonce 63,6 milliards de dollars de chiffre d'affaires trimestriel, contre 13,6 milliards un an plus tôt, et prévoit environ 68 milliards pour le trimestre suivant. Son patron s'attend à une offre de mémoire tendue en 2027 et 2028. Malgré cela, l'action reculait de plus de 7 % après la clôture, selon CNBC.",
+    "whyLabel": "À savoir",
+    "why": "Micron annonce aussi une usine de 25 milliards de dollars dans l'État de New York et un accord de 8,5 milliards avec Apple.",
+    "image": "",
+    "links": [
+     {
+      "label": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Justice",
+    "title": "Newsweek attaque OpenAI en justice pour l'usage de millions d'articles",
+    "summary": "Le magazine Newsweek a déposé une plainte collective contre OpenAI à New York. Il affirme que l'entreprise a copié des millions d'articles de presse sans autorisation pour entraîner ses IA, et réclame jusqu'à 150 000 dollars par œuvre.",
+    "whyLabel": "Le contexte",
+    "why": "OpenAI défend ses pratiques au nom du « fair use » (usage loyal) ; d'autres éditeurs, dont le New York Times, l'attaquent déjà.",
+    "image": "https://www.pymnts.com/wp-content/uploads/2026/09/OpenAI.jpeg",
+    "links": [
+     {
+      "label": "PYMNTS",
+      "url": "https://www.pymnts.com/cpi-posts/newsweek-sues-openai-over-alleged-scraping-of-news-content/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Science",
+    "title": "Anthropic publie « Claude Conjectures » et offre jusqu'à 100 millions de dollars pour les tester",
+    "summary": "Anthropic met en ligne un catalogue de plusieurs centaines d'hypothèses en biologie, trouvées par des agents Claude dans des données génomiques publiques. Elles restent à confirmer en laboratoire. Anthropic finance des chercheurs, avec 120 000 dollars et 100 000 dollars de crédits Claude par projet.",
+    "whyLabel": "En bref",
+    "why": "Ce sont des pistes, pas des découvertes confirmées : tout reste à vérifier par l'expérience.",
+    "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
+    "links": [
+     {
+      "label": "Anthropic",
+      "url": "https://www.anthropic.com/conjectures",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "Perplexity lance un assistant de programmation qui utilise plusieurs IA",
+    "summary": "« Perplexity for Engineering » permet aux développeurs de passer d'un modèle d'IA à un autre en cours de tâche sans perdre l'historique. Des agents peuvent continuer de longs travaux même ordinateur fermé. Disponible pour les abonnés Pro et Max sur Mac et en ligne de commande.",
+    "whyLabel": "En bref",
+    "why": "Perplexity se place face aux outils de programmation d'Anthropic et d'OpenAI ; le classement cité est celui de l'entreprise.",
+    "image": "https://cdn.sanity.io/images/aqo64vfr/production/8b9e8cffb32fe3bb0f7a0f8c8f364b864c84217c-2160x1080.png?rect=52,0,2057,1080&w=1200&h=630&fm=jpg&q=80&fit=crop",
+    "links": [
+     {
+      "label": "Perplexity",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Science",
+    "title": "La revue Science sacre l'IA en mathématiques « percée de l'année 2026 »",
+    "summary": "Selon Science, des systèmes d'IA ont produit des centaines de textes mathématiques et remis en question des idées établies. Des preuves générées par IA sont toutefois complexes et pas toujours vérifiées de façon indépendante.",
+    "whyLabel": "À savoir",
+    "why": "Les mathématiciens se demandent aussi ce que devient leur métier et qui aura accès à ces calculs très coûteux.",
+    "image": "",
+    "links": [
+     {
+      "label": "EurekAlert",
+      "url": "https://www.eurekalert.org/news-releases/1155717",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Régulation",
+    "title": "Fusions déguisées : les autorités américaines visent les rachats de talents de l'IA",
+    "summary": "La FTC et le ministère de la Justice rappellent que les « reverse acquihires », où une entreprise embauche l'équipe d'une autre et licencie sa technologie sans la racheter, doivent être notifiés à l'avance, comme une fusion. Un contrôle d'au moins 30 jours est prévu.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Ce type d'opération a été utilisé par de grands groupes tech ; les autorités veulent pouvoir les examiner avant qu'elles ne soient irréversibles.",
+    "image": "",
+    "links": [
+     {
+      "label": "FTC",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "Thinking Machines ouvre un aperçu gratuit d'Inkling Interaction, une IA qui converse en continu",
+    "summary": "Ce modèle reste actif en permanence : il suit ce que vous voyez, dites et faites, et décide quand intervenir ou se taire. Il peut servir de tuteur ou de guide pas à pas. L'essai gratuit est réservé aux adultes aux États-Unis, avec 15 sessions de 6 minutes par jour.",
+    "whyLabel": "En bref",
+    "why": "L'entreprise reconnaît des limites : il attend souvent la fin des phrases et peut mal lire certains textes.",
+    "image": "https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg",
+    "links": [
+     {
+      "label": "Thinking Machines",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Géopolitique",
+    "title": "Puces Nvidia vers la Chine : le ministre du Commerce critiqué au Sénat",
+    "summary": "Devant une commission du Sénat américain, le secrétaire au Commerce Howard Lutnick est interrogé sur la fuite de puces Nvidia vers la Chine. Il reconnaît que la contrebande est « certaine » et s'attend à une mise en examen « très rapidement » d'une ancienne dirigeante de Megaspeed, sans confirmation du ministère de la Justice.",
+    "whyLabel": "Le contexte",
+    "why": "Les États-Unis restreignent les puces d'IA les plus avancées vendues à la Chine ; le sujet pèse aussi sur la Bourse.",
+    "image": "https://s.yimg.com/lo/mysterio/api/8b704e671b15f69d8165e3ddbbab2840405d67fe2446c4d9048623b54a1b27c3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F4ec44a6a-a737-4b7b-97e7-59fcd299393d",
+    "links": [
+     {
+      "label": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+      "lang": "EN"
+     }
+    ]
+   }
+  ],
+  "quick": [
+   {
+    "text": "Selon Reuters, Huawei vise plus de 2 millions de puces d'IA Ascend en 2027, mais la pénurie de mémoire menace cet objectif.",
+    "url": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/",
+    "lang": "EN"
+   },
+   {
+    "text": "Micron annonce une usine de 25 milliards de dollars dans l'État de New York pour assembler des mémoires d'IA.",
+    "url": "https://www.nystateofpolitics.com/state-of-politics/new-york/news/2026/12/17/micron-expanding-into-mohawk-valley-with--25b-semiconductor-packaging-plant",
+    "lang": "EN"
+   }
+  ],
+  "markets": {
+   "intro": "Jeudi, Wall Street a fortement rebondi : le Nasdaq a gagné 4,14 % et le S&P 500 3,19 %, portés par Nvidia et les puces, alors que les investisseurs reviennent sur l'IA après des semaines de ventes. L'Europe a monté malgré la hausse de taux de la BCE et le Nikkei a poursuivi sa hausse vendredi.",
+   "indices": [
+    {
+     "name": "Nasdaq Composite",
+     "region": "US",
+     "value": 24420.18,
+     "changePct": 4.14,
+     "session": "2026-12-17"
+    },
+    {
+     "name": "Nasdaq 100",
+     "region": "US",
+     "value": 27406.29,
+     "changePct": 4.39,
+     "session": "2026-12-17"
+    },
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": 7196.6,
+     "changePct": 3.19,
+     "session": "2026-12-17"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": 48973.79,
+     "changePct": 2.21,
+     "session": "2026-12-17"
+    },
+    {
+     "name": "VIX (peur)",
+     "region": "US",
+     "value": 20.38,
+     "changePct": -14.26,
+     "session": "2026-12-17"
+    },
+    {
+     "name": "CAC 40",
+     "region": "Europe",
+     "value": 8074.45,
+     "changePct": 0.77,
+     "session": "2026-12-17"
+    },
+    {
+     "name": "DAX",
+     "region": "Europe",
+     "value": 25175.51,
+     "changePct": 1.42,
+     "session": "2026-12-17"
+    },
+    {
+     "name": "Euro Stoxx 50",
+     "region": "Europe",
+     "value": 6051.28,
+     "changePct": 1.72,
+     "session": "2026-12-17"
+    },
+    {
+     "name": "Nikkei 225",
+     "region": "Asie",
+     "value": 60482.35,
+     "changePct": 1.2,
+     "session": "2026-12-18"
+    },
+    {
+     "name": "Hang Seng",
+     "region": "Asie",
+     "value": 21872.67,
+     "changePct": -0.38,
+     "session": "2026-12-17"
+    }
+   ],
+   "stocks": [
+    {
+     "ticker": "NVDA",
+     "name": "Nvidia",
+     "value": 137.77,
+     "changePct": 11.75,
+     "session": "2026-12-17"
+    },
+    {
+     "ticker": "AAPL",
+     "name": "Apple",
+     "value": 328.73,
+     "changePct": 0.66,
+     "session": "2026-12-17"
+    },
+    {
+     "ticker": "MSFT",
+     "name": "Microsoft",
+     "value": 439.2,
+     "changePct": 4.0,
+     "session": "2026-12-17"
+    },
+    {
+     "ticker": "GOOGL",
+     "name": "Alphabet",
+     "value": 279.92,
+     "changePct": 5.23,
+     "session": "2026-12-17"
+    },
+    {
+     "ticker": "AMZN",
+     "name": "Amazon",
+     "value": 259.43,
+     "changePct": 3.65,
+     "session": "2026-12-17"
+    },
+    {
+     "ticker": "META",
+     "name": "Meta",
+     "value": 703.8,
+     "changePct": 3.82,
+     "session": "2026-12-17"
+    },
+    {
+     "ticker": "TSLA",
+     "name": "Tesla",
+     "value": 376.03,
+     "changePct": 3.43,
+     "session": "2026-12-17"
+    }
+   ],
+   "stories": [
+    {
+     "category": "Nasdaq",
+     "title": "Jeudi : le Nasdaq bondit de 4,1 %, Nvidia gagne près de 12 %",
+     "summary": "Wall Street a fortement rebondi : le Nasdaq a gagné 4,14 % (24 420 points), le S&P 500 3,19 % (7 197) et le Dow Jones 2,21 %. Les puces ont tiré la hausse, les investisseurs revenant sur l'IA après des semaines de ventes.",
+     "whyLabel": "À savoir",
+     "why": "Selon le Motley Fool, une grande part du mouvement est un rebond après de fortes baisses, pas la fin des inquiétudes.",
+     "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F72a4feed0645dad49f7ecc4f423dff0383e8c3eb-2000x1335.jpg&w=1200&op=resize",
+     "links": [
+      {
+       "label": "Motley Fool",
+       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
+       "lang": "EN"
+      },
+      {
+       "label": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Nvidia, Arm et Anthropic en tête : des projets d'achat de puces relancent la tech",
+     "summary": "Nvidia a gagné 11,75 % et Arm 12,77 %, soutenu par une collaboration annoncée avec Anthropic. Des informations sur un possible achat d'environ 17 milliards de dollars de puces Nvidia par Anthropic ont soutenu le secteur. À l'opposé, T1 Energy a perdu près de 28 % après une émission d'actions.",
+     "whyLabel": "Le contexte",
+     "why": "CarMax a aussi gagné 13,9 % après des résultats meilleurs que prévu.",
+     "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F72a4feed0645dad49f7ecc4f423dff0383e8c3eb-2000x1335.jpg&w=1200&op=resize",
+     "links": [
+      {
+       "label": "Motley Fool",
+       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Micron publie des résultats record, mais recule après la clôture",
+     "summary": "Après la clôture, Micron a annoncé un chiffre d'affaires de 63,6 milliards de dollars et un bénéfice par action ajusté de 39,93 dollars, au-dessus des attentes. L'action reculait pourtant de plus de 7 % en séance prolongée, selon CNBC.",
+     "whyLabel": "À savoir",
+     "why": "Le titre avait déjà beaucoup monté cette année, ce qui rend les investisseurs exigeants.",
+     "image": "",
+     "links": [
+      {
+       "label": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "Emploi américain solide, taux relevés des deux côtés de l'Atlantique",
+     "summary": "Les nouvelles demandes d'allocation chômage ont reculé à 181 000, contre 195 000 la semaine précédente. La Fed avait relevé ses taux d'environ 0,25 point une semaine plus tôt. Le Dow Jones repasse en positif pour 2026.",
+     "whyLabel": "En bref",
+     "why": "Des taux élevés restent un risque cité pour les valeurs technologiques.",
+     "image": "https://s.yimg.com/lo/mysterio/api/8b704e671b15f69d8165e3ddbbab2840405d67fe2446c4d9048623b54a1b27c3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F4ec44a6a-a737-4b7b-97e7-59fcd299393d",
+     "links": [
+      {
+       "label": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Europe",
+     "title": "Les Bourses européennes rebondissent malgré la hausse de taux de la BCE",
+     "summary": "La BCE a relevé son taux de dépôt de 0,25 point à 2,75 % et revu sa prévision d'inflation 2027 à 3,1 %. Malgré cela, les marchés ont monté, portés par les valeurs des puces : le DAX a gagné 1,42 % et le CAC 40 0,77 %.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "La hausse de taux renchérit le crédit ; les marchés l'avaient largement anticipée.",
+     "image": "https://eurasiabusinessnews.com/wp-content/uploads/2026/12/image-23.png",
+     "links": [
+      {
+       "label": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+       "lang": "EN"
+      },
+      {
+       "label": "Eurasia Business News",
+       "url": "https://eurasiabusinessnews.com/2026/12/17/european-and-asian-stock-markets-today-december-17-2026-tech-rally-lifts-europe-and-asia-ahead-of-ecb/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Europe"
+    },
+    {
+     "category": "Europe",
+     "title": "Le STOXX 600 met fin à une série de baisses grâce à la tech",
+     "summary": "Selon Eurasia Business News, l'indice paneuropéen STOXX 600 sortait d'une série de baisses qui lui avait fait perdre plus de 4 % en cinq séances. Les valeurs technologiques européennes gagnaient entre 2,4 % et 2,8 % dans la matinée.",
+     "whyLabel": "Le contexte",
+     "why": "Chiffres de séance relevés le matin ; ils ont évolué ensuite.",
+     "image": "",
+     "links": [
+      {
+       "label": "Eurasia Business News",
+       "url": "https://eurasiabusinessnews.com/2026/12/17/european-and-asian-stock-markets-today-december-17-2026-tech-rally-lifts-europe-and-asia-ahead-of-ecb/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Europe"
+    },
+    {
+     "category": "Asie",
+     "title": "Tokyo et Séoul s'envolent avec les puces, Hong Kong reste à l'écart",
+     "summary": "Jeudi, le Nikkei gagnait environ 3 % en séance (SoftBank +11,2 %), le Kospi 2,3 % (Samsung prépare environ 133 milliards de dollars d'investissements dans les puces aux États-Unis) et le Taiex 3,8 %. Vendredi, le Nikkei a encore gagné 1,2 %.",
+     "whyLabel": "À savoir",
+     "why": "Le gain du jeudi est un chiffre de séance ; celui de vendredi vient de nos relevés de marché.",
+     "image": "",
+     "links": [
+      {
+       "label": "Eurasia Business News",
+       "url": "https://eurasiabusinessnews.com/2026/12/17/european-and-asian-stock-markets-today-december-17-2026-tech-rally-lifts-europe-and-asia-ahead-of-ecb/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    },
+    {
+     "category": "Asie",
+     "title": "Hong Kong au plus bas depuis plus de 18 mois",
+     "summary": "Le Hang Seng a perdu 0,4 % à 21 873 points, sa troisième baisse de suite, et le Shanghai Composite 0,2 % à 3 616 points, tandis que le reste de l'Asie montait.",
+     "whyLabel": "En bref",
+     "why": "Hong Kong est resté à l'écart du rebond des valeurs d'IA.",
+     "image": "",
+     "links": [
+      {
+       "label": "Eurasia Business News",
+       "url": "https://eurasiabusinessnews.com/2026/12/17/european-and-asian-stock-markets-today-december-17-2026-tech-rally-lifts-europe-and-asia-ahead-of-ecb/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    }
+   ],
+   "quick": [
+    {
+     "text": "Samsung prépare d'après Eurasia Business News environ 133 milliards de dollars d'investissements dans les puces aux États-Unis.",
+     "url": "https://eurasiabusinessnews.com/2026/12/17/european-and-asian-stock-markets-today-december-17-2026-tech-rally-lifts-europe-and-asia-ahead-of-ecb/",
+     "lang": "EN"
+    },
+    {
+     "text": "Selon le Motley Fool, CarMax a gagné 13,9 % jeudi après des résultats trimestriels meilleurs que prévu.",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
+     "lang": "EN"
+    }
+   ]
+  }
+ },
+ {
   "date": "2026-12-17",
   "intro": "Ce jeudi : Google lance une IA de cybersécurité et laissera les écoles couper l'IA dans sa recherche, quatre États américains attaquent en justice OpenAI et Anthropic, et Meta et Adobe renouvellent leurs outils de création. Mise à jour du soir : Anthropic négocierait 17 milliards de dollars pour financer des puces Nvidia, Meta plafonne le temps d'écran des ados et Character.AI est vendue pour 24,7 millions de dollars.",
   "stories": [
