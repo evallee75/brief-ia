@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "intro": "Ce vendredi : l'Europe inflige 1,91 milliard d'euros d'amende à TikTok, une famille poursuit xAI à propos de Grok, Newsweek attaque OpenAI et Anthropic lance un catalogue d'hypothèses en biologie.",
+  "intro": "Ce vendredi : l'Europe inflige 1,91 milliard d'euros d'amende à TikTok, une famille poursuit xAI à propos de Grok, Newsweek attaque OpenAI et Anthropic lance un catalogue d'hypothèses en biologie. Mise à jour du soir : OpenAI repousse son enceinte connectée, Google ferme ses outils publicitaires aux agents IA, ChatGPT arrive sur l'Apple Watch et Mistral publie deux nouveaux modèles ouverts.",
   "stories": [
     {
       "category": "Régulation",
@@ -43,6 +43,76 @@
         {
           "label": "CNBC",
           "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Business",
+      "title": "OpenAI repousse le lancement de son enceinte connectée",
+      "summary": "Selon The Information, relayé par SiliconANGLE, OpenAI visait février 2027 pour son premier appareil, une enceinte compacte qui fonctionne comme le mode vocal de ChatGPT. Le lancement est reporté à mars ou avril au plus tôt, à cause de problèmes d'approvisionnement.",
+      "whyLabel": "Le contexte",
+      "why": "Un fournisseur habituel d'Apple hésiterait à vendre des composants à OpenAI, qui est en procès avec Apple.",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Image-1.png",
+      "links": [
+        {
+          "label": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Régulation",
+      "title": "Google interdira aux agents IA d'utiliser ses outils publicitaires sans autorisation",
+      "summary": "À partir de janvier 2027, les IA qui agissent à la place d'un humain et les navigateurs autonomes ne pourront plus accéder aux plateformes publicitaires de Google sans permission explicite. Google recommande de passer par ses interfaces officielles (API).",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "C'est l'un des premiers grands acteurs à encadrer l'accès des agents IA à ses services.",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
+      "links": [
+        {
+          "label": "The Decoder",
+          "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027",
+          "lang": "EN"
+        },
+        {
+          "label": "AI Agent News",
+          "url": "https://aiagentnews.io/stories/google-to-bar-ai-agents-and-autonomous-browsers-from-its-ad-platforms-in-january",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Produits",
+      "title": "ChatGPT arrive sur l'Apple Watch avec ses assistants « Dots »",
+      "summary": "OpenAI lance sa première application pour Apple Watch. Elle permet d'écrire, d'appeler et de retrouver ses conversations avec ses assistants personnels « Dots », et fonctionne avec Maison, Contacts, Rappels et Alarmes.",
+      "whyLabel": "À savoir",
+      "why": "Réservée aux abonnés Plus, Pro et Business ; les utilisateurs gratuits n'y ont pas accès.",
+      "image": "https://imgs.etvbharat.com/etvbharat/prod-images/18-12-2026/1200-675-28377879-657-28377879-1797589493215.jpg",
+      "links": [
+        {
+          "label": "ETV Bharat",
+          "url": "https://www.etvbharat.com/en/technology/chatgpt-dots-apple-watch-gemini-embeddinggemma-for-biomedicine-gemini-3-8-live-gemini-3-5-transcribe-claude-voice-mode-update-enn26121802913",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Produits",
+      "title": "Mistral lance deux nouveaux modèles ouverts, Mistral 5 Nano et Flash",
+      "summary": "L'entreprise française, avec Nvidia, publie en préversion deux modèles dont les poids sont ouverts. Le plus petit tient sur un seul processeur graphique Nvidia et les deux comprennent texte et images.",
+      "whyLabel": "En bref",
+      "why": "La licence limite l'usage par les grandes entreprises et les hébergeurs commerciaux d'IA.",
+      "image": "https://huggingnews.com/og/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7.png?v=1n4q0s7",
+      "links": [
+        {
+          "label": "HuggingNews",
+          "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+          "lang": "EN"
+        },
+        {
+          "label": "ETV Bharat",
+          "url": "https://www.etvbharat.com/en/technology/chatgpt-dots-apple-watch-gemini-embeddinggemma-for-biomedicine-gemini-3-8-live-gemini-3-5-transcribe-claude-voice-mode-update-enn26121802913",
           "lang": "EN"
         }
       ]
@@ -163,10 +233,20 @@
       "text": "Micron annonce une usine de 25 milliards de dollars dans l'État de New York pour assembler des mémoires d'IA.",
       "url": "https://www.nystateofpolitics.com/state-of-politics/new-york/news/2026/12/17/micron-expanding-into-mohawk-valley-with--25b-semiconductor-packaging-plant",
       "lang": "EN"
+    },
+    {
+      "text": "Selon CNBC, Nvidia demande aux fournisseurs de cloud IA de signaler les violations présumées des contrôles à l'exportation américains.",
+      "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+      "lang": "EN"
+    },
+    {
+      "text": "Selon Reuters, Qualcomm confirme des suppressions d'emplois dans le monde, dont environ 5 % des effectifs data-center issus d'Alphawave.",
+      "url": "https://www.reuters.com/business/world-at-work/qualcomm-confirms-it-is-cutting-jobs-2026-12-18/",
+      "lang": "EN"
     }
   ],
   "markets": {
-    "intro": "Jeudi, Wall Street a fortement rebondi : le Nasdaq a gagné 4,14 % et le S&P 500 3,19 %, portés par Nvidia et les puces, alors que les investisseurs reviennent sur l'IA après des semaines de ventes. L'Europe a monté malgré la hausse de taux de la BCE et le Nikkei a poursuivi sa hausse vendredi.",
+    "intro": "Vendredi, vers 18 h, Wall Street était en hausse en séance (Dow Jones +1,4 %, S&P 500 +1,3 %, Nasdaq +1,4 % vers 11 h 30 à New York), malgré le recul de Micron et de Nike ; l'Europe a clôturé en hausse et l'Asie aussi. Les chiffres de la fiche sont ceux de jeudi, où le Nasdaq avait bondi de 4,14 % grâce à Nvidia et aux puces.",
     "indices": [
       {
         "name": "Nasdaq Composite",
@@ -206,30 +286,30 @@
       {
         "name": "CAC 40",
         "region": "Europe",
-        "value": 8074.45,
-        "changePct": 0.77,
-        "session": "2026-12-17"
+        "value": 8154.31,
+        "changePct": 0.99,
+        "session": "2026-12-18"
       },
       {
         "name": "DAX",
         "region": "Europe",
-        "value": 25175.51,
-        "changePct": 1.42,
-        "session": "2026-12-17"
+        "value": 25464.88,
+        "changePct": 1.15,
+        "session": "2026-12-18"
       },
       {
         "name": "Euro Stoxx 50",
         "region": "Europe",
-        "value": 6051.28,
-        "changePct": 1.72,
-        "session": "2026-12-17"
+        "value": 6120.59,
+        "changePct": 1.15,
+        "session": "2026-12-18"
       },
       {
         "name": "Nikkei 225",
         "region": "Asie",
-        "value": 60482.35,
-        "changePct": 1.2,
-        "session": "2026-12-18"
+        "value": 59765.96,
+        "changePct": 2.99,
+        "session": "2026-12-17"
       },
       {
         "name": "Hang Seng",
@@ -291,6 +371,96 @@
       }
     ],
     "stories": [
+      {
+        "category": "Tech US",
+        "title": "Vendredi : Micron et Nike pèsent sur Wall Street en début de séance",
+        "summary": "Selon Reuters, Micron perdait environ 6 % avant l'ouverture : malgré des résultats au-dessus des attentes, la prévision de chiffre d'affaires du trimestre suivant (68 milliards de dollars) déçoit certains analystes. Nvidia, AMD et Intel reculaient aussi après la forte hausse de la veille.",
+        "whyLabel": "À savoir",
+        "why": "Après le rebond de jeudi, les investisseurs prennent une partie de leurs gains dans les puces.",
+        "image": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/18/2026-12-18T105339Z_1_LYNXNPEMBH10J_RTROPTP_3_USA-STOCKS.JPG",
+        "links": [
+          {
+            "label": "Reuters via WHBL",
+            "url": "https://whbl.com/2026/12/18/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results/",
+            "lang": "EN"
+          },
+          {
+            "label": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "S&P 500",
+        "title": "Vendredi : Wall Street en hausse en séance, pour la troisième journée de suite",
+        "summary": "Selon Yahoo Finance, vers 11 h 30 (heure de New York), le Dow Jones gagnait 1,4 %, le S&P 500 1,3 % et le Nasdaq 1,4 %. Le rendement des obligations américaines à 10 ans montait à 4,98 % et le dollar restait proche de son plus haut depuis début 2025.",
+        "whyLabel": "Le contexte",
+        "why": "La confiance des consommateurs américains (Michigan) progresse à 56,4, un plus haut depuis dix mois.",
+        "image": "https://s.yimg.com/lo/mysterio/api/d83aac9828642da36276f57bd5259a545ced5339c73ce3a4fe2de02acdece3a5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F3e85c52c-f529-4020-8ceb-da83e9ebed9c",
+        "links": [
+          {
+            "label": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Tech US",
+        "title": "Vendredi : Nike chute, la Chine pèse sur ses ventes",
+        "summary": "Selon Yahoo Finance, le chiffre d'affaires de Nike a reculé de 11 % au trimestre et ses ventes en Chine de 29 %. L'action perdait environ 4 % en séance.",
+        "whyLabel": "En bref",
+        "why": "Reuters note le plus fort recul des ventes en Chine depuis que Nike publie ce chiffre séparément.",
+        "image": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/18/2026-12-18T105339Z_1_LYNXNPEMBH10J_RTROPTP_3_USA-STOCKS.JPG",
+        "links": [
+          {
+            "label": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+            "lang": "EN"
+          },
+          {
+            "label": "Reuters via WHBL",
+            "url": "https://whbl.com/2026/12/18/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results/",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Europe",
+        "title": "Vendredi : l'Europe termine en hausse, dans le sillage de la tech américaine",
+        "summary": "D'après nos données de marché, le CAC 40 gagnait environ 1 % (8 154 points), le DAX et l'Euro Stoxx 50 environ 1,15 %. À la mi-séance, selon Edge Consultancy, les neuf grands indices européens suivis étaient tous en hausse.",
+        "whyLabel": "À savoir",
+        "why": "La source ne précise pas la cause de la hausse du jour.",
+        "image": "https://edgeconsultancykw.com/wp-content/uploads/edge-og/og-20125.png?v=1797604283",
+        "links": [
+          {
+            "label": "Edge Consultancy",
+            "url": "https://edgeconsultancykw.com/europe-market-wrap-18-december-2026/",
+            "lang": "EN"
+          }
+        ],
+        "region": "Europe"
+      },
+      {
+        "category": "Asie",
+        "title": "Vendredi : Tokyo à 60 482 points, l'Asie monte avec la tech",
+        "summary": "Selon Baystreet, le Nikkei a gagné 1,2 % à 60 482 points et le Hang Seng 0,6 % à 22 007 points. Taïwan (+0,4 %) et l'Australie (+0,7 %) progressent aussi ; Séoul et Shanghai finissent légèrement en baisse.",
+        "whyLabel": "Le contexte",
+        "why": "L'optimisme sur les dépenses d'infrastructure en IA nourrit les espoirs d'un « rallye de Noël ».",
+        "image": "http://baystreet.ca/images/articlegroups/original/11/foreignmarkets1.jpg",
+        "links": [
+          {
+            "label": "Baystreet",
+            "url": "https://baystreet.ca/foreignmarketwrap/5089/Asia-Uniformly-Up-to-End-Week",
+            "lang": "EN"
+          }
+        ],
+        "region": "Asie"
+      },
       {
         "category": "Nasdaq",
         "title": "Jeudi : le Nasdaq bondit de 4,1 %, Nvidia gagne près de 12 %",
@@ -431,6 +601,16 @@
       }
     ],
     "quick": [
+      {
+        "text": "Selon Yahoo Finance, le bitcoin est repassé sous 45 000 dollars vendredi, effaçant environ la moitié de la hausse de jeudi.",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+        "lang": "EN"
+      },
+      {
+        "text": "Selon Yahoo Finance, Sandisk perdait environ 6 % avant l'ouverture après des propos de son PDG sur la mémoire NAND ; AMD, Broadcom et Intel reculaient aussi.",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+        "lang": "EN"
+      },
       {
         "text": "Samsung prépare d'après Eurasia Business News environ 133 milliards de dollars d'investissements dans les puces aux États-Unis.",
         "url": "https://eurasiabusinessnews.com/2026/12/17/european-and-asian-stock-markets-today-december-17-2026-tech-rally-lifts-europe-and-asia-ahead-of-ecb/",
