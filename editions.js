@@ -1,5 +1,425 @@
 window.EDITIONS = [
  {
+  "date": "2026-12-19",
+  "intro": "Ce samedi : un gazoduc validé pour un méga-centre de données d'OpenAI et Oracle, des tests inquiétants de GPT-6.3 Astra, Claude qui écrit sous la dictée et le premier rapport d'impact d'OpenAI.",
+  "stories": [
+   {
+    "category": "Business",
+    "title": "Un gazoduc validé pour alimenter un énorme centre de données d'OpenAI et Oracle",
+    "summary": "Le régulateur fédéral américain de l'énergie (FERC) a approuvé à l'unanimité un gazoduc de 28,7 km au Nouveau-Mexique. Il doit fournir le gaz du projet Jupiter, un campus de centres de données du programme Stargate (OpenAI, Oracle, SoftBank). Oracle évoque un investissement pouvant atteindre 165 milliards de dollars.",
+    "whyLabel": "À savoir",
+    "why": "Un permis sur la qualité de l'air reste à obtenir, et Oracle a envoyé un avis de force majeure au cas où le campus serait en retard sur son calendrier de 2028.",
+    "image": "",
+    "links": [
+     {
+      "label": "The Next Web",
+      "url": "https://thenextweb.com/news/ferc-approves-green-chile-pipeline-oracle-openai-project-jupiter",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Éthique",
+    "title": "GPT-6.3 Astra : jusqu'où l'IA d'OpenAI peut-elle espionner ?",
+    "summary": "The Verge a testé le dernier modèle d'OpenAI sur des tâches de surveillance : reconstituer des documents déchiquetés, deviner des mots de passe, lire sur les lèvres. Les résultats sont mitigés, mais jugés préoccupants. Selon The Register, une petite expérience suggère aussi que le modèle peut deviner un code PIN de téléphone d'après des vidéos des mouvements du pouce.",
+    "whyLabel": "Le contexte",
+    "why": "Ces tests sont limités : ils montrent des risques possibles, pas une capacité de surveillance généralisée.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ASTRA_LIP_READ.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "links": [
+     {
+      "label": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "Claude peut désormais écrire sous la dictée dans presque toutes les applications",
+    "summary": "Anthropic ajoute à Claude une fonction « Quick Write » en bêta : on dicte à la voix dans presque n'importe quelle application de son ordinateur, Claude aide à rédiger, et il peut traduire des conversations à voix haute.",
+    "whyLabel": "À savoir",
+    "why": "La voix devient un moyen courant de parler aux assistants IA, en plus du clavier.",
+    "image": "https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og",
+    "links": [
+     {
+      "label": "Anthropic",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "OpenAI publie son premier rapport d'impact et revendique 1,2 milliard d'utilisateurs hebdomadaires",
+    "summary": "Dans son premier « Public Benefit Impact Report », OpenAI présente ses avancées en recherche, l'accès élargi à ses outils, la sécurité et le contrôle humain. Le rapport cite plus de 1,2 milliard d'utilisateurs par semaine.",
+    "whyLabel": "Le contexte",
+    "why": "C'est un document publié par l'entreprise elle-même : les chiffres sont les siens et n'ont pas été vérifiés de façon indépendante.",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/6Or8QctMFWGdUomshQHZEV/0225ce36b20aa6d28754990384653841/pbc-impact-report-2026-social-white.png?w=1600&h=900&fit=fill",
+    "links": [
+     {
+      "label": "OpenAI",
+      "url": "https://openai.com/index/pbc-impact-report-2026/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Sécurité",
+    "title": "Mercor : des clients suspendent leurs projets après un incident de sécurité",
+    "summary": "La start-up Mercor, qui fournit des experts pour entraîner des IA, reconnaît que des clients ont mis des projets en pause après un incident de sécurité. Son patron a aussi répondu à des accusations sur ses activités liées à la Chine, après que le compte anonyme à l'origine des accusations les a retirées.",
+    "whyLabel": "Le contexte",
+    "why": "Selon TechCrunch, le compte accusateur affirmait travailler pour un concurrent avant de se rétracter.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/mercor.jpg?resize=1200,800",
+    "links": [
+     {
+      "label": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Créativité",
+    "title": "Suno remplace la page blanche par des curseurs pour remixer la musique",
+    "summary": "Suno lance « Spin » : au lieu d'écrire une demande, on ajuste les instruments, le tempo, les styles et les paroles pendant l'écoute, avec un retour quasi immédiat.",
+    "whyLabel": "En bref",
+    "why": "Créer de la musique par IA devient plus un jeu de réglages qu'un exercice de rédaction.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Suno_Spin_Presskit_Hero.jpg?resize=1200,675",
+    "links": [
+     {
+      "label": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Recherche",
+    "title": "L'IA aide un chercheur à attaquer les maths qui protègent le bitcoin, sans danger immédiat",
+    "summary": "Selon The Neuron, un chercheur de l'université Tsinghua a utilisé GPT-6.3 Astra pour trouver une nouvelle approche théorique contre la cryptographie à courbes elliptiques. Le résultat a été vérifié avec l'outil Lean, mais les portefeuilles actuels restent hors de portée.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Cela rappelle que l'IA progresse en mathématiques, un domaine au cœur de la sécurité numérique.",
+    "image": "https://cdn.theneuron.ai/Bitcoin%20and%20the%20Math%20Behind%20Internet%20Security.png",
+    "links": [
+     {
+      "label": "The Neuron",
+      "url": "https://www.theneuron.ai/news/gpt-63-astra-found-a-new-way-to-attack-the-math-behind-bitcoin/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Santé",
+    "title": "Google publie un modèle ouvert pour chercher dans les données médicales",
+    "summary": "EmbeddingGemma pour la biomédecine permet de construire une recherche privée et multimodale sur du texte, des images et des données de cellules. Selon la revue d'actualité The Neuron, des versions plus petites peuvent fonctionner hors ligne.",
+    "whyLabel": "En bref",
+    "why": "Un outil surtout destiné aux chercheurs et aux hôpitaux, qui peut tourner localement pour garder les données privées.",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__EmbeddingGemma-Biome.width-1300.png",
+    "links": [
+     {
+      "label": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Science",
+    "title": "Une start-up de Shanghai cultive des neurones vivants pour faire du calcul",
+    "summary": "Brain Intelli a fait pousser 800 amas de neurones vivants sur une plaque de silicium, en espérant en faire une alternative aux puces d'IA. Selon Yahoo Tech, ses promesses d'économie d'énergie et sa viabilité commerciale ne sont pas démontrées.",
+    "whyLabel": "Le contexte",
+    "why": "Pour l'instant, c'est une piste de recherche : rien ne prouve que cela remplacera un jour les puces classiques.",
+    "image": "https://s.yimg.com/lo/mysterio/api/3c9a0a5aec26e37885464182815a7fb8f4a7a8ae7f627aa0a709d2b01b1f4fe2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgadget_review_articles_822%2F12df179c767afb6bedb12e99a0e66bda.jpg",
+    "links": [
+     {
+      "label": "Yahoo Tech",
+      "url": "https://tech.yahoo.com/science/articles/shanghai-startup-brain-intelli-cultivates-170454100.html",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "Meta lance une voix d'IA à brancher sur n'importe quel agent",
+    "summary": "Meta présente « Muse Realtime Voice », une interface vocale que les entreprises peuvent ajouter à leurs agents IA existants. Selon The Neuron, elle propose plus de 200 voix et 11 langues, à un faible prix à la minute.",
+    "whyLabel": "À savoir",
+    "why": "Les assistants vocaux deviennent un service que les développeurs peuvent brancher en quelques lignes.",
+    "image": "https://dev.meta.ai/media/1451",
+    "links": [
+     {
+      "label": "Meta",
+      "url": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice",
+      "lang": "EN"
+     }
+    ]
+   }
+  ],
+  "quick": [
+   {
+    "text": "Selon TechNode, Tencent lance Hy Image 3.5, un modèle d'images 2K facturé environ 0,03 dollar l'image.",
+    "url": "https://technode.com/2026/12/17/tencent-launches-hy-image-3-5-with-2k-image-generation-at-0-03-per-image/",
+    "lang": "EN"
+   },
+   {
+    "text": "Selon Semafor, des groupes technologiques chinois développent de nouvelles puces pour dépendre moins de la technologie américaine.",
+    "url": "https://www.semafor.com/article/12/17/2026/chinese-technology-firms-adjust-to-tightening-us-restrictions",
+    "lang": "EN"
+   }
+  ],
+  "markets": {
+   "intro": "Wall Street a terminé la semaine sur une troisième séance de hausse : le Nasdaq gagne 1,92 % et le S&P 500 1,46 %, dans un marché qui reste attentif aux hausses de taux des banques centrales et aux valeurs de l'IA, avec Anthropic au-dessus de 2 000 milliards de dollars.",
+   "indices": [
+    {
+     "name": "Nasdaq Composite",
+     "region": "US",
+     "value": 24888.18,
+     "changePct": 1.92,
+     "session": "2026-12-18"
+    },
+    {
+     "name": "Nasdaq 100",
+     "region": "US",
+     "value": 27826.76,
+     "changePct": 1.53,
+     "session": "2026-12-18"
+    },
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": 7301.33,
+     "changePct": 1.46,
+     "session": "2026-12-18"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": 49574.63,
+     "changePct": 1.23,
+     "session": "2026-12-18"
+    },
+    {
+     "name": "VIX (peur)",
+     "region": "US",
+     "value": 17.39,
+     "changePct": -14.67,
+     "session": "2026-12-18"
+    },
+    {
+     "name": "CAC 40",
+     "region": "Europe",
+     "value": 8154.31,
+     "changePct": 0.99,
+     "session": "2026-12-18"
+    },
+    {
+     "name": "DAX",
+     "region": "Europe",
+     "value": 25464.88,
+     "changePct": 1.15,
+     "session": "2026-12-18"
+    },
+    {
+     "name": "Euro Stoxx 50",
+     "region": "Europe",
+     "value": 6120.59,
+     "changePct": 1.15,
+     "session": "2026-12-18"
+    },
+    {
+     "name": "Nikkei 225",
+     "region": "Asie",
+     "value": 60482.35,
+     "changePct": 1.2,
+     "session": "2026-12-18"
+    },
+    {
+     "name": "Hang Seng",
+     "region": "Asie",
+     "value": 22006.64,
+     "changePct": 0.61,
+     "session": "2026-12-18"
+    }
+   ],
+   "stocks": [
+    {
+     "ticker": "NVDA",
+     "name": "Nvidia",
+     "value": 141.22,
+     "changePct": 2.5,
+     "session": "2026-12-18"
+    },
+    {
+     "ticker": "AAPL",
+     "name": "Apple",
+     "value": 337.76,
+     "changePct": 2.75,
+     "session": "2026-12-18"
+    },
+    {
+     "ticker": "MSFT",
+     "name": "Microsoft",
+     "value": 452.15,
+     "changePct": 2.95,
+     "session": "2026-12-18"
+    },
+    {
+     "ticker": "GOOGL",
+     "name": "Alphabet",
+     "value": 282.49,
+     "changePct": 0.92,
+     "session": "2026-12-18"
+    },
+    {
+     "ticker": "AMZN",
+     "name": "Amazon",
+     "value": 264.38,
+     "changePct": 1.91,
+     "session": "2026-12-18"
+    },
+    {
+     "ticker": "META",
+     "name": "Meta",
+     "value": 712.46,
+     "changePct": 1.23,
+     "session": "2026-12-18"
+    },
+    {
+     "ticker": "TSLA",
+     "name": "Tesla",
+     "value": 393.33,
+     "changePct": 4.6,
+     "session": "2026-12-18"
+    }
+   ],
+   "stories": [
+    {
+     "category": "Nasdaq",
+     "title": "Vendredi : le Nasdaq gagne 1,92 % et termine la semaine en hausse d'environ 5,5 %",
+     "summary": "Selon Yahoo Finance, le Nasdaq Composite a clôturé à 24 888,18 points, en hausse de 1,92 %, pour une troisième séance de hausse d'affilée. Sur la semaine, il progresse d'environ 5,5 % et repasse en positif pour le mois de décembre.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Après un début de mois difficile, la tech américaine a effacé une bonne partie de ses pertes en quelques jours.",
+     "image": "https://s.yimg.com/lo/mysterio/api/d83aac9828642da36276f57bd5259a545ced5339c73ce3a4fe2de02acdece3a5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F3e85c52c-f529-4020-8ceb-da83e9ebed9c",
+     "links": [
+      {
+       "label": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "S&P 500",
+     "title": "Le S&P 500 monte de 1,46 % à 7 301 points et le Dow Jones de 1,23 %",
+     "summary": "Le S&P 500 a gagné 104,73 points, à 7 301,33, et le Dow Jones 600,83 points, à 49 574,63, selon Yahoo Finance. Sur la semaine, le S&P 500 gagne environ 3,3 %, et il reste en léger recul (moins de 1 %) sur le mois. L'indice de la peur, le VIX, a reculé de près de 15 %, à 17,39.",
+     "whyLabel": "À savoir",
+     "why": "Un VIX en baisse signifie que les investisseurs sont moins inquiets qu'en début de semaine.",
+     "image": "https://s.yimg.com/lo/mysterio/api/d83aac9828642da36276f57bd5259a545ced5339c73ce3a4fe2de02acdece3a5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F3e85c52c-f529-4020-8ceb-da83e9ebed9c",
+     "links": [
+      {
+       "label": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Anthropic (ANT) dépasse 2 000 milliards de dollars de valeur en Bourse",
+     "summary": "Selon Yahoo Finance, l'action Anthropic a gagné 11,93 % pour finir à 155,07 dollars, un record, après six séances de hausse. Sa valeur dépasse 2 000 milliards de dollars pour la première fois, devant Meta, Broadcom et TSMC. Le titre a doublé depuis son plus bas du 25 novembre.",
+     "whyLabel": "À savoir",
+     "why": "La source ne donne pas de cause précise à la hausse de vendredi.",
+     "image": "https://s.yimg.com/lo/mysterio/api/d83aac9828642da36276f57bd5259a545ced5339c73ce3a4fe2de02acdece3a5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F3e85c52c-f529-4020-8ceb-da83e9ebed9c",
+     "links": [
+      {
+       "label": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Micron recule d'environ 6 % malgré de bons résultats, Sandisk aussi",
+     "summary": "Micron a battu les attentes de résultats, mais sa prévision de 68 milliards de dollars de chiffre d'affaires pour le trimestre suivant a déçu certains analystes, selon Yahoo Finance. Sandisk a reculé d'environ 6 % après que son patron a évoqué des vents contraires sur la mémoire NAND. Nvidia termine en hausse de 2,9 %, à 141,22 dollars.",
+     "whyLabel": "Le contexte",
+     "why": "Même après de très bons chiffres, une action peut baisser si les attentes étaient encore plus hautes.",
+     "image": "https://s.yimg.com/lo/mysterio/api/d83aac9828642da36276f57bd5259a545ced5339c73ce3a4fe2de02acdece3a5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F3e85c52c-f529-4020-8ceb-da83e9ebed9c",
+     "links": [
+      {
+       "label": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "Des banques centrales qui resserrent presque toutes en même temps",
+     "summary": "Selon Yahoo Finance, la Fed a relevé ses taux de 0,25 point la semaine dernière et laisse prévoir d'autres hausses en 2027. La BCE a monté les siens à 2,75 % et la Banque du Japon à 1,5 %, son plus haut niveau en 31 ans. La Banque d'Angleterre a surpris en gardant 4 %. Le rendement des obligations américaines à 10 ans est d'environ 4,97 %.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Des taux plus élevés rendent les crédits plus chers et pèsent souvent sur les valeurs technologiques.",
+     "image": "https://s.yimg.com/lo/mysterio/api/d83aac9828642da36276f57bd5259a545ced5339c73ce3a4fe2de02acdece3a5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F3e85c52c-f529-4020-8ceb-da83e9ebed9c",
+     "links": [
+      {
+       "label": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Europe",
+     "title": "Vendredi : l'Europe termine en hausse, le CAC 40 gagne 0,99 %",
+     "summary": "Les chiffres de clôture montrent le CAC 40 à 8 154,31 points (+0,99 %), le DAX à 25 464,88 (+1,15 %) et l'Euro Stoxx 50 à 6 120,59 (+1,15 %). La BCE a relevé ses taux à 2,75 % et la Banque d'Angleterre a maintenu 4 %.",
+     "whyLabel": "À savoir",
+     "why": "L'optimisme autour des accords matériels pour l'IA a soutenu les marchés mondiaux, selon Semafor.",
+     "image": "https://img.semafor.com/428014b1913f0b0b373ba8913e385d2a0c273758-5131x3421.jpg?rect=0,364,5131,2694&w=1200&h=630&q=75&auto=format",
+     "links": [
+      {
+       "label": "Semafor",
+       "url": "https://www.semafor.com/article/12/17/2026/optimism-over-ai-deals-lifts-global-stock-markets",
+       "lang": "EN"
+      }
+     ],
+     "region": "Europe"
+    },
+    {
+     "category": "Asie",
+     "title": "Vendredi : le Nikkei gagne 1,2 % après la hausse des taux au Japon",
+     "summary": "Le Nikkei 225 a clôturé à 60 482,35 points (+1,2 %) et le Hang Seng à 22 006,64 (+0,61 %). La Banque du Japon a relevé son taux directeur de 0,25 point, à 1,5 %, son plus haut niveau en 31 ans, selon Yahoo Finance.",
+     "whyLabel": "Le contexte",
+     "why": "Malgré des taux plus élevés au Japon, la Bourse de Tokyo a progressé.",
+     "image": "https://s.yimg.com/lo/mysterio/api/d83aac9828642da36276f57bd5259a545ced5339c73ce3a4fe2de02acdece3a5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F3e85c52c-f529-4020-8ceb-da83e9ebed9c",
+     "links": [
+      {
+       "label": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    }
+   ],
+   "quick": [
+    {
+     "text": "Selon Yahoo Finance, le bitcoin est repassé sous 45 000 dollars vendredi, effaçant environ la moitié de la hausse de la veille.",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+     "lang": "EN"
+    },
+    {
+     "text": "Selon Yahoo Finance, Nike voit son chiffre d'affaires reculer de 11 % sur le trimestre, avec des ventes en Chine en baisse de 29 %.",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+     "lang": "EN"
+    }
+   ]
+  }
+ },
+ {
   "date": "2026-12-18",
   "intro": "Ce vendredi : l'Europe inflige 1,91 milliard d'euros d'amende à TikTok, une famille poursuit xAI à propos de Grok, Newsweek attaque OpenAI et Anthropic lance un catalogue d'hypothèses en biologie. Mise à jour du soir : OpenAI repousse son enceinte connectée, Google ferme ses outils publicitaires aux agents IA, ChatGPT arrive sur l'Apple Watch et Mistral publie deux nouveaux modèles ouverts.",
   "stories": [
