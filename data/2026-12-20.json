@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "intro": "Ce dimanche : Anthropic s'apprête à entrer dans le Nasdaq-100 et limite l'aide aux recherches sur l'entraînement des IA, ChatGPT prend le contrôle des PC Windows et un lanceur d'alerte s'inquiète de l'IA du contrôle aérien américain.",
+  "intro": "Ce dimanche : Anthropic s'apprête à entrer dans le Nasdaq-100 et limite l'aide aux recherches sur l'entraînement des IA, ChatGPT prend le contrôle des PC Windows et un lanceur d'alerte s'inquiète de l'IA du contrôle aérien américain. Mise à jour du soir : Meta lance son assistant Muse en Inde, les démocrates américains dévoilent une « Déclaration des droits de l'IA » et une étude relie l'IA éducative à de moins bons scores chez les ados. Les marchés étant fermés ce dimanche, la Bourse reste sur la séance de vendredi.",
   "stories": [
     {
       "category": "Éthique",
@@ -53,6 +53,51 @@
         {
           "label": "OpenAI (aide)",
           "url": "https://learn.chatgpt.com/docs/features/skydive",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Produits",
+      "title": "Meta lance Muse, son assistant IA « qui agit », en Inde",
+      "summary": "Meta rend disponible en Inde Muse, son agent IA personnel capable d'envoyer des e-mails, de réserver des voyages ou de remplir des formulaires. Il fonctionne sur iPhone et dans WhatsApp, pour les plus de 18 ans, la version Android arrivant bientôt. Une vingtaine de partenaires locaux sont connectés dès le lancement, dont Zomato, Swiggy, MakeMyTrip et BookMyShow.",
+      "whyLabel": "À savoir",
+      "why": "Meta affirme que Muse ne voit pas les mots de passe ni les moyens de paiement et demande une validation avant les actions importantes comme un achat. Il est gratuit pour un usage courant, avec des abonnements pour un usage intensif.",
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/India_Jolly_01_16x9b2.png?w=1200",
+      "links": [
+        {
+          "label": "Meta",
+          "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Régulation",
+      "title": "Les démocrates de la Chambre dévoilent une « Déclaration des droits de l'IA »",
+      "summary": "Hakeem Jeffries, le futur président de la Chambre des représentants, présente un cadre en dix points pour encadrer l'IA. Il prévoit notamment le droit de savoir quand une IA intervient dans une décision sur l'emploi, le logement ou la santé, et celui de demander qu'un humain tranche. Il commence par la sécurité, avec des systèmes qu'on peut éteindre.",
+      "whyLabel": "Le contexte",
+      "why": "Ce texte est une feuille de route politique, pas une loi : aucun projet de loi détaillé n'est publié et un vote est prévu début 2027.",
+      "image": "https://content.rollcall.com/app/uploads/2026/12/dems_dccc_078_121426.jpg",
+      "links": [
+        {
+          "label": "Roll Call",
+          "url": "https://rollcall.com/2026/12/16/jeffries-unveils-democrats-ai-bill-of-rights-framework",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Société",
+      "title": "Ados : les utilisateurs d'IA « éducative » ont de moins bons scores cognitifs, selon une étude",
+      "summary": "Une étude publiée dans BMC Medicine a suivi 780 adolescents américains. Ceux qui utilisaient des applications d'IA éducatives ont obtenu en moyenne 100,3 aux tests cognitifs, contre 109,1 pour les autres, surtout en vocabulaire et en mémoire des événements.",
+      "whyLabel": "À savoir",
+      "why": "L'étude ne prouve pas que l'IA cause cet écart : elle ne porte que sur une quarantaine d'adolescents utilisateurs, sur Android, et les chercheurs soulignent qu'ils pourraient avoir cherché de l'aide parce qu'ils avaient déjà des difficultés.",
+      "image": "https://www.psypost.org/wp-content/uploads/2026/12/teen-using-laptop-for-homework.jpg",
+      "links": [
+        {
+          "label": "PsyPost",
+          "url": "https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/",
           "lang": "EN"
         }
       ]
@@ -197,6 +242,11 @@
     {
       "text": "Selon OpenAI, la fonction Skydive ne conserve ni images d'écran, ni vidéo, ni enregistrement du micro.",
       "url": "https://learn.chatgpt.com/docs/features/skydive",
+      "lang": "EN"
+    },
+    {
+      "text": "Selon Meta, Muse est lancé en Inde avec une vingtaine de partenaires locaux dont Zomato et Swiggy.",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
       "lang": "EN"
     }
   ],
