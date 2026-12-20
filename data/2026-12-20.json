@@ -1,0 +1,444 @@
+{
+  "date": "2026-12-20",
+  "intro": "Ce dimanche : Anthropic s'apprête à entrer dans le Nasdaq-100 et limite l'aide aux recherches sur l'entraînement des IA, ChatGPT prend le contrôle des PC Windows et un lanceur d'alerte s'inquiète de l'IA du contrôle aérien américain.",
+  "stories": [
+    {
+      "category": "Éthique",
+      "title": "Anthropic va bloquer la recherche sur l'entraînement des IA dans son prochain Opus",
+      "summary": "Anthropic annonce que son prochain modèle Opus refusera d'aider à la recherche sur l'entraînement des grands modèles de langage (données, architectures, optimiseurs). Quand un blocage se déclenche, l'utilisateur est basculé vers un modèle Claude plus ancien. L'entreprise dit aussi avoir retardé d'au moins six semaines son prochain grand entraînement, notamment pour mieux protéger les modèles.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "Il s'agit de freiner la capacité des IA à améliorer elles-mêmes les IA. Anthropic reconnaît que des faux positifs sont à prévoir.",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "links": [
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Société",
+      "title": "Un lanceur d'alerte met en garde contre l'IA « SMART » déployée par l'aviation civile américaine",
+      "summary": "Selon CBS News, un spécialiste de la gestion du trafic aérien affirme dans une lettre au Congrès que l'outil d'IA SMART, qui suggère des routes aux contrôleurs, a été déployé trop vite. Il cite des recommandations jugées inadaptées, que des contrôleurs ont dû corriger. La FAA répond que les contrôleurs gardent le dernier mot et peuvent rejeter les suggestions.",
+      "whyLabel": "À savoir",
+      "why": "Le contrat de 875 millions de dollars sur 12 ans a été attribué en juin ; le ministère des Transports enquête sur les allégations.",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/18/5b3a101e-e786-4e29-ab9d-44c853cb9848/thumbnail/1200x630/2e57bba6729eb0bf611bc75a076b0591/gettyimages-521931574.jpg",
+      "links": [
+        {
+          "label": "CBS News",
+          "url": "https://www.cbsnews.com/news/faa-whistleblower-ai-air-traffic-system-safety/",
+          "lang": "EN"
+        },
+        {
+          "label": "FedScoop",
+          "url": "https://fedscoop.com/faa-whistleblower-smart-ai-platform-safety-risks-disclosure",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Produits",
+      "title": "ChatGPT peut désormais piloter votre ordinateur Windows, à la voix",
+      "summary": "OpenAI étend à Windows « Skydive », un mode où ChatGPT voit votre écran en direct, écoute votre micro et clique ou tape à votre place. Selon OpenAI, il serait bien plus rapide que sa précédente fonction de contrôle d'ordinateur. Les abonnés Plus et Business Standard peuvent l'essayer gratuitement jusqu'au 2 janvier, dans la limite d'une heure par semaine.",
+      "whyLabel": "En bref",
+      "why": "Appuyer deux fois sur Échap arrête l'assistant ; OpenAI affirme ne pas conserver les images ni les enregistrements.",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_skydive-1200x678.png",
+      "links": [
+        {
+          "label": "The Decoder",
+          "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+          "lang": "EN"
+        },
+        {
+          "label": "OpenAI (aide)",
+          "url": "https://learn.chatgpt.com/docs/features/skydive",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Business",
+      "title": "Nvidia : une année d'enquêtes en perspective autour de Jensen Huang",
+      "summary": "Le Washington Post décrit une série d'enquêtes visant Nvidia et son patron, notamment sur des liens avec un ancien dirigeant de Megaspeed et sur d'éventuels trafics de puces vers la Chine. Selon CNBC, le conseil d'administration avait réintégré Jensen Huang le 23 novembre en disant que son retour ne posait pas de risque pour la sécurité nationale.",
+      "whyLabel": "Le contexte",
+      "why": "L'affaire pèse sur l'un des plus gros acteurs de l'IA, au cœur de la course aux puces entre États-Unis et Chine.",
+      "image": "",
+      "links": [
+        {
+          "label": "The Washington Post",
+          "url": "https://www.washingtonpost.com/technology/2026/12/18/nvidia-braces-year-government-investigations-courtroom-drama/",
+          "lang": "EN"
+        },
+        {
+          "label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Éthique",
+      "title": "Au moins 24 spécialistes de la sécurité de l'IA ont quitté OpenAI, Anthropic et Google depuis juin",
+      "summary": "Selon une analyse d'Axios relayée par plusieurs médias, au moins 24 personnes travaillant sur la sécurité ou l'éthique de l'IA ont quitté ces trois entreprises depuis juin. Dix auraient cité des inquiétudes de sécurité ou de gouvernance. Le départ de Neel Nanda, responsable de l'interprétabilité chez Google DeepMind, vers l'organisation METR est le plus remarqué.",
+      "whyLabel": "À savoir",
+      "why": "Je n'ai pas pu consulter l'article d'Axios lui-même : le chiffre vient de reprises et reste un minimum.",
+      "image": "",
+      "links": [
+        {
+          "label": "Crypto Briefing (reprise d'Axios)",
+          "url": "https://cryptobriefing.com/ai-safety-experts-leave-openai-anthropic-google/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Transport",
+      "title": "À Zagreb, les robotaxis sans conducteur couvrent désormais 100 km de routes",
+      "summary": "Pony.ai et Verne étendent leurs trajets entièrement sans conducteur à Zagreb (Croatie), d'abord limités à la liaison avec l'aéroport. Pour l'instant, seuls des passagers invités peuvent les réserver via l'application Verne. Le service payant, lui, garde un opérateur à bord.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "Les partenaires visent plus de 400 km et des courses payantes sans conducteur d'ici mi-2027, sous réserve d'autorisations.",
+      "image": "",
+      "links": [
+        {
+          "label": "Pony.ai",
+          "url": "https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-and-verne-expand-operational-coverage-fully",
+          "lang": "EN"
+        },
+        {
+          "label": "Zagdaily",
+          "url": "https://zagdaily.com/connected/zagreb-expands-driverless-robotaxi-rides-across-100km-of-roads/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Produits",
+      "title": "Gemini Notebook : résumés audio avec musique et bandes dessinées",
+      "summary": "Google ajoute à Gemini Notebook (ex-NotebookLM) des « résumés audio immersifs » avec musique, effets sonores, plusieurs voix et accents, en bêta. L'outil sait aussi créer des bandes dessinées à partir de vos notes et documents, avec le modèle d'images Nano Banana 3.",
+      "whyLabel": "En bref",
+      "why": "Le déploiement des résumés audio se fait dans les prochaines semaines pour les comptes de 18 ans et plus.",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_IAO1_2784x1566.max-1440x810.png",
+      "links": [
+        {
+          "label": "Google",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+          "lang": "EN"
+        },
+        {
+          "label": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Régulation",
+      "title": "Droit d'auteur et IA : le président américain pourra choisir le chef du Copyright Office",
+      "summary": "Une nouvelle loi fait du directeur du Copyright Office (l'office américain du droit d'auteur) un poste nommé par le président, avec confirmation du Sénat. L'Authors Guild, syndicat d'auteurs, rappelle que l'office ne peut pas réécrire la loi sur l'entraînement des IA, mais qu'un nouveau directeur pourrait changer ses pratiques, par exemple sur l'enregistrement d'œuvres assistées par IA.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "L'office a publié une analyse sur l'usage d'œuvres protégées pour entraîner des IA : sa future ligne pourrait changer.",
+      "image": "https://authorsguild.org/app/uploads/2026/12/Copyright-Office-Overview-Rectangle.jpg",
+      "links": [
+        {
+          "label": "The Authors Guild",
+          "url": "https://authorsguild.org/news/explaining-the-changes-to-the-copyright-office-what-authors-should-know/",
+          "lang": "EN"
+        },
+        {
+          "label": "Latham & Watkins",
+          "url": "https://www.lw.com/en/insights/congress-restructures-leadership-of-the-us-copyright-office",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Produits",
+      "title": "Meta publie Muse Glimmer 1.5, un modèle ouvert qui comprend la vidéo",
+      "summary": "Meta met en libre téléchargement un modèle de 30 milliards de paramètres, sous licence Apache 2.0, qui accepte désormais des vidéos en plus du texte et des images. Il est conçu pour tourner en local sur un ordinateur puissant et aider à programmer.",
+      "whyLabel": "À savoir",
+      "why": "Les chiffres de performance viennent surtout de Meta ; je n'ai pas pu consulter la fiche officielle du modèle.",
+      "image": "https://thetechhacker.com/wp-content/uploads/2026/12/meta-muse-glimmer-1-5-open-model.webp",
+      "links": [
+        {
+          "label": "The Tech Hacker",
+          "url": "https://thetechhacker.com/news/meta-muse-glimmer-1-5-open-model/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Business",
+      "title": "Anthropic entre lundi dans le Nasdaq-100 après avoir dépassé 2 000 milliards de dollars",
+      "summary": "Selon Kotak Neo, l'action Anthropic a gagné près de 12 % vendredi, portant sa valeur en Bourse à environ 2 070 milliards de dollars. Le titre rejoint le Nasdaq-100 avant l'ouverture lundi 21 décembre, ce qui oblige les fonds indiciels à en acheter.",
+      "whyLabel": "Le contexte",
+      "why": "Anthropic est cotée depuis son introduction en Bourse de novembre, valorisée alors 1 800 milliards de dollars.",
+      "image": "",
+      "links": [
+        {
+          "label": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/global-markets/anthropic-shares-jump-12-as-market-cap-tops-2-trillion-for-the-first-time-ahead-of-nasdaq-100-inclusion/",
+          "lang": "EN"
+        },
+        {
+          "label": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4681746-anthropic-is-joining-the-nasdaq-100-what-does-this-mean",
+          "lang": "EN"
+        }
+      ]
+    }
+  ],
+  "quick": [
+    {
+      "text": "Selon Crypto Briefing, Neel Nanda a quitté Google DeepMind pour rejoindre METR et travailler sur l'évaluation de l'alignement des IA.",
+      "url": "https://cryptobriefing.com/ai-safety-experts-leave-openai-anthropic-google/",
+      "lang": "EN"
+    },
+    {
+      "text": "Selon OpenAI, la fonction Skydive ne conserve ni images d'écran, ni vidéo, ni enregistrement du micro.",
+      "url": "https://learn.chatgpt.com/docs/features/skydive",
+      "lang": "EN"
+    }
+  ],
+  "markets": {
+    "intro": "Les marchés sont fermés ce week-end : les chiffres sont ceux de vendredi, où le Nasdaq a gagné 1,92 % et le S&P 500 1,46 % lors d'une séance record pour les options. Prochain rendez-vous lundi, avec l'entrée d'Anthropic dans le Nasdaq-100.",
+    "indices": [
+      {
+        "name": "Nasdaq Composite",
+        "region": "US",
+        "value": 24888.18,
+        "changePct": 1.92,
+        "session": "2026-12-18"
+      },
+      {
+        "name": "Nasdaq 100",
+        "region": "US",
+        "value": 27826.76,
+        "changePct": 1.53,
+        "session": "2026-12-18"
+      },
+      {
+        "name": "S&P 500",
+        "region": "US",
+        "value": 7301.33,
+        "changePct": 1.46,
+        "session": "2026-12-18"
+      },
+      {
+        "name": "Dow Jones",
+        "region": "US",
+        "value": 49574.63,
+        "changePct": 1.23,
+        "session": "2026-12-18"
+      },
+      {
+        "name": "VIX (peur)",
+        "region": "US",
+        "value": 17.39,
+        "changePct": -14.67,
+        "session": "2026-12-18"
+      },
+      {
+        "name": "CAC 40",
+        "region": "Europe",
+        "value": 8154.31,
+        "changePct": 0.99,
+        "session": "2026-12-18"
+      },
+      {
+        "name": "DAX",
+        "region": "Europe",
+        "value": 25464.88,
+        "changePct": 1.15,
+        "session": "2026-12-18"
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "region": "Europe",
+        "value": 6120.59,
+        "changePct": 1.15,
+        "session": "2026-12-18"
+      },
+      {
+        "name": "Nikkei 225",
+        "region": "Asie",
+        "value": 60482.35,
+        "changePct": 1.2,
+        "session": "2026-12-18"
+      },
+      {
+        "name": "Hang Seng",
+        "region": "Asie",
+        "value": 22006.64,
+        "changePct": 0.61,
+        "session": "2026-12-18"
+      }
+    ],
+    "stocks": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "value": 141.22,
+        "changePct": 2.5,
+        "session": "2026-12-18"
+      },
+      {
+        "ticker": "AAPL",
+        "name": "Apple",
+        "value": 337.76,
+        "changePct": 2.75,
+        "session": "2026-12-18"
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "value": 452.15,
+        "changePct": 2.95,
+        "session": "2026-12-18"
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "value": 282.49,
+        "changePct": 0.92,
+        "session": "2026-12-18"
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "value": 264.38,
+        "changePct": 1.91,
+        "session": "2026-12-18"
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "value": 712.46,
+        "changePct": 1.23,
+        "session": "2026-12-18"
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla",
+        "value": 393.33,
+        "changePct": 4.6,
+        "session": "2026-12-18"
+      }
+    ],
+    "stories": [
+      {
+        "category": "S&P 500",
+        "title": "Vendredi : record d'expiration d'options à Wall Street",
+        "summary": "Selon Investrade, environ 7 600 milliards de dollars d'options arrivaient à échéance vendredi, la plus grosse expiration jamais vue. Le Nasdaq a clôturé à 24 888 points (+1,92 %) et le S&P 500 à 7 301 points (+1,46 %).",
+        "whyLabel": "Pourquoi c'est important",
+        "why": "Ces jours d'expiration peuvent amplifier les mouvements, mais ici la séance s'est terminée nettement en hausse.",
+        "image": "",
+        "links": [
+          {
+            "label": "Investrade",
+            "url": "https://investrade.com/market-review-december-18-2026/",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Tech US",
+        "title": "Cisco, en tête du Dow Jones, inscrit un nouveau record",
+        "summary": "Selon Investrade, Cisco a bondi de plus de 4 % et touché un plus haut historique, après avoir progressé 10 séances sur 12. Le groupe a mené la hausse du Dow Jones vendredi.",
+        "whyLabel": "En bref",
+        "why": "Le matériel réseau profite de la demande des centres de données liés à l'IA.",
+        "image": "",
+        "links": [
+          {
+            "label": "Investrade",
+            "url": "https://investrade.com/market-review-december-18-2026/",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Macro / Fed",
+        "title": "Les taux à 10 ans américains restent proches de 4,98 %",
+        "summary": "Selon Investrade, le rendement des obligations d'État américaines à 10 ans s'établissait à 4,979 % vendredi. La Fed avait relevé ses taux de 0,25 point le 9 décembre, selon Chase.",
+        "whyLabel": "Le contexte",
+        "why": "Des taux élevés pèsent sur les valeurs technologiques, très sensibles au coût de l'argent.",
+        "image": "https://asset.chase.com/content/dam/structured-images/articles/thumbnail-image-large/december-2026-federal-reserve-raises-rates-25-basis-points.jpg",
+        "links": [
+          {
+            "label": "Investrade",
+            "url": "https://investrade.com/market-review-december-18-2026/",
+            "lang": "EN"
+          },
+          {
+            "label": "Chase",
+            "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Europe",
+        "title": "La BCE relève ses taux, les Bourses européennes finissent en hausse",
+        "summary": "Selon Investinglive, la BCE a relevé son taux de dépôt de 0,25 point à 2,75 %, tandis que la Banque d'Angleterre a maintenu 4,00 %. Le DAX a gagné 1,21 %, le CAC 40 0,99 % et le FTSE 100 0,84 %, portés par le rebond de Wall Street.",
+        "whyLabel": "Pourquoi c'est important",
+        "why": "Sur la semaine, seuls deux des cinq grands indices européens étaient en hausse : vendredi a effacé une partie des pertes.",
+        "image": "https://investinglive.com/cms/media/Processed/Categories/featured/2026-12-18_09-55-54-featured-1797612970.jpg?width=960&format=webp",
+        "links": [
+          {
+            "label": "Investinglive",
+            "url": "https://investinglive.com/stocks/european-stocks-close-higher-as-us-stocks-extend-their-rebound-into-the-weekend/",
+            "lang": "EN"
+          }
+        ],
+        "region": "Europe"
+      },
+      {
+        "category": "Asie",
+        "title": "Le Nikkei repasse au-dessus de 60 000 points, +5,07 % sur la semaine",
+        "summary": "Selon The Edge, le Nikkei a gagné 1,20 % à 60 482 points, sa première clôture au-dessus de 60 000 depuis le 8 décembre. La Banque du Japon a relevé son taux à 1,5 %, selon l'Associated Press.",
+        "whyLabel": "À savoir",
+        "why": "C'est la plus forte hausse hebdomadaire parmi dix grands indices asiatiques.",
+        "image": "https://edgeconsultancykw.com/wp-content/uploads/edge-og/og-20107.png?v=1797601856",
+        "links": [
+          {
+            "label": "The Edge",
+            "url": "https://edgeconsultancykw.com/asia-market-wrap-18-december-2026/",
+            "lang": "EN"
+          }
+        ],
+        "region": "Asie"
+      },
+      {
+        "category": "Asie",
+        "title": "Hong Kong et Taïwan en hausse, Shenzhen recule",
+        "summary": "Selon The Edge, le Hang Seng a gagné 0,61 % (22 007 points), le Taiex 0,44 % et le Shanghai Composite 0,10 %. Le Kospi sud-coréen a cédé 0,06 % et l'indice de Shenzhen 0,84 %.",
+        "whyLabel": "En bref",
+        "why": "Les places chinoises ont été moins dynamiques que le Japon.",
+        "image": "",
+        "links": [
+          {
+            "label": "The Edge",
+            "url": "https://edgeconsultancykw.com/asia-market-wrap-18-december-2026/",
+            "lang": "EN"
+          }
+        ],
+        "region": "Asie"
+      }
+    ],
+    "quick": [
+      {
+        "text": "Selon The Edge, l'or a reculé d'environ 1,8 % vers 3 668 dollars l'once vendredi (cours en séance).",
+        "url": "https://edgeconsultancykw.com/asia-market-wrap-18-december-2026/",
+        "lang": "EN"
+      },
+      {
+        "text": "Selon Investrade, le pétrole a progressé d'environ 5 à 6 % sur la semaine, tandis que le gaz naturel a perdu 10 %.",
+        "url": "https://investrade.com/market-review-december-18-2026/",
+        "lang": "EN"
+      }
+    ]
+  }
+}
