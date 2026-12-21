@@ -1,5 +1,202 @@
 window.EDITIONS = [
  {
+  "date": "2026-12-21",
+  "intro": "Ce lundi : Anthropic chute de près de 10 % pour son premier jour dans le Nasdaq-100 et ChatGPT Voice apprend à voir par la caméra. Les sources étant rares ce soir, l'édition est courte.",
+  "stories": [
+   {
+    "category": "Business",
+    "title": "Anthropic recule d'environ 10 % pour son entrée dans le Nasdaq-100",
+    "summary": "L'action Anthropic (ANT) a perdu environ 10 % lundi matin, premier jour de la société dans l'indice Nasdaq-100, après un record à 155,07 dollars vendredi (+13 %). JPMorgan estimait à environ 19 milliards de dollars les achats des fonds indiciels, désormais réalisés. Des analystes parlent d'un mouvement « vendre sur la nouvelle ».",
+    "whyLabel": "À savoir",
+    "why": "Jusqu'à 303 millions d'actions supplémentaires pourraient devenir vendables le 5 janvier, à la fin des premières périodes de blocage.",
+    "image": "https://d.ibtimes.com.au/en/full/1891599/anthropic-ceo-dario-amodei.jpg",
+    "links": [
+     {
+      "label": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-sinks-10-nasdaq-100-152059400.html",
+      "lang": "EN"
+     },
+     {
+      "label": "IBTimes",
+      "url": "https://www.ibtimes.com.au/anthropic-shares-fall-after-nasdaq-100-debut-1881383",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "ChatGPT Voice peut désormais regarder par la caméra et votre écran",
+    "summary": "OpenAI lance GPT-Live-1.2 : pendant une conversation vocale, ChatGPT analyse en continu la vidéo de la caméra ou de l'écran du téléphone et décide quand répondre. La fonction est disponible sur iOS et Android pour les abonnés Plus, Pro, Business et Enterprise.",
+    "whyLabel": "En bref",
+    "why": "La caméra reste éteinte par défaut ; les utilisateurs gratuits n'ont pas la partie vidéo.",
+    "image": "",
+    "links": [
+     {
+      "label": "The Next Web",
+      "url": "https://thenextweb.com/news/gpt-live-1-2-chatgpt-live-video-screen-sharing",
+      "lang": "EN"
+     },
+     {
+      "label": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video/",
+      "lang": "EN"
+     }
+    ]
+   }
+  ],
+  "quick": [],
+  "markets": {
+   "intro": "Lundi, Anthropic ouvre en baisse d'environ 10 % pour son premier jour dans le Nasdaq-100, tandis que les Bourses européennes montent. Les chiffres de Wall Street affichés sont ceux de la clôture de vendredi.",
+   "indices": [
+    {
+     "name": "Nasdaq Composite",
+     "region": "US",
+     "value": 24888.18,
+     "changePct": 1.92,
+     "session": "2026-12-18"
+    },
+    {
+     "name": "Nasdaq 100",
+     "region": "US",
+     "value": 27826.76,
+     "changePct": 1.53,
+     "session": "2026-12-18"
+    },
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": 7301.33,
+     "changePct": 1.46,
+     "session": "2026-12-18"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": 49574.63,
+     "changePct": 1.23,
+     "session": "2026-12-18"
+    },
+    {
+     "name": "VIX (peur)",
+     "region": "US",
+     "value": 17.39,
+     "changePct": -14.67,
+     "session": "2026-12-18"
+    },
+    {
+     "name": "CAC 40",
+     "region": "Europe",
+     "value": 8221.56,
+     "changePct": 0.82,
+     "session": "2026-12-21"
+    },
+    {
+     "name": "DAX",
+     "region": "Europe",
+     "value": 25786.97,
+     "changePct": 1.26,
+     "session": "2026-12-21"
+    },
+    {
+     "name": "Euro Stoxx 50",
+     "region": "Europe",
+     "value": 6160.26,
+     "changePct": 0.65,
+     "session": "2026-12-21"
+    },
+    {
+     "name": "Nikkei 225",
+     "region": "Asie",
+     "value": 60482.35,
+     "changePct": 1.2,
+     "session": "2026-12-18"
+    },
+    {
+     "name": "Hang Seng",
+     "region": "Asie",
+     "value": 22006.64,
+     "changePct": 0.61,
+     "session": "2026-12-18"
+    }
+   ],
+   "stocks": [
+    {
+     "ticker": "NVDA",
+     "name": "Nvidia",
+     "value": 141.22,
+     "changePct": 2.5,
+     "session": "2026-12-18"
+    },
+    {
+     "ticker": "AAPL",
+     "name": "Apple",
+     "value": 337.76,
+     "changePct": 2.75,
+     "session": "2026-12-18"
+    },
+    {
+     "ticker": "MSFT",
+     "name": "Microsoft",
+     "value": 452.15,
+     "changePct": 2.95,
+     "session": "2026-12-18"
+    },
+    {
+     "ticker": "GOOGL",
+     "name": "Alphabet",
+     "value": 282.49,
+     "changePct": 0.92,
+     "session": "2026-12-18"
+    },
+    {
+     "ticker": "AMZN",
+     "name": "Amazon",
+     "value": 264.38,
+     "changePct": 1.91,
+     "session": "2026-12-18"
+    },
+    {
+     "ticker": "META",
+     "name": "Meta",
+     "value": 712.46,
+     "changePct": 1.23,
+     "session": "2026-12-18"
+    },
+    {
+     "ticker": "TSLA",
+     "name": "Tesla",
+     "value": 393.33,
+     "changePct": 4.6,
+     "session": "2026-12-18"
+    }
+   ],
+   "stories": [
+    {
+     "category": "Nasdaq",
+     "title": "Lundi : Anthropic chute pour ses débuts dans le Nasdaq-100",
+     "summary": "Entrée dans l'indice avant l'ouverture, remplaçant CoreWeave, Anthropic a perdu environ 10 % lundi matin après un record vendredi à 155,07 dollars. Selon Yahoo Finance, les achats des fonds indiciels sont terminés.",
+     "whyLabel": "Le contexte",
+     "why": "Le titre valait environ 2 070 milliards de dollars en Bourse vendredi.",
+     "image": "https://d.ibtimes.com.au/en/full/1891599/anthropic-ceo-dario-amodei.jpg",
+     "links": [
+      {
+       "label": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-sinks-10-nasdaq-100-152059400.html",
+       "lang": "EN"
+      },
+      {
+       "label": "IBTimes",
+       "url": "https://www.ibtimes.com.au/anthropic-shares-fall-after-nasdaq-100-debut-1881383",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    }
+   ],
+   "quick": []
+  }
+ },
+ {
   "date": "2026-12-20",
   "intro": "Ce dimanche : Anthropic s'apprête à entrer dans le Nasdaq-100 et limite l'aide aux recherches sur l'entraînement des IA, ChatGPT prend le contrôle des PC Windows et un lanceur d'alerte s'inquiète de l'IA du contrôle aérien américain. Mise à jour du soir : Meta lance son assistant Muse en Inde, les démocrates américains dévoilent une « Déclaration des droits de l'IA » et une étude relie l'IA éducative à de moins bons scores chez les ados. Les marchés étant fermés ce dimanche, la Bourse reste sur la séance de vendredi.",
   "stories": [
