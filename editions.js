@@ -1,11 +1,83 @@
 window.EDITIONS = [
  {
   "date": "2026-12-22",
-  "intro": "Ce mardi, aucune actu IA nouvelle n'a pu être vérifiée à la source : l'édition IA est vide et le volet Bourse est réduit à la séance de lundi.",
-  "stories": [],
-  "quick": [],
+  "intro": "Mise à jour du soir : Claude Opus 5.6 et Sonnet 5.6 arrivent, le Congrès américain vote le durcissement des exports de puces d'IA, des infirmières californiennes font grève contre l'IA et SAP viserait Pigment.",
+  "stories": [
+   {
+    "category": "Produits",
+    "title": "Anthropic lance Claude Opus 5.6 et Sonnet 5.6, au même prix que leurs prédécesseurs",
+    "summary": "Anthropic a dévoilé le 21 décembre deux nouvelles versions de son assistant : Opus 5.6, amélioré en programmation, en vision et en lecture de documents, et Sonnet 5.6, désormais le modèle par défaut du forfait gratuit de Claude. Les tarifs de l'API ne changent pas.",
+    "whyLabel": "À savoir",
+    "why": "Les abonnés payants bénéficient d'une limite d'usage doublée jusqu'au 3 janvier, et l'entreprise précise que ses filtres de sécurité sont pour l'instant « conservateurs ».",
+    "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+    "links": [
+     {
+      "label": "Anthropic : Claude Opus 5.6 et Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Régulation",
+    "title": "Le Congrès américain adopte un paquet de lois sur l'export de puces d'IA",
+    "summary": "La Chambre des représentants a voté 331 voix contre 0 un ensemble de textes qui consacre l'interdiction de vendre les puces d'IA les plus puissantes à des pays comme la Chine, et donne au Congrès un droit de regard sur certaines licences d'export. Le Sénat l'avait approuvé à l'unanimité la veille.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Le texte part maintenant sur le bureau de Donald Trump. Il pèse directement sur des groupes comme Nvidia et sur les relations commerciales avec la Chine.",
+    "image": "",
+    "links": [
+     {
+      "label": "CNBC : la Chambre adopte le paquet sur les puces",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Société",
+    "title": "25 000 infirmières de Kaiser Permanente en grève contre l'usage de l'IA",
+    "summary": "Environ 25 000 infirmières californiennes sont en grève pendant deux jours dans 22 établissements de Kaiser Permanente. Leur syndicat dénonce un usage « dangereux » de l'IA (prédictions cliniques, suivi à distance, plans de soins automatisés) et réclame des garanties dans le contrat.",
+    "whyLabel": "Le contexte",
+    "why": "Kaiser juge la grève « irresponsable » en pleine période hivernale et assure que tous ses hôpitaux restent ouverts.",
+    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/08/11/d72ee86a-9135-4003-b7bc-b58ad6c9de8b/thumbnail/1200x630/689f3bbc608e8e3619b26b3a54a77780/gettyimages-2228107822.jpg",
+    "links": [
+     {
+      "label": "CBS News : la grève des infirmières de Kaiser",
+      "url": "https://www.cbsnews.com/sanfrancisco/news/25000-kaiser-nurses-california-strike-ai/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "SAP veut racheter la start-up française Pigment pour environ 3 milliards de dollars",
+    "summary": "Le géant allemand du logiciel SAP serait en négociations exclusives pour acheter Pigment, une start-up parisienne de planification financière dopée à l'IA. Le prix, d'environ 3 milliards de dollars, vient d'une source citée par CNBC ; SAP n'a pas communiqué les conditions.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Ce serait le plus gros rachat de SAP depuis Qualtrics en 2019, et un signe que les éditeurs de logiciels traditionnels cherchent à se renforcer dans l'IA. Finalisation attendue au premier semestre 2027.",
+    "image": "",
+    "links": [
+     {
+      "label": "CNBC : SAP et Pigment",
+      "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+      "lang": "EN"
+     }
+    ]
+   }
+  ],
+  "quick": [
+   {
+    "text": "Mistral AI lance « Mistral Discovery », une équipe de recherche scientifique ; elle affirme que son modèle ouvert Mistral 5 Flash a égalé un score parfait aux Olympiades internationales de maths 2026 pour moins d'un dollar.",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "lang": "EN"
+   },
+   {
+    "text": "Anthropic teste un « délai de sécurité » de 14 jours sur son prochain modèle : le personnel peut l'utiliser pour la sécurité, mais pas pour accélérer la recherche en IA.",
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "lang": "EN"
+   }
+  ],
   "markets": {
-   "intro": "Lundi, Wall Street a terminé en hausse pour la quatrième séance de suite : le S&P 500 a gagné 0,7 % à 7 349 points et le Nasdaq Composite 0,5 % à 25 017 points, portés par un regain d'achats sur des valeurs liées à l'IA.",
+   "intro": "Mardi, vers 18 h, Wall Street reculait en séance, tirée vers le bas par les puces : le Nasdaq Composite perdait environ 1,2 à 1,7 % et le S&P 500 environ 0,6 à 0,9 % selon les sources, après l'adoption par le Congrès du texte sur les exports de puces. Lundi, les deux indices avaient terminé en hausse pour la quatrième séance de suite.",
    "indices": [
     {
      "name": "Nasdaq Composite",
@@ -45,30 +117,30 @@ window.EDITIONS = [
     {
      "name": "CAC 40",
      "region": "Europe",
-     "value": 8221.56,
-     "changePct": 0.82,
-     "session": "2026-12-21"
+     "value": 8267.09,
+     "changePct": 0.55,
+     "session": "2026-12-22"
     },
     {
      "name": "DAX",
      "region": "Europe",
-     "value": 25786.97,
-     "changePct": 1.26,
-     "session": "2026-12-21"
+     "value": 25939.93,
+     "changePct": 0.59,
+     "session": "2026-12-22"
     },
     {
      "name": "Euro Stoxx 50",
      "region": "Europe",
-     "value": 6160.26,
-     "changePct": 0.65,
-     "session": "2026-12-21"
+     "value": 6173.03,
+     "changePct": 0.21,
+     "session": "2026-12-22"
     },
     {
      "name": "Nikkei 225",
      "region": "Asie",
-     "value": 61013.6,
-     "changePct": -0.69,
-     "session": "2026-12-22"
+     "value": 61438.76,
+     "changePct": 1.58,
+     "session": "2026-12-21"
     },
     {
      "name": "Hang Seng",
@@ -131,6 +203,96 @@ window.EDITIONS = [
    ],
    "stories": [
     {
+     "region": "Amérique",
+     "category": "Nasdaq",
+     "title": "Mardi : les puces plombent le Nasdaq, la série de hausses s'arrête",
+     "summary": "En début de séance, le Nasdaq Composite perdait entre 1,2 % et 1,7 % et le S&P 500 entre 0,6 % et 0,9 % selon les sources, ce qui mettait fin à quatre séances de hausse. La majorité des valeurs du S&P 500 progressaient, mais les fabricants de puces ont tiré l'indice vers le bas.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "C'est la plus longue série de hausses depuis octobre qui est menacée ; les chiffres sont intraday et peuvent changer d'ici la clôture.",
+     "image": "https://www.post-gazette.com/resizer/v2/D4CNKBXABFHORIS4HBMVWIINSA.jpg?auth=c8cb483fe9bd550953da765ed29e3bd0b50fa4ff30f46f7313e1967071a3b676&width=1280&height=720&focal=4492,2036&quality=85",
+     "links": [
+      {
+       "label": "AP via Post-Gazette : Wall Street en séance",
+       "url": "https://post-gazette.com/business/personal-finance/stock-market-today-december-22-2026-COV3JFEP62NQ64E4UH4EAXZGDU",
+       "lang": "EN"
+      },
+      {
+       "label": "Yahoo Finance : direct de la séance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
+       "lang": "EN"
+      }
+     ]
+    },
+    {
+     "region": "Amérique",
+     "category": "Tech US",
+     "title": "Mardi : Nvidia, AMD et Broadcom chutent après le vote sur les exports de puces",
+     "summary": "Nvidia perdait environ 4 %, Broadcom 4,2 % et AMD 7,2 % en séance. Le vote du Congrès pourrait limiter la croissance des revenus de l'industrie américaine et provoquer des représailles de la Chine, selon des analystes cités par l'AP.",
+     "whyLabel": "Le contexte",
+     "why": "Le groupe néerlandais ASML a averti que la mesure « pourrait perturber davantage les chaînes d'approvisionnement mondiales » des semi-conducteurs.",
+     "image": "https://www.post-gazette.com/resizer/v2/D4CNKBXABFHORIS4HBMVWIINSA.jpg?auth=c8cb483fe9bd550953da765ed29e3bd0b50fa4ff30f46f7313e1967071a3b676&width=1280&height=720&focal=4492,2036&quality=85",
+     "links": [
+      {
+       "label": "AP via Post-Gazette",
+       "url": "https://post-gazette.com/business/personal-finance/stock-market-today-december-22-2026-COV3JFEP62NQ64E4UH4EAXZGDU",
+       "lang": "EN"
+      }
+     ]
+    },
+    {
+     "region": "Amérique",
+     "category": "Macro / Fed",
+     "title": "Mardi : pétrole en hausse, taux élevés et moral des consommateurs en baisse",
+     "summary": "Le Brent gagnait 3,1 % à 93,41 dollars le baril, et le rendement des bons du Trésor à 10 ans restait à 5,02 %. La confiance des consommateurs a reculé plus que prévu, selon le Conference Board.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Le pétrole plus cher alimente la crainte d'inflation, et la Réserve fédérale devrait relever ses taux au moins deux fois l'an prochain, selon l'AP.",
+     "image": "https://www.post-gazette.com/resizer/v2/D4CNKBXABFHORIS4HBMVWIINSA.jpg?auth=c8cb483fe9bd550953da765ed29e3bd0b50fa4ff30f46f7313e1967071a3b676&width=1280&height=720&focal=4492,2036&quality=85",
+     "links": [
+      {
+       "label": "AP via Post-Gazette",
+       "url": "https://post-gazette.com/business/personal-finance/stock-market-today-december-22-2026-COV3JFEP62NQ64E4UH4EAXZGDU",
+       "lang": "EN"
+      }
+     ]
+    },
+    {
+     "region": "Europe",
+     "category": "Europe",
+     "title": "Mardi : l'Europe termine en hausse malgré la baisse des puces",
+     "summary": "Le CAC 40 a gagné 0,55 % et le DAX 0,59 % selon les données du jour, dans le sillage de la plupart des places européennes, alors que l'Asie avait fini plus faible.",
+     "whyLabel": "En bref",
+     "why": "ASML, fleuron européen des machines à puces, a réagi au vote américain en évoquant un risque pour les chaînes d'approvisionnement mondiales.",
+     "image": "https://www.post-gazette.com/resizer/v2/D4CNKBXABFHORIS4HBMVWIINSA.jpg?auth=c8cb483fe9bd550953da765ed29e3bd0b50fa4ff30f46f7313e1967071a3b676&width=1280&height=720&focal=4492,2036&quality=85",
+     "links": [
+      {
+       "label": "AP via Post-Gazette",
+       "url": "https://post-gazette.com/business/personal-finance/stock-market-today-december-22-2026-COV3JFEP62NQ64E4UH4EAXZGDU",
+       "lang": "EN"
+      }
+     ]
+    },
+    {
+     "region": "Asie",
+     "category": "Asie",
+     "title": "Mardi : Séoul et Tokyo reculent, pénalisés par les valeurs de l'IA",
+     "summary": "La Bourse de Séoul a perdu 2,2 % et celle de Tokyo 0,7 %, entraînées par les valeurs liées à l'IA. SK Hynix, fabricant coréen de puces mémoire, a cédé environ 5 %.",
+     "whyLabel": "Le contexte",
+     "why": "Les marchés asiatiques ont réagi à l'adoption aux États-Unis des contrôles à l'export de puces vers la Chine.",
+     "image": "https://www.post-gazette.com/resizer/v2/D4CNKBXABFHORIS4HBMVWIINSA.jpg?auth=c8cb483fe9bd550953da765ed29e3bd0b50fa4ff30f46f7313e1967071a3b676&width=1280&height=720&focal=4492,2036&quality=85",
+     "links": [
+      {
+       "label": "AP via Post-Gazette",
+       "url": "https://post-gazette.com/business/personal-finance/stock-market-today-december-22-2026-COV3JFEP62NQ64E4UH4EAXZGDU",
+       "lang": "EN"
+      },
+      {
+       "label": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
+       "lang": "EN"
+      }
+     ]
+    },
+    {
      "category": "S&P 500",
      "title": "Lundi : Wall Street prolonge sa remontée, portée par l'IA",
      "summary": "Le S&P 500 a gagné 0,7 % (7 349,16 points), le Dow Jones 0,5 % (49 799,83) et le Nasdaq Composite 0,5 % (25 017,28). C'est la quatrième hausse quotidienne d'affilée du S&P 500, sa plus longue série depuis début octobre.",
@@ -147,7 +309,18 @@ window.EDITIONS = [
      "region": "Amérique"
     }
    ],
-   "quick": []
+   "quick": [
+    {
+     "text": "Gilead Sciences gagnait environ 3 % en séance après l'approbation accélérée par la FDA de son traitement contre le myélome multiple.",
+     "url": "https://post-gazette.com/business/personal-finance/stock-market-today-december-22-2026-COV3JFEP62NQ64E4UH4EAXZGDU",
+     "lang": "EN"
+    },
+    {
+     "text": "Anthropic (ANT), entrée lundi au Nasdaq-100, reculait encore en séance (environ -7,5 % selon Yahoo Finance).",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
+     "lang": "EN"
+    }
+   ]
   }
  },
  {
