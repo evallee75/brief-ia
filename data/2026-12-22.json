@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-22",
+  "intro": "Ce mardi, aucune actu IA nouvelle n'a pu être vérifiée à la source : l'édition IA est vide et le volet Bourse est réduit à la séance de lundi.",
+  "stories": [],
+  "quick": [],
+  "markets": {
+    "intro": "Lundi, Wall Street a terminé en hausse pour la quatrième séance de suite : le S&P 500 a gagné 0,7 % à 7 349 points et le Nasdaq Composite 0,5 % à 25 017 points, portés par un regain d'achats sur des valeurs liées à l'IA.",
+    "indices": [
+      {
+        "name": "Nasdaq Composite",
+        "region": "US",
+        "value": 25017.28,
+        "changePct": 0.52,
+        "session": "2026-12-21"
+      },
+      {
+        "name": "Nasdaq 100",
+        "region": "US",
+        "value": 27897.92,
+        "changePct": 0.26,
+        "session": "2026-12-21"
+      },
+      {
+        "name": "S&P 500",
+        "region": "US",
+        "value": 7349.16,
+        "changePct": 0.66,
+        "session": "2026-12-21"
+      },
+      {
+        "name": "Dow Jones",
+        "region": "US",
+        "value": 49799.83,
+        "changePct": 0.45,
+        "session": "2026-12-21"
+      },
+      {
+        "name": "VIX (peur)",
+        "region": "US",
+        "value": 17.0,
+        "changePct": -2.24,
+        "session": "2026-12-21"
+      },
+      {
+        "name": "CAC 40",
+        "region": "Europe",
+        "value": 8221.56,
+        "changePct": 0.82,
+        "session": "2026-12-21"
+      },
+      {
+        "name": "DAX",
+        "region": "Europe",
+        "value": 25786.97,
+        "changePct": 1.26,
+        "session": "2026-12-21"
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "region": "Europe",
+        "value": 6160.26,
+        "changePct": 0.65,
+        "session": "2026-12-21"
+      },
+      {
+        "name": "Nikkei 225",
+        "region": "Asie",
+        "value": 61013.6,
+        "changePct": -0.69,
+        "session": "2026-12-22"
+      },
+      {
+        "name": "Hang Seng",
+        "region": "Asie",
+        "value": 22214.8,
+        "changePct": 0.95,
+        "session": "2026-12-21"
+      }
+    ],
+    "stocks": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "value": 141.44,
+        "changePct": 0.16,
+        "session": "2026-12-21"
+      },
+      {
+        "ticker": "AAPL",
+        "name": "Apple",
+        "value": 342.01,
+        "changePct": 1.26,
+        "session": "2026-12-21"
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "value": 458.76,
+        "changePct": 1.46,
+        "session": "2026-12-21"
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "value": 290.16,
+        "changePct": 2.72,
+        "session": "2026-12-21"
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "value": 269.62,
+        "changePct": 1.98,
+        "session": "2026-12-21"
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "value": 722.49,
+        "changePct": 1.41,
+        "session": "2026-12-21"
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla",
+        "value": 391.54,
+        "changePct": -0.46,
+        "session": "2026-12-21"
+      }
+    ],
+    "stories": [
+      {
+        "category": "S&P 500",
+        "title": "Lundi : Wall Street prolonge sa remontée, portée par l'IA",
+        "summary": "Le S&P 500 a gagné 0,7 % (7 349,16 points), le Dow Jones 0,5 % (49 799,83) et le Nasdaq Composite 0,5 % (25 017,28). C'est la quatrième hausse quotidienne d'affilée du S&P 500, sa plus longue série depuis début octobre.",
+        "whyLabel": "Le contexte",
+        "why": "Le S&P 500 est revenu à moins de 6 % de son record, après avoir perdu près de 12 % par rapport à ce niveau la semaine précédente.",
+        "image": "https://www.lanacion.com.ar/resizer/v2/how-major-us-stock-indexes-fared-monday-F2MFM54O5JGYDAZQYCO2NSLHQM.JPG?auth=02ee9fb86cc584c07a28dd130d122076ac32ad5bc39eca0f5ea268cfb7c98a45&width=1200&height=800&quality=70&smart=true",
+        "links": [
+          {
+            "label": "La Nación (AP)",
+            "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12212026-nid21122026/",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      }
+    ],
+    "quick": []
+  }
+}
