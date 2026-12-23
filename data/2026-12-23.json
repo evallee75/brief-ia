@@ -1,0 +1,424 @@
+{
+  "date": "2026-12-23",
+  "intro": "OpenAI réserve son modèle GPT-Ada à quelques partenaires, Meta fait dialoguer les assistants entre eux, New York impose plus de transparence aux IA, et les valeurs de puces plombent Wall Street.",
+  "stories": [
+    {
+      "category": "Produits",
+      "title": "OpenAI ouvre « Voyager » : un modèle très puissant, GPT-Ada, réservé à quelques partenaires",
+      "summary": "OpenAI a lancé le 21 décembre Voyager, un programme qui donne à des entreprises et des laboratoires l'accès à GPT-Ada, un modèle encore non commercialisé et réputé parmi les plus puissants. AMD, Shopify et Epic Games font partie des premiers partenaires ; il n'y a pas d'accès public.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "Les grands laboratoires d'IA gardent désormais leurs meilleurs modèles pour des partenaires choisis, avant toute sortie grand public. OpenAI n'a pas publié de tarifs.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957",
+      "links": [
+        {
+          "label": "TechCrunch : OpenAI cherche des partenaires pour GPT-Ada",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "lang": "EN"
+        },
+        {
+          "label": "OpenAI : présentation de Voyager",
+          "url": "https://openai.com/index/voyager/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Régulation",
+      "title": "New York oblige les développeurs d'IA à dévoiler d'où viennent leurs données d'entraînement",
+      "summary": "La gouverneure Kathy Hochul a promulgué une loi imposant aux créateurs d'IA générative de publier un résumé des données utilisées pour entraîner leurs modèles : sources, volume, présence de contenus protégés par le droit d'auteur, données personnelles. Les publications sont attendues d'ici le 1er janvier 2027. Un second texte exige des métadonnées indiquant qu'un contenu a été généré par IA.",
+      "whyLabel": "À savoir",
+      "why": "Les informations viennent de la page du gouvernement de l'État et d'un suivi d'actualité qui s'appuie sur le registre de l'Assemblée de New York.",
+      "image": "",
+      "links": [
+        {
+          "label": "Gouvernement de New York : signature des lois sur l'IA",
+          "url": "https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Cybersécurité",
+      "title": "GPT-6.2 Cyber : le modèle d'OpenAI qui enchaîne les failles de sécurité presque seul",
+      "summary": "OpenAI a présenté GPT-6.2 Cyber, un modèle destiné à des équipes de sécurité sélectionnées. Selon l'entreprise, il a trouvé dans le logiciel d'un équipement réseau six failles qu'il a combinées pour obtenir un contrôle total à distance, avec très peu d'aide humaine. Il sait aussi écrire des correctifs.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "Le même outil peut protéger ou attaquer : c'est pour cela que l'accès est limité à des équipes triées sur le volet.",
+      "image": "https://image.theregister.com/5318062.jpg?imageId=5318062&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "links": [
+        {
+          "label": "The Register : GPT-6.2 Cyber",
+          "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Produits",
+      "title": "Meta lance Muse Network : des assistants IA qui s'organisent entre eux",
+      "summary": "Meta permet de connecter votre assistant Muse à ceux de vos proches ou collègues pour comparer des agendas, relayer des informations ou faire le suivi de projets. Chacun choisit avec qui se connecter, ce que son assistant peut partager, et valide les échanges. Les « espaces » créés dans Muse deviennent partageables.",
+      "whyLabel": "En bref",
+      "why": "C'est un pas de plus vers des assistants qui agissent en votre nom, ici en coordination avec ceux des autres.",
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/Muse-Network-x-Shared-Spaces_Social-Share.jpg?w=1200",
+      "links": [
+        {
+          "label": "Meta : Muse Network",
+          "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Marchés",
+      "title": "Les puces d'IA lâchent Wall Street après le vote du Congrès sur les exports vers la Chine",
+      "summary": "Mardi, le Nasdaq a perdu 1,1 % et le S&P 500 0,4 %, mettant fin à quatre séances de hausse. Nvidia a reculé de 4,6 % et AMD de 5,8 % après l'adoption du texte qui bloque les puces les plus avancées vers la Chine. La note de crédit de Nvidia est aussi dans le viseur de S&P Global.",
+      "whyLabel": "Le contexte",
+      "why": "Le texte part chez Donald Trump pour signature ; les analystes évoquent un frein pour le secteur et de possibles représailles de Pékin.",
+      "image": "https://www.bnnbloomberg.ca/resizer/v2/ZJYCNFYKQXDKDL5D2ITJZAPGEY.jpg?smart=true&auth=75c80f3266e136efabe34711f859f2db1d4c6391bc627f7b9893c62566c2adaa&width=1200&height=630",
+      "links": [
+        {
+          "label": "BNN Bloomberg : la série de hausses de Wall Street s'arrête",
+          "url": "https://www.bnnbloomberg.ca/business/international/2026/12/22/tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/",
+          "lang": "EN"
+        },
+        {
+          "label": "Motley Fool : les valeurs IA chutent",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Éthique",
+      "title": "Anthropic publie une nouvelle version de la « constitution » de Claude",
+      "summary": "Anthropic a mis à jour le texte qui guide le comportement de Claude. Il ajoute des règles pour travailler avec d'autres agents IA, y compris des copies de Claude : coopérer, refuser toute activité illégale et la signaler à un humain, demander une validation humaine lors de longues tâches autonomes. La sécurité reste la priorité numéro un.",
+      "whyLabel": "À savoir",
+      "why": "Anthropic précise que cette version ne change pas profondément l'usage quotidien de Claude. Elle est publiée en libre diffusion.",
+      "image": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
+      "links": [
+        {
+          "label": "Anthropic : mise à jour de la constitution de Claude",
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Produits",
+      "title": "Google lance Antigravity sur Android et iPhone pour piloter ses agents IA à distance",
+      "summary": "L'application permet de suivre, depuis un téléphone, des agents IA qui travaillent sur du code : on y voit ce qui tourne, on valide ou refuse des actions, et on reçoit une notification quand un agent a fini ou attend une réponse. Elle n'est pas disponible dans l'UE, au Royaume-Uni et en Suisse, selon 9to5Google.",
+      "whyLabel": "En bref",
+      "why": "Les agents IA deviennent des collaborateurs qu'on supervise à distance, comme un message qui attend votre feu vert.",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-antigravity-mobile-cover-a.jpg?quality=82&strip=all&resize=1200,628",
+      "links": [
+        {
+          "label": "9to5Google : Antigravity sur Android et iPhone",
+          "url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Cybersécurité",
+      "title": "Plus de 8 000 faux « skills » pour agents IA diffusent un logiciel voleur de données",
+      "summary": "Des chercheurs de JFrog ont découvert une campagne qui propulse en tête du site skills.sh des milliers de modules piégés pour agents de programmation. Ils installent un logiciel voleur de données sur Windows. La campagne continuait le 22 décembre ; GitHub supprime vite les dépôts concernés.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "Les modules qu'on ajoute à un agent IA s'exécutent comme du code : il faut les traiter avec la même prudence qu'un logiciel téléchargé.",
+      "image": "",
+      "links": [
+        {
+          "label": "JFrog : la campagne LeaderboardCoup",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Régulation",
+      "title": "Hochul oppose son veto à deux textes sur l'IA, dont le bilan de l'impact sur l'emploi",
+      "summary": "La gouverneure de New York a rejeté un projet qui aurait obligé les employeurs à déclarer chaque année l'effet de l'IA sur leurs effectifs, ainsi qu'un autre qui interdisait aux médias de remplacer des journalistes par de l'IA. Aucune explication publique n'a été relevée dans ces articles.",
+      "whyLabel": "Le contexte",
+      "why": "Ces vetos interviennent le même week-end que la signature de la loi sur la transparence des données d'entraînement.",
+      "image": "https://news-api.bgov.com/v1/resize-image?url=https%3A%2F%2Fbloomberg-bna-brightspot.s3.us-east-1.amazonaws.com%2F20%2Fb0%2Fdf7f2e3a468cbe6754428d9ead2f%2Fbli-ai-intellectual-property.png&width=1200&height=630&fit=cover&removeAnimation=true",
+      "links": [
+        {
+          "label": "Bloomberg Government : veto sur le bilan emploi/IA",
+          "url": "https://news.bgov.com/daily-labor-report/hochul-vetoes-ai-job-impact-reporting-mandate-for-ny-employers",
+          "lang": "EN"
+        },
+        {
+          "label": "Bloomberg Government : veto sur l'IA dans le journalisme",
+          "url": "https://news.bgov.com/delaware-brief/hochul-vetoes-ny-bill-to-ban-replacing-journalists-with-ai-tools",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Business",
+      "title": "Earendil lève 25 millions de dollars et lance Pi Roam, un « système d'exploitation » open source pour agents IA",
+      "summary": "L'équipe derrière l'outil de programmation Pi a levé 25 millions de dollars et lance en version alpha publique Pi Roam, une plateforme open source pour créer et faire tourner des agents IA sur plusieurs appareils.",
+      "whyLabel": "À savoir",
+      "why": "C'est un projet plutôt destiné aux développeurs, mais il illustre la course aux outils pour agents IA.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
+      "links": [
+        {
+          "label": "TechCrunch : Pi Roam",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "lang": "EN"
+        }
+      ]
+    }
+  ],
+  "quick": [
+    {
+      "text": "Google a ouvert ce week-end ses « agents distants » Antigravity aux utilisateurs gratuits : un projet peut tourner dans le cloud sans garder son ordinateur allumé.",
+      "url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
+      "lang": "EN"
+    },
+    {
+      "text": "New York a aussi promulgué une loi imposant aux fournisseurs d'IA d'ajouter des métadonnées indiquant qu'un contenu a été généré par IA.",
+      "url": "https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency",
+      "lang": "EN"
+    }
+  ],
+  "markets": {
+    "intro": "Mardi, Wall Street a reculé : le Nasdaq Composite a perdu 1,1 % et le S&P 500 0,4 %, entraînés par les fabricants de puces après le vote du Congrès sur les exports vers la Chine, ce qui a mis fin à quatre séances de hausse.",
+    "indices": [
+      {
+        "name": "Nasdaq Composite",
+        "region": "US",
+        "value": 25017.28,
+        "changePct": 0.52,
+        "session": "2026-12-21"
+      },
+      {
+        "name": "Nasdaq 100",
+        "region": "US",
+        "value": 27897.92,
+        "changePct": 0.26,
+        "session": "2026-12-21"
+      },
+      {
+        "name": "S&P 500",
+        "region": "US",
+        "value": 7349.16,
+        "changePct": 0.66,
+        "session": "2026-12-21"
+      },
+      {
+        "name": "Dow Jones",
+        "region": "US",
+        "value": 49799.83,
+        "changePct": 0.45,
+        "session": "2026-12-21"
+      },
+      {
+        "name": "VIX (peur)",
+        "region": "US",
+        "value": 17.0,
+        "changePct": -2.24,
+        "session": "2026-12-21"
+      },
+      {
+        "name": "CAC 40",
+        "region": "Europe",
+        "value": 8221.56,
+        "changePct": 0.82,
+        "session": "2026-12-21"
+      },
+      {
+        "name": "DAX",
+        "region": "Europe",
+        "value": 25786.97,
+        "changePct": 1.26,
+        "session": "2026-12-21"
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "region": "Europe",
+        "value": 6160.26,
+        "changePct": 0.65,
+        "session": "2026-12-21"
+      },
+      {
+        "name": "Nikkei 225",
+        "region": "Asie",
+        "value": 60196.63,
+        "changePct": -2.02,
+        "session": "2026-12-23"
+      },
+      {
+        "name": "Hang Seng",
+        "region": "Asie",
+        "value": 22214.8,
+        "changePct": 0.95,
+        "session": "2026-12-21"
+      }
+    ],
+    "stocks": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "value": 141.44,
+        "changePct": 0.16,
+        "session": "2026-12-21"
+      },
+      {
+        "ticker": "AAPL",
+        "name": "Apple",
+        "value": 342.01,
+        "changePct": 1.26,
+        "session": "2026-12-21"
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "value": 458.76,
+        "changePct": 1.46,
+        "session": "2026-12-21"
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "value": 290.16,
+        "changePct": 2.72,
+        "session": "2026-12-21"
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "value": 269.62,
+        "changePct": 1.98,
+        "session": "2026-12-21"
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "value": 722.49,
+        "changePct": 1.41,
+        "session": "2026-12-21"
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla",
+        "value": 391.54,
+        "changePct": -0.46,
+        "session": "2026-12-21"
+      }
+    ],
+    "stories": [
+      {
+        "region": "Amérique",
+        "category": "Nasdaq",
+        "title": "Mardi : le Nasdaq recule de 1,1 %, la série de hausses s'arrête",
+        "summary": "Le Nasdaq Composite a cédé 271 points à 24 745,98 (-1,1 %) et le S&P 500 31 points à 7 318,07 (-0,4 %), leur première baisse en cinq séances. Le Dow Jones a presque fait du surplace (49 781,23). La majorité des valeurs du S&P 500 ont progressé, mais le poids des fabricants de puces a tiré l'indice vers le bas.",
+        "whyLabel": "Pourquoi c'est important",
+        "why": "Selon l'AP, c'est la fin de la plus longue série de hausses de Wall Street depuis octobre.",
+        "image": "https://www.bnnbloomberg.ca/resizer/v2/ZJYCNFYKQXDKDL5D2ITJZAPGEY.jpg?smart=true&auth=75c80f3266e136efabe34711f859f2db1d4c6391bc627f7b9893c62566c2adaa&width=1200&height=630",
+        "links": [
+          {
+            "label": "BNN Bloomberg (AP) : Wall Street",
+            "url": "https://www.bnnbloomberg.ca/business/international/2026/12/22/tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "region": "Amérique",
+        "category": "Tech US",
+        "title": "Les puces plombent la cote : Nvidia -4,6 %, AMD -5,8 %, Broadcom -2,7 %",
+        "summary": "Les fabricants de puces ont chuté après l'adoption par le Congrès du texte qui garde les puces et équipements les plus avancés hors de Chine. Nvidia est la plus lourde pesée sur le S&P 500 ; sa note de crédit est aussi suivie de près par S&P Global, et le Congrès enquête sur la présence de ses puces en Chine. Cadence a lâché environ 14 % selon Motley Fool.",
+        "whyLabel": "Le contexte",
+        "why": "Le texte doit encore être signé par Donald Trump ; les analystes anticipent un frein à la croissance du secteur et d'éventuelles représailles de la Chine.",
+        "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6bed94039085ab0e598f1900dcfa3ba0c2291f3d-3590x2680.jpg&w=1200&op=resize",
+        "links": [
+          {
+            "label": "BNN Bloomberg (AP) : Wall Street",
+            "url": "https://www.bnnbloomberg.ca/business/international/2026/12/22/tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/",
+            "lang": "EN"
+          },
+          {
+            "label": "Motley Fool : les valeurs IA chutent",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "region": "Amérique",
+        "category": "Macro / Fed",
+        "title": "Pétrole à 93,90 dollars, taux à 5 % : l'inflation reste un souci",
+        "summary": "Le Brent a gagné 3,6 % à 93,90 dollars, environ 10 dollars de plus que la semaine dernière. Le taux à 10 ans américain est resté autour de 5,01 %. La confiance des consommateurs a baissé plus que prévu, ce que l'organisme Conference Board relie aux taux élevés. Selon l'AP, des responsables de la Fed anticiperaient au moins deux hausses de taux l'an prochain.",
+        "whyLabel": "À savoir",
+        "why": "Un pétrole plus cher alimente l'inflation, ce qui limite la marge de manœuvre de la banque centrale.",
+        "image": "",
+        "links": [
+          {
+            "label": "BNN Bloomberg (AP) : Wall Street",
+            "url": "https://www.bnnbloomberg.ca/business/international/2026/12/22/tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "region": "Amérique",
+        "category": "S&P 500",
+        "title": "Derrière la baisse, la plupart des valeurs du S&P 500 progressaient",
+        "summary": "Malgré le recul de l'indice, la majorité des actions du S&P 500 ont monté. Gilead a gagné 3,8 % après l'approbation accélérée par la FDA d'un traitement contre le myélome multiple, et ConocoPhillips 2,2 % avec le pétrole.",
+        "whyLabel": "En bref",
+        "why": "Le recul est concentré sur quelques géants des puces.",
+        "image": "",
+        "links": [
+          {
+            "label": "BNN Bloomberg (AP) : Wall Street",
+            "url": "https://www.bnnbloomberg.ca/business/international/2026/12/22/tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "region": "Europe",
+        "category": "Europe",
+        "title": "L'Europe résiste, mais ASML perd 3,2 % à Amsterdam",
+        "summary": "Les Bourses européennes ont terminé en légère hausse après une séance asiatique plus faible. Le fabricant néerlandais d'équipements pour puces ASML a reculé de 3,2 % : il a prévenu que la mesure américaine pourrait « perturber davantage » les chaînes d'approvisionnement mondiales.",
+        "whyLabel": "Le contexte",
+        "why": "ASML fournit les machines qui servent à fabriquer les puces les plus avancées.",
+        "image": "",
+        "links": [
+          {
+            "label": "BNN Bloomberg (AP) : Wall Street",
+            "url": "https://www.bnnbloomberg.ca/business/international/2026/12/22/tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "region": "Asie",
+        "category": "Asie",
+        "title": "Séoul perd 2,2 % et Tokyo 0,7 % sur fond de craintes pour les valeurs IA",
+        "summary": "Les places asiatiques ont reculé, pénalisées par les valeurs liées à l'IA après le vote américain sur les puces.",
+        "whyLabel": "En bref",
+        "why": "Les chiffres de ce jour viennent de l'AP ; le tableau ci-dessus affiche les dernières clôtures disponibles.",
+        "image": "",
+        "links": [
+          {
+            "label": "BNN Bloomberg (AP) : Wall Street",
+            "url": "https://www.bnnbloomberg.ca/business/international/2026/12/22/tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/",
+            "lang": "EN"
+          }
+        ]
+      }
+    ],
+    "quick": [
+      {
+        "text": "Gilead Sciences a gagné 3,8 % après l'approbation accélérée par la FDA de son traitement contre le myélome multiple.",
+        "url": "https://www.bnnbloomberg.ca/business/international/2026/12/22/tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/",
+        "lang": "EN"
+      },
+      {
+        "text": "Le Brent a pris 3,6 % à 93,90 dollars, soit environ 10 dollars de plus que la semaine dernière, où il avait touché un plus bas de quatre mois.",
+        "url": "https://www.bnnbloomberg.ca/business/international/2026/12/22/tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/",
+        "lang": "EN"
+      }
+    ]
+  }
+}
