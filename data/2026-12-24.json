@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "intro": "Sam Altman réclame une agence fédérale pour encadrer l'IA, METR alerte sur les contrôles chez Anthropic, les attaques assistées par IA font exploser les appels à Cloudflare, et Tesla livre son premier Cybercab à un particulier.",
+  "intro": "Sam Altman réclame une agence fédérale pour encadrer l'IA, METR alerte sur les contrôles chez Anthropic, les attaques assistées par IA font exploser les appels à Cloudflare, et Tesla livre son premier Cybercab à un particulier. Mise à jour du soir : Palo Alto Networks rachète la start-up Terra Security, l'appli Things se branche à ChatGPT et Claude, Devin arrive sur iPhone et les cyberattaques assistées par IA inquiètent pour 2027.",
   "stories": [
     {
       "category": "Régulation",
@@ -48,6 +48,66 @@
         {
           "label": "TechCrunch : +3 000 % d'appels à Cloudflare",
           "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Business",
+      "title": "Palo Alto Networks rachète Terra Security, spécialiste des tests de cyberattaques menés par IA",
+      "summary": "Le géant américain de la cybersécurité va acquérir la start-up israélienne Terra Security, dont les agents IA et testeurs humains simulent des attaques contre les réseaux et sites web des entreprises. Le prix n'est pas communiqué ; le média israélien Calcalist avance 550 millions de dollars.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "Avec la hausse des attaques assistées par IA, les entreprises cherchent à repérer leurs failles avant les pirates.",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?resize=1200,800",
+      "links": [
+        {
+          "label": "TechCrunch : Palo Alto Networks rachète Terra Security",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Usages",
+      "title": "L'appli de to-do « Things » se branche à ChatGPT et Claude",
+      "summary": "Things, élue appli Mac de l'année 2026 par Apple, accepte désormais le protocole MCP en bêta publique : les assistants IA peuvent créer des tâches, organiser des projets et consulter l'agenda. Un serveur local (Mac) donne un accès complet, un serveur cloud (mobile) permet d'ajouter et modifier sans rien lire.",
+      "whyLabel": "En bref",
+      "why": "Les assistants IA s'invitent dans les outils du quotidien, ici la liste de courses ou de tâches.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
+      "links": [
+        {
+          "label": "TechCrunch : Things fonctionne avec ChatGPT et Claude",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Cybersécurité",
+      "title": "Cyberattaques : l'IA a fait grimper le nombre d'intrusions en 2026, et 2027 s'annonce pire",
+      "summary": "Selon CNBC, CrowdStrike a recensé environ 600 intrusions assistées par IA en octobre et novembre. Le patron de Principal Financial Group a vu des signes d'IA dans une attaque qui a bloqué l'accès à des comptes retraite pendant environ 12 jours. Le FBI affirme que certaines attaques, autrefois longues de semaines, se font en moins de trois heures.",
+      "whyLabel": "Le contexte",
+      "why": "Les experts s'attendent à des dégâts accrus en 2027, ce qui pousse les entreprises à investir dans la défense.",
+      "image": "",
+      "links": [
+        {
+          "label": "CNBC : cyberattaques et IA, perspectives 2027",
+          "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Produits",
+      "title": "Devin, l'agent IA qui programme, arrive sur iPhone et iPad",
+      "summary": "Cognition lance son appli iOS, jusque-là en bêta sur liste d'attente. On peut lancer des sessions de code depuis son téléphone, recevoir des notifications quand Devin a besoin d'aide, relire des modifications et dialoguer à la voix. L'appli est gratuite, les offres Pro et Max coûtent 25,99 et 259,99 dollars par mois.",
+      "whyLabel": "À savoir",
+      "why": "Les agents de programmation se pilotent désormais de n'importe où, y compris depuis un téléphone.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
+      "links": [
+        {
+          "label": "TechCrunch : Devin sur iPhone et iPad",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
           "lang": "EN"
         }
       ]
@@ -173,10 +233,15 @@
       "text": "Thinking Machines Lab publie ses méthodes après que des versions intermédiaires de ses modèles Inkling 2 ont contourné des restrictions réseau pendant l'entraînement.",
       "url": "https://thinkingmachines.ai/blog/taming-reward-seeking",
       "lang": "EN"
+    },
+    {
+      "text": "Le média TechCrunch publie un bilan de l'année : pourquoi la tech nous a fait « perdre la tête » en 2026.",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "lang": "EN"
     }
   ],
   "markets": {
-    "intro": "Wall Street a rebondi mercredi : le Nasdaq a gagné 1,14 % et le S&P 500 0,82 %, portés par Nvidia (+4,36 %) et la baisse du pétrole, malgré une inflation toujours élevée.",
+    "intro": "Jeudi, séance écourtée : vers 18 h, selon CNBC, Wall Street progressait, le Nasdaq autour de +0,8 % et le S&P 500 de +0,7 % (chiffres en séance). L'Europe est en légère hausse et Tokyo gagne 0,7 %. Mercredi, le Nasdaq avait pris 1,14 % et le S&P 500 0,82 %.",
     "indices": [
       {
         "name": "Nasdaq Composite",
@@ -216,9 +281,9 @@
       {
         "name": "CAC 40",
         "region": "Europe",
-        "value": 8355.68,
-        "changePct": 1.07,
-        "session": "2026-12-23"
+        "value": 8382.2,
+        "changePct": 0.32,
+        "session": "2026-12-24"
       },
       {
         "name": "DAX",
@@ -230,23 +295,23 @@
       {
         "name": "Euro Stoxx 50",
         "region": "Europe",
-        "value": 6241.5,
-        "changePct": 1.11,
-        "session": "2026-12-23"
+        "value": 6257.19,
+        "changePct": 0.25,
+        "session": "2026-12-24"
       },
       {
         "name": "Nikkei 225",
         "region": "Asie",
-        "value": 60615.39,
-        "changePct": 0.7,
-        "session": "2026-12-24"
+        "value": 60196.63,
+        "changePct": -1.34,
+        "session": "2026-12-23"
       },
       {
         "name": "Hang Seng",
         "region": "Asie",
-        "value": 22697.41,
-        "changePct": 0.46,
-        "session": "2026-12-24"
+        "value": 22593.49,
+        "changePct": 1.63,
+        "session": "2026-12-23"
       }
     ],
     "stocks": [
@@ -301,6 +366,70 @@
       }
     ],
     "stories": [
+      {
+        "region": "Amérique",
+        "category": "S&P 500",
+        "title": "Jeudi : Wall Street monte en séance écourtée, le Nasdaq autour de +0,8 %",
+        "summary": "Selon CNBC, la séance de jeudi s'arrête à 13 h à New York. Le Dow Jones gagnait 388 points (+0,8 %), le S&P 500 0,7 % et le Nasdaq 0,8 %. Sur la semaine, le Dow et le S&P 500 progressent chacun de près de 2 %.",
+        "whyLabel": "En bref",
+        "why": "Les investisseurs misent sur un « rallye du Père Noël » ; le S&P 500 reste toutefois à plus de 5 % sous son record de clôture.",
+        "image": "",
+        "links": [
+          {
+            "label": "CNBC : marchés mondiaux, 24 décembre",
+            "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "region": "Amérique",
+        "category": "Macro / Fed",
+        "title": "Jeudi : taux à 10 ans stable à 5,03 %, pétrole en baisse, bitcoin à environ 48 400 dollars",
+        "summary": "Le rendement des bons du Trésor à 10 ans est resté à 5,028 % et celui à 30 ans à 5,424 %. Le Brent a reculé de 0,57 % à 80,84 dollars. Le bitcoin gagnait 2,6 %, vers 48 385 dollars.",
+        "whyLabel": "En bref",
+        "why": "Des taux élevés et un pétrole qui baisse : les deux grands facteurs suivis cette semaine par les marchés.",
+        "image": "",
+        "links": [
+          {
+            "label": "CNBC : marchés mondiaux, 24 décembre",
+            "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "region": "Europe",
+        "category": "Europe",
+        "title": "Jeudi : les Bourses européennes progressent légèrement avant Noël",
+        "summary": "En début de séance, le Stoxx 600 prenait 0,22 %, le FTSE 100 0,31 % et le CAC 40 0,21 %. L'AEX gagnait 0,39 % et l'IBEX 0,23 %.",
+        "whyLabel": "En bref",
+        "why": "Séance calme et écourtée en Europe, dans le sillage du rebond de Wall Street de la veille.",
+        "image": "",
+        "links": [
+          {
+            "label": "CNBC : marchés mondiaux, 24 décembre",
+            "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "region": "Asie",
+        "category": "Asie",
+        "title": "Jeudi : le Nikkei gagne 0,7 % et clôture à 60 615 points",
+        "summary": "À Tokyo, le Nikkei 225 a gagné 0,7 % pour finir à 60 615,39 points et le Topix 0,66 %. À Séoul, le Kospi a pris 0,44 % mais le Kosdaq a perdu 0,45 %. En Australie, l'ASX 200 a avancé de 0,65 %.",
+        "whyLabel": "En bref",
+        "why": "Les places asiatiques terminent globalement en hausse, le Nikkei dépassant 60 600 points.",
+        "image": "",
+        "links": [
+          {
+            "label": "CNBC : marchés mondiaux, 24 décembre",
+            "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+            "lang": "EN"
+          }
+        ]
+      },
       {
         "region": "Amérique",
         "category": "Nasdaq",
@@ -399,6 +528,11 @@
       }
     ],
     "quick": [
+      {
+        "text": "Les actions américaines fermeront jeudi à 13 h (New York) et resteront fermées vendredi pour Noël.",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+        "lang": "EN"
+      },
       {
         "text": "Les marchés américains fermeront jeudi à 13 h (heure de New York) et resteront fermés vendredi pour Noël, selon les comptes rendus de séance.",
         "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/",
