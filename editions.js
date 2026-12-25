@@ -1,7 +1,7 @@
 window.EDITIONS = [
  {
   "date": "2026-12-25",
-  "intro": "Jour de Noël : Anthropic s'envole en Bourse, OpenAI relance les tests de son modèle EIM-1 et ChatGPT apprend à créer des sons.",
+  "intro": "Jour de Noël : Anthropic s'envole en Bourse, OpenAI relance les tests de son modèle EIM-1 et ChatGPT apprend à créer des sons. Mise à jour du soir : Trump va signer une loi qui durcit l'accès de la Chine aux puces IA, et un tribunal néerlandais ordonne à Meta d'arrêter de vendre ses lunettes IA.",
   "stories": [
    {
     "category": "Business",
@@ -44,6 +44,51 @@ window.EDITIONS = [
      {
       "label": "TNW : OpenAI ajoute la génération de sons",
       "url": "https://thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Régulation",
+    "title": "Trump va signer une loi qui durcit l'accès de la Chine aux puces IA américaines",
+    "summary": "Donald Trump a annoncé jeudi qu'il signerait un texte renforçant les contrôles à l'exportation des puces avancées et des machines pour les fabriquer. La loi a été adoptée à l'unanimité par les deux chambres du Congrès. Pékin menace de « contre-mesures résolues ».",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Selon Reuters, la Chine envisagerait de restreindre ses exportations de terres rares en réponse, ce qui pèserait sur de nombreux produits américains.",
+    "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/world/UET5NK3GEZJ4NFREZIFNVBOV4E-1798163811.jpg",
+    "links": [
+     {
+      "label": "Kathmandu Post (Reuters) : Trump va signer la loi sur les puces",
+      "url": "https://kathmandupost.com/world/2026/12/25/trump-to-sign-bill-restricting-china-s-access-to-ai-chips-beijing-threatens-retaliation",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Société",
+    "title": "Aux Pays-Bas, un tribunal ordonne à Meta d'arrêter de vendre ses lunettes IA",
+    "summary": "Le tribunal d'Amsterdam estime que les lunettes, discrètes et dotées d'un voyant d'enregistrement défaillant, permettent de filmer des personnes à leur insu. Meta ne peut plus traiter les enregistrements de personnes vivant aux Pays-Bas ni s'en servir pour entraîner son IA. Des amendes de 100 000 € par jour sont prévues à partir du 18 janvier 2027.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Le tribunal juge aussi que Meta enfreint le RGPD, le règlement européen sur les données personnelles. Un précédent possible pour les lunettes connectées en Europe.",
+    "image": "https://the-decoder.com/wp-content/uploads/2026/04/Ray-Ban-Meta-Always-On-KI.png",
+    "links": [
+     {
+      "label": "The Decoder : un tribunal néerlandais ordonne à Meta d'arrêter la vente",
+      "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Société",
+    "title": "Le roi Charles met en garde contre une IA qui éclipserait « la lumière de l'humanité »",
+    "summary": "Dans son message de Noël, Charles III a dit que l'IA a un potentiel de « grand bien et aussi de grand mal ». Il a salué ceux qui tendent la main aux personnes dans le besoin, un geste qui ne peut pas être « écrit en code informatique ».",
+    "whyLabel": "Le contexte",
+    "why": "Le pape Léon XIV a lui aussi appelé récemment à des règles internationales contraignantes sur l'IA.",
+    "image": "https://i.guim.co.uk/img/media/ad40eba8098c56bf2ac875480e9d25d1185988a8/508_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0",
+    "links": [
+     {
+      "label": "The Guardian : le discours de Noël du roi",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
       "lang": "EN"
      }
     ]
@@ -124,10 +169,15 @@ window.EDITIONS = [
     "text": "Singapour prévoirait des poursuites pénales dans l'enquête sur Megaspeed, selon Bloomberg.",
     "url": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
     "lang": "EN"
+   },
+   {
+    "text": "Amazon équipe ses livreurs de lunettes connectées IA, sans option de refus pour l'instant selon Digital Trends.",
+    "url": "https://www.digitaltrends.com/computing/amazon-smart-glasses-for-delivery-agents-are-here/",
+    "lang": "EN"
    }
   ],
   "markets": {
-   "intro": "Les marchés américains sont fermés pour Noël. Jeudi, séance écourtée : le Nasdaq a gagné 0,6 % et le S&P 500 0,7 %, dans un climat de fin d'année calme, après le rebond des puces mercredi.",
+   "intro": "Vendredi, jour de Noël, Wall Street est fermée et les Bourses européennes aussi : les chiffres ci-dessous sont ceux de la dernière séance. Jeudi, le Nasdaq avait gagné 0,6 % ; à suivre lundi, la loi américaine sur les puces que Trump va signer. Les marchés américains sont fermés pour Noël. Jeudi, séance écourtée : le Nasdaq a gagné 0,6 % et le S&P 500 0,7 %, dans un climat de fin d'année calme, après le rebond des puces mercredi.",
    "indices": [
     {
      "name": "Nasdaq Composite",
@@ -188,9 +238,9 @@ window.EDITIONS = [
     {
      "name": "Nikkei 225",
      "region": "Asie",
-     "value": 60245.04,
-     "changePct": -0.61,
-     "session": "2026-12-25"
+     "value": 60615.39,
+     "changePct": 0.7,
+     "session": "2026-12-24"
     },
     {
      "name": "Hang Seng",
@@ -252,6 +302,22 @@ window.EDITIONS = [
     }
    ],
    "stories": [
+    {
+     "region": "Amérique",
+     "category": "Macro / Fed",
+     "title": "Vendredi : Wall Street fermée pour Noël, mais la loi sur les puces inquiète AMD, Broadcom et ASML",
+     "summary": "Wall Street est fermée ce vendredi. Jeudi, Donald Trump a annoncé qu'il signerait une loi qui durcit l'accès de la Chine aux puces IA américaines. Selon Reuters, le texte pourrait pénaliser les ventes d'AMD, de Broadcom et du néerlandais ASML, et la Chine envisagerait en réponse des restrictions sur les terres rares.",
+     "whyLabel": "À savoir",
+     "why": "Les marchés rouvriront lundi : les valeurs des puces seront à suivre de près.",
+     "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/world/UET5NK3GEZJ4NFREZIFNVBOV4E-1798163811.jpg",
+     "links": [
+      {
+       "label": "Kathmandu Post (Reuters) : Trump va signer la loi sur les puces",
+       "url": "https://kathmandupost.com/world/2026/12/25/trump-to-sign-bill-restricting-china-s-access-to-ai-chips-beijing-threatens-retaliation",
+       "lang": "EN"
+      }
+     ]
+    },
     {
      "category": "Nasdaq",
      "title": "Jeudi : Wall Street termine en hausse avant Noël, le Nasdaq gagne 0,6 %",
