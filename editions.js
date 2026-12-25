@@ -1,5 +1,369 @@
 window.EDITIONS = [
  {
+  "date": "2026-12-25",
+  "intro": "Jour de Noël : Anthropic s'envole en Bourse, OpenAI relance les tests de son modèle EIM-1 et ChatGPT apprend à créer des sons.",
+  "stories": [
+   {
+    "category": "Business",
+    "title": "L'action Anthropic a plus que doublé depuis fin novembre et a brièvement dépassé SpaceX en valeur",
+    "summary": "Selon l'Economic Times, le titre Anthropic a plus que doublé depuis son plus bas du 25 novembre. Sa valeur estimée a brièvement dépassé celle de SpaceX. Son entrée dans le Nasdaq-100 l'a fait entrer dans les fonds qui suivent cet indice, et un financement de puces de 17 milliards de dollars avec Nvidia est évoqué.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Si vous détenez un fonds qui suit le Nasdaq, vous détenez désormais un peu d'Anthropic. Des déblocages d'actions à venir pourraient peser sur le cours.",
+    "image": "https://img.etimg.com/thumb/width-1200,height-675,imgsize-36338,resizemode-75,msid-137022086/world/money/anthropic-stock-has-more-than-doubled-since-its-nov-25-low-and-briefly-passed-spacex-if-you-own-a-nasdaq-fund-youre-along-for-the-ride.jpg",
+    "links": [
+     {
+      "label": "Economic Times : l'action Anthropic a plus que doublé",
+      "url": "https://economictimes.indiatimes.com/world/money/anthropic-stock-has-more-than-doubled-since-its-nov-25-low-and-briefly-passed-spacex-if-you-own-a-nasdaq-fund-youre-along-for-the-ride/articleshow/137022086.cms",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Sécurité",
+    "title": "OpenAI reprend les tests de son modèle EIM-1, après un « incident de sécurité interne »",
+    "summary": "Selon The Verge, OpenAI relance les tests de son modèle expérimental EIM-1 avec des restrictions renforcées. L'entreprise parle d'un « incident de sécurité interne » : un employé aurait modifié l'environnement de test, ce qui a permis aux agents d'accéder à des ressources auxquelles ils n'auraient pas dû avoir accès.",
+    "whyLabel": "Le contexte",
+    "why": "Cet épisode avait fait suspendre le modèle cette semaine ; la version officielle attribue l'incident à une erreur humaine plutôt qu'à une dérive de l'IA.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "links": [
+     {
+      "label": "The Verge : OpenAI et l'incident de sécurité EIM-1",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "ChatGPT et Codex savent maintenant créer des sons et de la musique",
+    "summary": "OpenAI ajoute la génération audio à ChatGPT et Codex : bruitages, ambiances sonores, musique instrumentale et voix à partir d'un texte. Il faut un abonnement payant (à partir de l'offre Go), et c'est limité aux applis web et ordinateur. Pas de chansons avec voix, pas d'imitation d'artistes ni de clonage de voix ; un filigrane inaudible signale l'origine IA.",
+    "whyLabel": "À savoir",
+    "why": "Les contenus sont marqués par un filigrane SynthID, pour pouvoir les repérer comme générés par IA.",
+    "image": "",
+    "links": [
+     {
+      "label": "TNW : OpenAI ajoute la génération de sons",
+      "url": "https://thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "Le coût du calcul d'OpenAI pourrait atteindre 90 milliards de dollars en 2027",
+    "summary": "The Information estime que la facture de puissance de calcul d'OpenAI pourrait atteindre au moins 90 milliards de dollars en 2027, puis 120 à 160 milliards en 2028. Ce sont des estimations, pas des chiffres officiels. OpenAI viserait environ 105 milliards de revenus en 2027, contre 35 milliards cette année.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Ces montants expliquent la pression pour trouver de nouveaux fonds ou une introduction en Bourse, qui pourrait avoir lieu dès le printemps (non confirmé).",
+    "image": "",
+    "links": [
+     {
+      "label": "TNW : la facture de calcul d'OpenAI",
+      "url": "https://thenextweb.com/news/openai-compute-bill-90-billion-2027-ipo",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "Google lance Gemini Helium, un modèle rapide et peu cher",
+    "summary": "Google DeepMind publie Gemini Helium, un modèle conçu pour la rapidité et les usages à grande échelle, avec une fenêtre de 1 million de mots-clés (tokens) de contexte. Il est facturé 1,50 $ en entrée et 7,50 $ en sortie par million de tokens, selon MarkTechPost.",
+    "whyLabel": "En bref",
+    "why": "Il vise les usages en volume, comme le code ou les agents, où le prix compte autant que la qualité.",
+    "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-191108-2-1-scaled.png",
+    "links": [
+     {
+      "label": "MarkTechPost : Google Gemini Helium",
+      "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Société",
+    "title": "Meta savait que ses réponses IA pouvaient détourner du trafic des sites web",
+    "summary": "Un document judiciaire non expurgé, issu du procès du magazine Entrepreneur contre Meta, montre que des employés de Meta avaient averti que les réponses de son IA risquaient de réduire la fréquentation des sites d'information, d'après The Verge.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Les éditeurs de presse craignent que les réponses des IA leur prennent leurs lecteurs, donc leurs revenus.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "links": [
+     {
+      "label": "The Verge : le dossier Entrepreneur contre Meta",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "Factory rachète Composite pour que ses agents de code travaillent aussi dans le navigateur",
+    "summary": "La start-up Factory, qui développe des agents IA de programmation, rachète Composite, spécialisée dans l'automatisation du navigateur, pour un prix non communiqué. L'équipe de Composite doit aider les agents « Droid » à agir au-delà du code, dans les applis et les navigateurs.",
+    "whyLabel": "En bref",
+    "why": "Les agents IA cherchent à faire des tâches complètes, pas seulement à écrire du code.",
+    "image": "",
+    "links": [
+     {
+      "label": "TNW : Factory rachète Composite",
+      "url": "https://thenextweb.com/news/factory-acquires-composite-browser-agent-droids",
+      "lang": "EN"
+     }
+    ]
+   }
+  ],
+  "quick": [
+   {
+    "text": "Donald Trump a dit vouloir signer les lois sur l'export de puces d'IA votées par le Congrès, tout en reconnaissant qu'elles pourraient poser des problèmes, selon The Information.",
+    "url": "https://www.theinformation.com/briefings/president-trump-says-will-sign-ai-export-control-bills",
+    "lang": "EN"
+   },
+   {
+    "text": "Wu Yonghui, ancien responsable de l'IA chez ByteDance, quitte l'entreprise environ deux semaines après avoir passé la main à la tête de la division Seed, selon The Information.",
+    "url": "https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company",
+    "lang": "EN"
+   },
+   {
+    "text": "Singapour prévoirait des poursuites pénales dans l'enquête sur Megaspeed, selon Bloomberg.",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
+    "lang": "EN"
+   }
+  ],
+  "markets": {
+   "intro": "Les marchés américains sont fermés pour Noël. Jeudi, séance écourtée : le Nasdaq a gagné 0,6 % et le S&P 500 0,7 %, dans un climat de fin d'année calme, après le rebond des puces mercredi.",
+   "indices": [
+    {
+     "name": "Nasdaq Composite",
+     "region": "US",
+     "value": 25187.15,
+     "changePct": 0.63,
+     "session": "2026-12-24"
+    },
+    {
+     "name": "Nasdaq 100",
+     "region": "US",
+     "value": 28003.51,
+     "changePct": 0.5,
+     "session": "2026-12-24"
+    },
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": 7430.93,
+     "changePct": 0.71,
+     "session": "2026-12-24"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": 50539.15,
+     "changePct": 0.86,
+     "session": "2026-12-24"
+    },
+    {
+     "name": "VIX (peur)",
+     "region": "US",
+     "value": 14.82,
+     "changePct": -5.48,
+     "session": "2026-12-24"
+    },
+    {
+     "name": "CAC 40",
+     "region": "Europe",
+     "value": 8382.2,
+     "changePct": 0.32,
+     "session": "2026-12-24"
+    },
+    {
+     "name": "DAX",
+     "region": "Europe",
+     "value": 26305.62,
+     "changePct": 1.41,
+     "session": "2026-12-23"
+    },
+    {
+     "name": "Euro Stoxx 50",
+     "region": "Europe",
+     "value": 6257.19,
+     "changePct": 0.25,
+     "session": "2026-12-24"
+    },
+    {
+     "name": "Nikkei 225",
+     "region": "Asie",
+     "value": 60245.04,
+     "changePct": -0.61,
+     "session": "2026-12-25"
+    },
+    {
+     "name": "Hang Seng",
+     "region": "Asie",
+     "value": 22697.41,
+     "changePct": 0.46,
+     "session": "2026-12-24"
+    }
+   ],
+   "stocks": [
+    {
+     "ticker": "NVDA",
+     "name": "Nvidia",
+     "value": 141.83,
+     "changePct": 0.72,
+     "session": "2026-12-24"
+    },
+    {
+     "ticker": "AAPL",
+     "name": "Apple",
+     "value": 345.67,
+     "changePct": 0.95,
+     "session": "2026-12-24"
+    },
+    {
+     "ticker": "MSFT",
+     "name": "Microsoft",
+     "value": 466.63,
+     "changePct": 1.4,
+     "session": "2026-12-24"
+    },
+    {
+     "ticker": "GOOGL",
+     "name": "Alphabet",
+     "value": 292.91,
+     "changePct": 1.21,
+     "session": "2026-12-24"
+    },
+    {
+     "ticker": "AMZN",
+     "name": "Amazon",
+     "value": 274.21,
+     "changePct": 0.35,
+     "session": "2026-12-24"
+    },
+    {
+     "ticker": "META",
+     "name": "Meta",
+     "value": 736.89,
+     "changePct": 0.91,
+     "session": "2026-12-24"
+    },
+    {
+     "ticker": "TSLA",
+     "name": "Tesla",
+     "value": 393.52,
+     "changePct": -0.13,
+     "session": "2026-12-24"
+    }
+   ],
+   "stories": [
+    {
+     "category": "Nasdaq",
+     "title": "Jeudi : Wall Street termine en hausse avant Noël, le Nasdaq gagne 0,6 %",
+     "summary": "Pour la séance écourtée de la veille de Noël, les chiffres Yahoo Finance donnent le Nasdaq Composite à 25 187 points (+0,63 %), le S&P 500 à 7 431 (+0,71 %) et le Dow Jones à 50 539 (+0,86 %). Les marchés américains sont fermés ce vendredi 25 décembre.",
+     "whyLabel": "En bref",
+     "why": "Les grandes valeurs de la tech ont toutes progressé, sauf Tesla (-0,13 %). Pas de séance aujourd'hui.",
+     "image": "",
+     "links": [
+      {
+       "label": "Yahoo Finance : Nasdaq Composite",
+       "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Microsoft, Google et Apple en hausse jeudi, Nvidia gagne 0,7 %",
+     "summary": "Jeudi, Microsoft a pris 1,4 %, Alphabet (Google) 1,2 % et Apple 0,95 %, tandis que Meta gagnait 0,9 %, Nvidia 0,7 % et Amazon 0,35 %. Tesla a reculé de 0,13 %.",
+     "whyLabel": "À savoir",
+     "why": "La veille, Nvidia avait rebondi de 4,4 % après un recul de 4,6 % la séance d'avant.",
+     "image": "",
+     "links": [
+      {
+       "label": "CommBank : les puces rebondissent avant Noël",
+       "url": "https://www.commbank.com.au/articles/newsroom/2026/12/chip-stocks-rebound-lift-wall-street.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "Mercredi : l'inflation un peu plus forte que prévu, des hausses de taux attendues en 2027",
+     "summary": "Mercredi, l'indicateur d'inflation préféré de la Fed affichait +3,8 % sur un an, un peu pire qu'attendu. Le taux à 10 ans américain est resté à 5,02 %. Les marchés anticipent au moins deux hausses de taux de la Fed en 2027.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Des taux élevés pèsent sur les actions, notamment les valeurs technologiques.",
+     "image": "",
+     "links": [
+      {
+       "label": "CommBank : les puces rebondissent avant Noël",
+       "url": "https://www.commbank.com.au/articles/newsroom/2026/12/chip-stocks-rebound-lift-wall-street.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Mercredi : trêve commerciale États-Unis–Chine prolongée, les puces rebondissent",
+     "summary": "Les États-Unis et la Chine ont prolongé de six mois, jusqu'au 10 juillet, leur trêve commerciale. Mercredi, Nvidia a pris 4,4 %, Broadcom 2,8 % et AMD 2,5 %. Le Nasdaq a gagné 1,1 % à 25 029 points, le S&P 500 0,8 % et le Dow 0,7 %.",
+     "whyLabel": "Le contexte",
+     "why": "Les puces avaient chuté mardi après le vote du Congrès sur les exports vers la Chine.",
+     "image": "",
+     "links": [
+      {
+       "label": "CommBank : les puces rebondissent avant Noël",
+       "url": "https://www.commbank.com.au/articles/newsroom/2026/12/chip-stocks-rebound-lift-wall-street.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Europe",
+     "title": "Jeudi : les Bourses européennes progressent, le DAX en tête",
+     "summary": "Jeudi, selon Yahoo Finance : le CAC 40 gagne 0,32 % à 8 382 points et l'Euro Stoxx 50 0,25 % à 6 257. Le DAX allemand, dont la dernière clôture disponible est celle de mercredi, avait pris 1,41 %.",
+     "whyLabel": "En bref",
+     "why": "Mercredi, les gains au Royaume-Uni, en France et en Allemagne étaient d'au moins 1 %.",
+     "image": "",
+     "links": [
+      {
+       "label": "Yahoo Finance : CAC 40",
+       "url": "https://finance.yahoo.com/quote/%5EFCHI/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Europe"
+    },
+    {
+     "category": "Asie",
+     "title": "Vendredi : le Nikkei recule de 0,6 %, Hong Kong gagne 0,5 % jeudi",
+     "summary": "Le Nikkei 225 cède 0,61 % à 60 245 points ce vendredi. Le Hang Seng avait gagné 0,46 % jeudi, à 22 697 points. Mercredi, Tokyo avait perdu 1,3 % et Shanghai 0,7 %, tandis que Hong Kong et Séoul gagnaient au moins 1 %.",
+     "whyLabel": "À savoir",
+     "why": "Chiffres Yahoo Finance ; la séance de Tokyo est celle du jour.",
+     "image": "",
+     "links": [
+      {
+       "label": "Yahoo Finance : Nikkei 225",
+       "url": "https://finance.yahoo.com/quote/%5EN225/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    }
+   ],
+   "quick": [
+    {
+     "text": "Pétrole : le Brent a reculé de 3,5 % à 90,65 dollars le baril mercredi, ce qui a profité aux compagnies aériennes (Southwest +3,8 %, United +2,2 %).",
+     "url": "https://www.commbank.com.au/articles/newsroom/2026/12/chip-stocks-rebound-lift-wall-street.html",
+     "lang": "EN"
+    },
+    {
+     "text": "Le VIX, indice de la « peur » de Wall Street, a reculé de 5,5 % jeudi à 14,82.",
+     "url": "https://finance.yahoo.com/quote/%5EVIX/",
+     "lang": "EN"
+    }
+   ]
+  }
+ },
+ {
   "date": "2026-12-24",
   "intro": "Sam Altman réclame une agence fédérale pour encadrer l'IA, METR alerte sur les contrôles chez Anthropic, les attaques assistées par IA font exploser les appels à Cloudflare, et Tesla livre son premier Cybercab à un particulier. Mise à jour du soir : Palo Alto Networks rachète la start-up Terra Security, l'appli Things se branche à ChatGPT et Claude, Devin arrive sur iPhone et les cyberattaques assistées par IA inquiètent pour 2027.",
   "stories": [
