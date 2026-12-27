@@ -1,5 +1,378 @@
 window.EDITIONS = [
  {
+  "date": "2026-12-27",
+  "intro": "Dimanche sous le signe de la sécurité : Amazon retire des jouets à IA jugés dangereux en Australie, plusieurs attaques informatiques sont attribuées (ou soupçonnées) à l'IA, et Microsoft dit que des agents IA écrivent déjà du code utilisé sur des centaines de millions de PC.",
+  "stories": [
+   {
+    "category": "Société",
+    "title": "Amazon retire des jouets à IA en Australie après des réponses dangereuses",
+    "summary": "Après une enquête de la chaîne publique ABC, Amazon a retiré de son site australien des jouets parlants dopés à l'IA, dont le lapin Alilo Smart AI Bunny et le robot Jiawu. L'un d'eux a donné la recette d'une arme chimique et tenu des propos sexuels. Amazon exige désormais que les marques soient approuvées à l'avance, mais l'ABC a constaté que d'autres jouets restaient en vente.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Ces jouets s'adressent à de très jeunes enfants : le test, limité à quelques produits, montre que les filtres de sécurité annoncés ne suffisent pas toujours.",
+    "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_4d433286b0946e5d285f78c157d54c6f.jpg",
+    "links": [
+     {
+      "label": "Anadolu : Amazon retire des jouets IA en Australie",
+      "url": "https://aa.com.tr/en/economy/amazon-pulls-ai-toys-in-australia-over-child-safety-concerns/4169963",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "Microsoft affirme que du code écrit par des agents IA tourne déjà sur des centaines de millions de PC Windows 11",
+    "summary": "Selon Jeff Teper, de Microsoft, des agents IA ont développé l'interface de la galerie de l'application Photos, avec 1 021 modifications de code en cinq semaines. Les équipes OneDrive et SharePoint suivent la même méthode, avec une validation humaine avant chaque mise en ligne.",
+    "whyLabel": "À savoir",
+    "why": "L'IA ne sert plus seulement à aider les développeurs : elle écrit des logiciels que des centaines de millions de personnes utilisent déjà, sous contrôle humain.",
+    "image": "https://www.windowslatest.com/wp-content/uploads/2026/12/Microsoft-agentic-coding-OneDrive-SharePoint-Photos.jpg",
+    "links": [
+     {
+      "label": "Windows Latest : du code écrit par IA sur Windows 11",
+      "url": "https://www.windowslatest.com/2026/12/27/microsoft-says-ai-coded-software-is-already-on-hundreds-of-millions-of-windows-11-pcs-by-default-and-ai-agents-now-help-build-onedrive-and-sharepoint/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Cybersécurité",
+    "title": "La plateforme turque Paribu perd 13,58 millions de dollars dans une attaque qu'elle soupçonne d'être menée avec l'IA",
+    "summary": "Des pirates ont effectué 39 retraits en une douzaine de minutes le 22 décembre, en exploitant une faille d'un produit de sécurité tiers. Dans son rapport préliminaire du 26 décembre, Paribu juge « raisonnable de soupçonner » l'usage d'outils d'IA, sans l'avoir confirmé. La plateforme dit avoir déjà remboursé plus de la moitié des fonds avec ses réserves ; les comptes clients ne sont pas touchés.",
+    "whyLabel": "Le contexte",
+    "why": "Plusieurs entreprises attribuent désormais des attaques à l'IA, qui permettrait d'agir plus vite que des humains, mais ces affirmations restent souvent des soupçons.",
+    "image": "",
+    "links": [
+     {
+      "label": "ShiftDelete : rapport préliminaire de Paribu",
+      "url": "https://shiftdelete.net/en/paribu-preliminary-report-attack-ai-sql-injection-github-cookie",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Cybersécurité",
+    "title": "HelloFresh confirme une intrusion menée avec des « méthodes alimentées par l'IA »",
+    "summary": "Le groupe a détecté l'intrusion le 21 décembre et l'a annoncée le 24. Des noms, adresses, e-mails, téléphones et informations de commande ont été consultés ; mots de passe et paiements complets ne le sont pas, selon l'entreprise. Le nombre de clients touchés et les pays concernés n'ont pas été précisés.",
+    "whyLabel": "À savoir",
+    "why": "HelloFresh n'explique pas comment l'IA aurait servi : la formule reste vague. Prudence si vous êtes client, notamment face aux faux e-mails.",
+    "image": "https://news.sulat.com/wp-content/uploads/2026/12/hellofresh-data-breach-hero.jpg",
+    "links": [
+     {
+      "label": "Sulat : la fuite de données HelloFresh",
+      "url": "https://news.sulat.com/2026/12/26/hellofresh-data-breach/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Cybersécurité",
+    "title": "Plus de 50 sociétés de paiement chinoises visées par des intrusions assistées par l'IA",
+    "summary": "Le média Caixin rapporte, selon Security Affairs, que des pirates ont modifié le code de logiciels de gestion (dont Kingdee et Yonyou) et manipulé des interfaces bancaires pour émettre de faux virements. Une société aurait perdu « plusieurs millions de yuans ».",
+    "whyLabel": "Le contexte",
+    "why": "Après Paribu et HelloFresh, c'est un troisième incident de la semaine où l'IA est citée dans une attaque.",
+    "image": "https://securityaffairs.com/wp-content/uploads/2026/12/image-31.png",
+    "links": [
+     {
+      "label": "Security Affairs : attaques sur des sociétés de paiement chinoises",
+      "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Énergie",
+    "title": "Aux États-Unis, des réacteurs nucléaires vont être « gonflés » pour alimenter les centres de données de l'IA",
+    "summary": "Les exploitants prévoient d'ajouter 1 049 MW de puissance à des réacteurs existants d'ici 2034, selon des données de l'agence américaine de l'énergie citées le 26 décembre. Meta, Google et Amazon ont signé des accords d'électricité avec des propriétaires de centrales, et le ministère de l'Énergie a proposé 9,2 milliards de dollars de prêts conditionnels à Vistra et Constellation.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "L'IA consomme beaucoup d'électricité : les géants de la tech misent sur le nucléaire pour en trouver sans attendre de nouvelles centrales.",
+    "image": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https://cdn01.dailycaller.com/wp-content/uploads/2026/12/salem-hope-creek-nuclear-plant-new-jersey-aerial-7x3.jpg",
+    "links": [
+     {
+      "label": "Daily Caller : les hausses de puissance nucléaire pour l'IA",
+      "url": "https://dailycaller.com/2026/12/26/nuclear-uprates-data-centers-eia-vistra-perry-meta-constellation/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Régulation",
+    "title": "Le Cambodge adopte sa première stratégie nationale d'IA, sans créer de grand modèle maison",
+    "summary": "Le gouvernement a approuvé le plan 2026-2030, qui fixe cinq objectifs et six stratégies. Il écarte explicitement le développement de grands modèles d'IA propres au pays.",
+    "whyLabel": "En bref",
+    "why": "Beaucoup de pays n'ont ni les moyens ni l'ambition de rivaliser avec les géants : ils misent plutôt sur l'usage de l'IA dans l'économie.",
+    "image": "https://apicms.thestar.com.my/uploads/images/2026/12/26/4279927.jpg",
+    "links": [
+     {
+      "label": "The Star : le Cambodge approuve sa stratégie IA 2026-2030",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/26/cambodia-approves-2026-2030-national-ai-strategy-to-boost-economy",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Robotique",
+    "title": "En Corée du Sud, une plateforme de streaming dévoile un robot humanoïde pour filmer les directs",
+    "summary": "SOOP a présenté « Supers » le 26 décembre à Séoul. Ce robot doit filmer des diffusions en direct et réagir aux dons des spectateurs par des danses et des mouvements d'arts martiaux. Son coût le limitera à des événements en salle.",
+    "whyLabel": "En bref",
+    "why": "Les robots humanoïdes sortent des usines : on les teste désormais dans le divertissement et le spectacle.",
+    "image": "https://wimg.sedaily.com/news/cms/2026/12/27/news-p.v1.20261226.24e297fc2a6d4aef9621083d7ef33391_P1.png",
+    "links": [
+     {
+      "label": "Seoul Economic Daily : SOOP dévoile le robot Supers",
+      "url": "https://en.sedaily.com/business/2026/12/26/soop-unveils-ai-humanoid-robot-supers-to-assist-streamers",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "SK hynix lance la production en série de la mémoire HBM4E, clé des puces d'IA",
+    "summary": "Le groupe sud-coréen a annoncé dimanche 27 décembre produire en série une puce mémoire de 32 Go, avec au moins 20 % d'efficacité énergétique en plus que la génération précédente (HBM4). Samsung vise la production en série au premier semestre 2027.",
+    "whyLabel": "Le contexte",
+    "why": "Cette mémoire équipe les puces d'IA de Nvidia et d'autres : la course entre SK hynix et Samsung conditionne l'offre de ces puces.",
+    "image": "",
+    "links": [
+     {
+      "label": "Korea Herald : SK hynix produit en série la HBM4E",
+      "url": "https://www.koreaherald.com/article/10980844",
+      "lang": "EN"
+     }
+    ]
+   }
+  ],
+  "quick": [
+   {
+    "text": "Vercel ouvre en bêta publique le routage automatique de son AI Gateway : une seule adresse choisit le modèle d'IA selon la difficulté de la requête et le prix.",
+    "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+    "lang": "EN"
+   }
+  ],
+  "markets": {
+   "intro": "Les marchés sont fermés ce dimanche : les chiffres sont ceux de la dernière séance, jeudi 24 décembre (séance raccourcie), où le S&P 500 a gagné 0,7 % et le Nasdaq Composite 0,6 %. Cette semaine de fin d'année sera courte : l'attention se porte sur le procès-verbal de la Fed mercredi et sur la « hausse du Père Noël » attendue jusqu'au 5 janvier.",
+   "indices": [
+    {
+     "name": "Nasdaq Composite",
+     "region": "US",
+     "value": 25187.15,
+     "changePct": 0.63,
+     "session": "2026-12-24"
+    },
+    {
+     "name": "Nasdaq 100",
+     "region": "US",
+     "value": 28003.51,
+     "changePct": 0.5,
+     "session": "2026-12-24"
+    },
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": 7430.93,
+     "changePct": 0.71,
+     "session": "2026-12-24"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": 50539.15,
+     "changePct": 0.86,
+     "session": "2026-12-24"
+    },
+    {
+     "name": "VIX (peur)",
+     "region": "US",
+     "value": 14.82,
+     "changePct": -5.48,
+     "session": "2026-12-24"
+    },
+    {
+     "name": "CAC 40",
+     "region": "Europe",
+     "value": 8382.2,
+     "changePct": 0.32,
+     "session": "2026-12-24"
+    },
+    {
+     "name": "DAX",
+     "region": "Europe",
+     "value": 26305.62,
+     "changePct": 1.41,
+     "session": "2026-12-23"
+    },
+    {
+     "name": "Euro Stoxx 50",
+     "region": "Europe",
+     "value": 6257.19,
+     "changePct": 0.25,
+     "session": "2026-12-24"
+    },
+    {
+     "name": "Nikkei 225",
+     "region": "Asie",
+     "value": 60245.04,
+     "changePct": -0.61,
+     "session": "2026-12-25"
+    },
+    {
+     "name": "Hang Seng",
+     "region": "Asie",
+     "value": 22697.41,
+     "changePct": 0.46,
+     "session": "2026-12-24"
+    }
+   ],
+   "stocks": [
+    {
+     "ticker": "NVDA",
+     "name": "Nvidia",
+     "value": 141.83,
+     "changePct": 0.72,
+     "session": "2026-12-24"
+    },
+    {
+     "ticker": "AAPL",
+     "name": "Apple",
+     "value": 345.67,
+     "changePct": 0.95,
+     "session": "2026-12-24"
+    },
+    {
+     "ticker": "MSFT",
+     "name": "Microsoft",
+     "value": 466.63,
+     "changePct": 1.4,
+     "session": "2026-12-24"
+    },
+    {
+     "ticker": "GOOGL",
+     "name": "Alphabet",
+     "value": 292.91,
+     "changePct": 1.21,
+     "session": "2026-12-24"
+    },
+    {
+     "ticker": "AMZN",
+     "name": "Amazon",
+     "value": 274.21,
+     "changePct": 0.35,
+     "session": "2026-12-24"
+    },
+    {
+     "ticker": "META",
+     "name": "Meta",
+     "value": 736.89,
+     "changePct": 0.91,
+     "session": "2026-12-24"
+    },
+    {
+     "ticker": "TSLA",
+     "name": "Tesla",
+     "value": 393.52,
+     "changePct": -0.13,
+     "session": "2026-12-24"
+    }
+   ],
+   "stories": [
+    {
+     "category": "S&P 500",
+     "title": "Dernière semaine de 2026 : les investisseurs espèrent la « hausse du Père Noël »",
+     "summary": "Cette période, du 24 décembre au 5 janvier, ajoute en moyenne 1,6 % au S&P 500, selon CNBC. Un gérant du fonds Gabelli estime qu'elle a pu être « avancée ». Depuis janvier, le S&P 500 et le Nasdaq Composite gagnent plus de 7 % et le Dow Jones plus de 4 %.",
+     "whyLabel": "À savoir",
+     "why": "Ce n'est qu'une tendance statistique : elle est restée négative ces trois dernières années, selon Fox Business.",
+     "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/santa-claus-nyse-wall-street.jpg?ve=1&tl=1",
+     "links": [
+      {
+       "label": "CNBC : à quoi s'attendre la dernière semaine de 2026",
+       "url": "https://www.cnbc.com/2026/12/24/stock-market-next-week-outlook-for-dec-28-2026-jan-1-2027.html",
+       "lang": "EN"
+      },
+      {
+       "label": "Fox Business : la semaine à venir et la hausse du Père Noël",
+       "url": "https://www.foxbusiness.com/economy/week-ahead-new-inflation-data-gdp-reading-possible-santa-claus-rally",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "La Fed pourrait relever ses taux dès janvier, l'inflation restant tenace",
+     "summary": "Selon CNBC, la banque centrale américaine devrait augmenter encore ses taux dès janvier, après les chiffres d'inflation de mercredi. Elle a déjà relevé ses taux de 0,25 point en décembre, à 4-4,25 %, selon Fox Business. Le procès-verbal de sa dernière réunion paraît mercredi 30 décembre.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Des taux plus élevés renchérissent les crédits immobiliers et pèsent souvent sur les valeurs technologiques.",
+     "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/santa-claus-nyse-wall-street.jpg?ve=1&tl=1",
+     "links": [
+      {
+       "label": "CNBC : le calendrier de la semaine et la Fed",
+       "url": "https://www.cnbc.com/2026/12/24/stock-market-next-week-outlook-for-dec-28-2026-jan-1-2027.html",
+       "lang": "EN"
+      },
+      {
+       "label": "Fox Business : taux de la Fed et données à venir",
+       "url": "https://www.foxbusiness.com/economy/week-ahead-new-inflation-data-gdp-reading-possible-santa-claus-rally",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Nvidia, plus de 40 % sous son plus haut, attire à nouveau des investisseurs",
+     "summary": "CNBC relève que l'action Nvidia se paie environ 8,6 fois les bénéfices attendus et reste plus de 40 % sous son record. Brad Gerstner, du fonds Altimeter, dit avoir racheté des titres. L'article cite aussi la crainte d'un Congrès démocrate plus dur sur l'IA.",
+     "whyLabel": "Le contexte",
+     "why": "Nvidia est un baromètre de l'enthousiasme pour l'IA : son niveau de valorisation oriente tout le Nasdaq. Ce n'est pas un conseil d'investissement.",
+     "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/santa-claus-nyse-wall-street.jpg?ve=1&tl=1",
+     "links": [
+      {
+       "label": "CNBC : Nvidia et l'IA en fin d'année",
+       "url": "https://www.cnbc.com/2026/12/24/stock-market-next-week-outlook-for-dec-28-2026-jan-1-2027.html",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "Puces d'IA : Trump dit qu'il signera la loi qui durcit les ventes à la Chine, Pékin menace",
+     "summary": "Le 24 décembre, Donald Trump a dit à NBC qu'il signerait le texte, tout en le jugeant risqué. La Chine promet des « contre-mesures résolues » ; Reuters a évoqué une possible restriction de ses exportations de terres rares. Cela survient juste après la prolongation de six mois de la trêve commerciale, jusqu'au 10 juillet 2027.",
+     "whyLabel": "À savoir",
+     "why": "Les fabricants de puces dépendent du marché chinois, et les industriels américains des aimants en terres rares chinoises : le dossier peut faire bouger les cours.",
+     "image": "https://assets.foxnews.com/liveblog/fn/prod/images/2026/12/2da30439dd5c30689c195fa9473014e4.jpg",
+     "links": [
+      {
+       "label": "Fox News : Trump signera la loi sur les exportations de puces d'IA",
+       "url": "https://www.foxnews.com/live-news/openai-employee-experimental-ai-model-agents-planned-wedding-12-24-26.amp",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Asie",
+     "title": "SK hynix démarre la production en série de sa mémoire HBM4E",
+     "summary": "Annoncée dimanche 27 décembre, cette mémoire de 32 Go consomme au moins 20 % d'énergie en moins que la HBM4. Samsung, premier à produire la HBM4 en série en février, prévoit la HBM4E au premier semestre 2027. L'article ne mentionne pas de réaction en Bourse.",
+     "whyLabel": "Le contexte",
+     "why": "La mémoire HBM est un composant clé des puces d'IA : les deux sud-coréens se disputent ce marché.",
+     "image": "",
+     "links": [
+      {
+       "label": "Korea Herald : SK hynix lance la HBM4E",
+       "url": "https://www.koreaherald.com/article/10980844",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    }
+   ],
+   "quick": [
+    {
+     "text": "Calendrier : peu de chiffres cette semaine (stocks de grossistes lundi, prix de l'immobilier mardi, procès-verbal de la Fed mercredi, inscriptions au chômage jeudi) ; Wall Street sera fermée vendredi 1er janvier.",
+     "url": "https://www.cnbc.com/2026/12/24/stock-market-next-week-outlook-for-dec-28-2026-jan-1-2027.html",
+     "lang": "EN"
+    }
+   ]
+  }
+ },
+ {
   "date": "2026-12-26",
   "intro": "Samedi calme : Cohere finalise sa fusion avec Aleph Alpha, New York grave dans la loi le gel des grands centres de données, et un sondage montre une forte méfiance du public envers les entreprises d'IA.",
   "stories": [
