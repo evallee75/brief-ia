@@ -1,7 +1,7 @@
 window.EDITIONS = [
  {
   "date": "2026-12-28",
-  "intro": "Lundi sous tension autour des puces : Trump laisse la loi qui bloque les puces Nvidia les plus avancées vers la Chine devenir effective sans sa signature, Pékin menace de riposter, et Mistral reconnaît une intrusion dans son outil de code.",
+  "intro": "Lundi sous tension autour des puces : Trump laisse la loi qui bloque les puces Nvidia les plus avancées vers la Chine devenir effective sans sa signature, Pékin menace de riposter, et Mistral reconnaît une intrusion dans son outil de code. Mise à jour du soir : des pirates aidés par l'IA ont visé plus de 50 sociétés de paiement chinoises, les start-up d'IA ont levé un record en 2026 et les centres de données se heurtent à l'opposition locale.",
   "stories": [
    {
     "category": "Régulation",
@@ -54,6 +54,66 @@ window.EDITIONS = [
      {
       "label": "Trending Topics : cyberattaque chez Mistral, prévenus après 50 jours",
       "url": "https://www.trendingtopics.eu/mistral-cyberattack-vibe-sandbox-users/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Cybersécurité",
+    "title": "Des pirates aidés par l'IA ont infiltré plus de 50 sociétés de paiement chinoises",
+    "summary": "Selon Reuters, qui cite le média financier Caixin, des pirates utilisant l'IA ont pénétré les comptes de règlement de plus de 50 sociétés de paiement en Chine. Ils ont modifié du code et envoyé des ordres de virement aux banques ; les dernières attaques datent du 24 décembre et une société a perdu plusieurs millions de yuans. Les régulateurs ont demandé le lendemain de renforcer les défenses.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "C'est un exemple concret de l'IA utilisée pour attaquer des systèmes financiers.",
+    "image": "",
+    "links": [
+     {
+      "label": "AI Affairs : résumé de l'enquête de Reuters/Caixin",
+      "url": "https://www.aiaffairs.com/news/ai-assisted-attacks-chinese-payment-firms/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "Un record de 410 milliards de dollars levés en 2026 par les start-up, surtout dans l'IA",
+    "summary": "D'après S&P Global Market Intelligence, les entreprises de modèles et de logiciels d'IA ont levé 273 milliards de dollars en grosses levées de fonds jusqu'en novembre, soit environ 67 % des 410 milliards levés dans le monde. OpenAI (122 milliards) et Anthropic (65 milliards) pèsent à elles deux environ 46 % du total.",
+    "whyLabel": "En bref",
+    "why": "L'argent mondial du capital-risque se concentre sur quelques géants de l'IA.",
+    "image": "",
+    "links": [
+     {
+      "label": "AI Affairs : les méga-levées de 2026",
+      "url": "https://www.aiaffairs.com/markets/ai-models-software-record-410-billion-mega-rounds-2026/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Société",
+    "title": "Anthropic et OpenAI recrutent des chargés de relations locales pour leurs centres de données",
+    "summary": "Anthropic propose jusqu'à 295 000 dollars par an pour des postes aux États-Unis, dont un en Ohio chargé de répondre aux questions sur l'électricité, l'eau et les terrains. OpenAI recrute au Texas et dans le Sud-Est jusqu'à 251 000 dollars. Selon Modo Energy, 62 % des 232 projets de centres de données arrêtés ou annulés cette année aux États-Unis l'ont été à cause de l'opposition locale.",
+    "whyLabel": "Le contexte",
+    "why": "Les riverains deviennent un frein majeur au développement de l'IA.",
+    "image": "",
+    "links": [
+     {
+      "label": "AI Affairs : les offres d'emploi des labos d'IA",
+      "url": "https://www.aiaffairs.com/news/anthropic-openai-data-centre-community-outreach-jobs/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "Le méga-centre de données de SpaceX en Arizona (50 milliards de dollars) fait l'objet de quatre recours",
+    "summary": "Quatre recours contestent l'autorisation accordée par le comté de Cochise au projet Colossus 3, près de Willcox. Les opposants jugent la consultation du public insuffisante. Le projet est estimé à 50 milliards de dollars et pourrait réclamer jusqu'à six gigawatts d'électricité.",
+    "whyLabel": "À savoir",
+    "why": "Les centres de données géants se heurtent de plus en plus à la contestation locale.",
+    "image": "",
+    "links": [
+     {
+      "label": "AI Affairs : quatre recours contre le permis",
+      "url": "https://www.aiaffairs.com/markets/spacex-arizona-data-centre-four-appeals/",
       "lang": "EN"
      }
     ]
@@ -179,10 +239,20 @@ window.EDITIONS = [
     "text": "Le Dow Jones a clôturé au-dessus de 50 000 points le 24 décembre, une première.",
     "url": "https://www.kucoin.com/news/flash/u-s-markets-rise-on-christmas-eve-anthropic-hits-new-high-chip-stocks-fall",
     "lang": "EN"
+   },
+   {
+    "text": "Le Canada est pressé de dévoiler les conditions de son investissement pouvant atteindre 1,6 milliard de dollars dans Cohere ; la ministre de l'IA parle de données commercialement sensibles.",
+    "url": "https://www.aiaffairs.com/government/canada-cohere-investment-scrutiny/",
+    "lang": "EN"
+   },
+   {
+    "text": "La Chine fixe ses priorités 2027 : IA dans les usines, robots humanoïdes, calcul à grande échelle et 6G.",
+    "url": "https://technode.global/2026/12/28/china-2027-industrial-ai-robotics-6g",
+    "lang": "EN"
    }
   ],
   "markets": {
-   "intro": "Wall Street a fini la séance écourtée du 24 décembre en hausse (Nasdaq +0,63 %, S&P 500 +0,71 %), portée par la trêve commerciale États-Unis–Chine, malgré le recul des valeurs de puces. Lundi, l'Asie recule sur les craintes autour des puces.",
+   "intro": "Lundi, vers 18 h, Wall Street était en baisse en séance : le Nasdaq perdait environ 0,7 % et le S&P 500 environ 0,4 %, pénalisés par les valeurs de puces après la loi américaine sur les exportations vers la Chine et par une frappe sur Cuba. L'Europe a fini en hausse (CAC 40 +0,23 %). Les chiffres de Wall Street du tableau restent ceux de la veille de Noël (Nasdaq +0,63 %).",
    "indices": [
     {
      "name": "Nasdaq Composite",
@@ -222,30 +292,30 @@ window.EDITIONS = [
     {
      "name": "CAC 40",
      "region": "Europe",
-     "value": 8382.2,
-     "changePct": 0.32,
-     "session": "2026-12-24"
+     "value": 8401.16,
+     "changePct": 0.23,
+     "session": "2026-12-28"
     },
     {
      "name": "DAX",
      "region": "Europe",
-     "value": 26305.62,
-     "changePct": 1.41,
-     "session": "2026-12-23"
+     "value": 26454.58,
+     "changePct": 0.57,
+     "session": "2026-12-28"
     },
     {
      "name": "Euro Stoxx 50",
      "region": "Europe",
-     "value": 6257.19,
-     "changePct": 0.25,
-     "session": "2026-12-24"
+     "value": 6290.64,
+     "changePct": 0.79,
+     "session": "2026-12-28"
     },
     {
      "name": "Nikkei 225",
      "region": "Asie",
-     "value": 59947.27,
-     "changePct": -0.49,
-     "session": "2026-12-28"
+     "value": 60245.04,
+     "changePct": -0.61,
+     "session": "2026-12-25"
     },
     {
      "name": "Hang Seng",
@@ -307,6 +377,101 @@ window.EDITIONS = [
     }
    ],
    "stories": [
+    {
+     "category": "Nasdaq",
+     "title": "Lundi : le Nasdaq recule en séance, les puces plombées par la loi sur les exportations vers la Chine",
+     "summary": "Vers 16 h 30 à Paris, le Nasdaq perdait environ 0,7 %, le S&P 500 0,4 % et le Dow Jones 0,1 %. Les valeurs de puces étaient en tête des baisses : Nvidia environ -2 % et Micron environ -3 %, après la décision de Donald Trump de laisser devenir loi, sans signature, le texte qui interdit la vente des puces Blackwell à la Chine. Les volumes sont très faibles en cette période de fêtes.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Les chiffres sont ceux de la séance en cours, pas des clôtures. Le S&P 500 reste environ 5 % sous son record d'octobre.",
+     "image": "",
+     "links": [
+      {
+       "label": "Journal Arta : le Nasdaq et le S&P 500 reculent",
+       "url": "https://journalarta.com/en/2026/12/28/stock-market-today-nasdaq-and-sp-500-slip-on-china-chip-curbs-and-cuba-strike/",
+       "lang": "EN"
+      },
+      {
+       "label": "IBTimes : Wall Street en baisse",
+       "url": "https://www.ibtimes.co.uk/wall-street-falls-trump-china-ai-chip-restrictions-1841389",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "Lundi : une frappe américaine sur Cuba pèse sur les compagnies aériennes, les mines de terres rares montent",
+     "summary": "Donald Trump a annoncé une frappe de l'armée américaine sur Cuba visant son programme de drones et de missiles ; la Maison-Blanche dit qu'aucune autre n'est prévue pour l'instant. American Airlines a annulé tous ses vols vers Cuba pour la journée et les compagnies aériennes perdaient plus de 2 % en début de séance. À l'inverse, USA Rare Earth gagnait environ 8 % et MP Materials plus de 4 %, alors que la Chine envisagerait de limiter ses exportations de terres rares.",
+     "whyLabel": "À savoir",
+     "why": "Les marchés réagissent aux tensions géopolitiques en plus du dossier des puces.",
+     "image": "",
+     "links": [
+      {
+       "label": "Journal Arta : puces et frappe sur Cuba",
+       "url": "https://journalarta.com/en/2026/12/28/stock-market-today-nasdaq-and-sp-500-slip-on-china-chip-curbs-and-cuba-strike/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "Lundi : taux à 10 ans autour de 5 %, or et pétrole en baisse",
+     "summary": "En matinée à New York, le rendement du bon du Trésor à 10 ans restait proche de 5,03 %. L'or perdait environ 1,2 % (autour de 3 603 dollars), le Brent reculait de 0,8 % (87,53 dollars) et l'indice de volatilité VIX montait d'environ 9 % (16,11). L'indice mondial MSCI All-World reste en passe de gagner près de 7 % sur l'année.",
+     "whyLabel": "En bref",
+     "why": "Un VIX encore bas : les investisseurs restent plutôt calmes malgré la baisse des puces.",
+     "image": "",
+     "links": [
+      {
+       "label": "Journal Arta : autres marchés",
+       "url": "https://journalarta.com/en/2026/12/28/stock-market-today-nasdaq-and-sp-500-slip-on-china-chip-curbs-and-cuba-strike/",
+       "lang": "EN"
+      },
+      {
+       "label": "IBTimes : MSCI All-World",
+       "url": "https://www.ibtimes.co.uk/wall-street-falls-trump-china-ai-chip-restrictions-1841389",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Europe",
+     "title": "Lundi : les Bourses européennes finissent en hausse malgré la baisse des valeurs de puces à Wall Street",
+     "summary": "À la clôture européenne, le CAC 40 gagnait 0,23 %, le DAX 0,57 % et l'Euro Stoxx 50 0,79 %. Les marchés européens se sont donc bien tenus alors que Wall Street ouvrait en baisse sur les inquiétudes autour des puces.",
+     "whyLabel": "En bref",
+     "why": "Les indices européens, moins exposés aux grandes valeurs de puces américaines, ont été épargnés.",
+     "image": "",
+     "links": [
+      {
+       "label": "Journal Arta : l'Europe en hausse",
+       "url": "https://journalarta.com/en/2026/12/28/stock-market-today-nasdaq-and-sp-500-slip-on-china-chip-curbs-and-cuba-strike/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Europe"
+    },
+    {
+     "category": "Asie",
+     "title": "Lundi : les Bourses asiatiques surtout en baisse, Hong Kong recule de 1,4 %",
+     "summary": "Le Hang Seng de Hong Kong perdait environ 1,4 % en séance lundi, dans un marché asiatique majoritairement orienté à la baisse. La Chine a promis des contre-mesures à la loi américaine sur les puces et Reuters indique qu'elle envisage de limiter ses exportations de terres rares. Donald Trump a aussi associé Taïwan au dossier, ce que Taipei a contesté.",
+     "whyLabel": "Le contexte",
+     "why": "La rivalité technologique sino-américaine pèse sur la région.",
+     "image": "",
+     "links": [
+      {
+       "label": "Journal Arta : Asie surtout en baisse",
+       "url": "https://journalarta.com/en/2026/12/28/stock-market-today-nasdaq-and-sp-500-slip-on-china-chip-curbs-and-cuba-strike/",
+       "lang": "EN"
+      },
+      {
+       "label": "IBTimes : réactions de Pékin et Taipei",
+       "url": "https://www.ibtimes.co.uk/wall-street-falls-trump-china-ai-chip-restrictions-1841389",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    },
     {
      "category": "Nasdaq",
      "title": "Wall Street finit la veille de Noël en hausse, mais les puces reculent",
@@ -394,6 +559,16 @@ window.EDITIONS = [
     }
    ],
    "quick": [
+    {
+     "text": "Le Pentagone chercherait à retirer le fabricant chinois de mémoires CXMT de sa liste d'entreprises liées à l'armée chinoise, ce qui a fait reculer des valeurs de mémoire.",
+     "url": "https://journalarta.com/en/2026/12/28/stock-market-today-nasdaq-and-sp-500-slip-on-china-chip-curbs-and-cuba-strike/",
+     "lang": "EN"
+    },
+    {
+     "text": "Wall Street ouvre en baisse dans des volumes très faibles ; le Nasdaq 100 cédait plus de 1 % à terme avant l'ouverture.",
+     "url": "https://www.ibtimes.co.uk/wall-street-falls-trump-china-ai-chip-restrictions-1841389",
+     "lang": "EN"
+    },
     {
      "text": "Le CAC 40 a fini la veille de Noël à environ 8 382 points (+0,32 %), selon les données de marché du jour.",
      "url": "https://www.brecorder.com/news/40455268/european-shares-scale-five-week-peak-in-christmas-eve-rally",
