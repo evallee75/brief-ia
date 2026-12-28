@@ -1,5 +1,413 @@
 window.EDITIONS = [
  {
+  "date": "2026-12-28",
+  "intro": "Lundi sous tension autour des puces : Trump laisse la loi qui bloque les puces Nvidia les plus avancées vers la Chine devenir effective sans sa signature, Pékin menace de riposter, et Mistral reconnaît une intrusion dans son outil de code.",
+  "stories": [
+   {
+    "category": "Régulation",
+    "title": "Puces d'IA : Trump laissera la loi anti-exportations vers la Chine entrer en vigueur sans la signer",
+    "summary": "Donald Trump a annoncé dimanche qu'il ne signerait pas la loi qui interdit la vente à la Chine des puces Nvidia les plus avancées (Blackwell), mais qu'il la laisserait devenir loi sans signature. Il la juge « mauvaise et dangereuse », alors qu'il avait dit trois jours plus tôt qu'il la signerait. Sans signature ni veto sous dix jours, le texte s'applique automatiquement.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "C'est un tournant dans la rivalité technologique entre les États-Unis et la Chine, avec des conséquences directes pour Nvidia et toute l'industrie des puces.",
+    "image": "https://i.abcnewsfe.com/a/93c18047-2738-406f-955a-9bb738774c6f/President-Donald-Trump-gty-sn-261227_1798412149191_hpMain_16x9.jpg?w=1600",
+    "links": [
+     {
+      "label": "CNBC : Trump laisse la loi devenir effective sans signature",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "lang": "EN"
+     },
+     {
+      "label": "ABC News : Trump ne signera pas la loi",
+      "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Géopolitique",
+    "title": "La Chine menace de représailles, y compris sur les terres rares",
+    "summary": "Le ministère chinois du Commerce affirme que Pékin prendra des « contre-mesures résolues » face à la loi américaine. Selon des sources citées par Reuters, la Chine envisage de durcir fortement ses exportations de terres rares, voire de les interdire, mais aucune mesure précise n'a été annoncée à ce stade.",
+    "whyLabel": "Le contexte",
+    "why": "Les terres rares sont indispensables à de nombreux produits électroniques : une riposte pourrait perturber les chaînes de production mondiales.",
+    "image": "https://img.huffingtonpost.com/asset/6b2ba7a818000012bdd9c087.jpeg?cache=hG4P8d75KI&ops=1200_630",
+    "links": [
+     {
+      "label": "Reuters via HuffPost : la Chine étudie des restrictions sur les terres rares",
+      "url": "https://www.huffpost.com/entry/china-weighs-rare-earth-export-curbs_n_6b2ba68be4b02ac3e347a48a",
+      "lang": "EN"
+     },
+     {
+      "label": "Taipei Times : la Chine face à la loi sur les puces",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869994",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Cybersécurité",
+    "title": "Mistral AI confirme qu'un intrus a accédé à des environnements de son outil de code Vibe",
+    "summary": "Mistral a prévenu certains utilisateurs qu'un tiers non identifié a accédé à un nombre limité d'environnements « Vibe » créés les 3 et 4 novembre. Du code, des fichiers envoyés et des historiques de sessions ont pu être exposés. L'entreprise affirme avoir contenu l'accès en quelques heures et révoqué les identifiants volés ; les utilisateurs ont été prévenus par e-mail le 24 décembre.",
+    "whyLabel": "À savoir",
+    "why": "Les utilisateurs concernés sont invités à vérifier leurs accès et à changer les mots de passe ou clés laissés dans ces environnements.",
+    "image": "https://www.trendingtopics.eu/wp-content/uploads/2024/02/Mistral_Chatbot-social.jpg",
+    "links": [
+     {
+      "label": "Trending Topics : cyberattaque chez Mistral, prévenus après 50 jours",
+      "url": "https://www.trendingtopics.eu/mistral-cyberattack-vibe-sandbox-users/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Sécurité",
+    "title": "Google bride Gemini pour l'empêcher de casser le chiffrement",
+    "summary": "Google DeepMind a annoncé des garde-fous pour ses modèles Gemini Carbon et Neon : ils doivent refuser d'aider à casser des systèmes de chiffrement très répandus ou à en affaiblir les bases mathématiques. Les usages défensifs, comme migrer vers une cryptographie résistante aux ordinateurs quantiques, restent autorisés. Rien n'indique que l'IA ait déjà cassé un chiffrement.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Le chiffrement protège paiements, messageries et données : les labos d'IA commencent à encadrer ce que leurs modèles ont le droit de faire.",
+    "image": "https://cnews24.ru/uploads/ed3/ed3cf0c0ff1947aa08693dd73a087ae3320b77f1.jpg",
+    "links": [
+     {
+      "label": "Cryptonews : DeepMind ajoute des garde-fous contre la cryptanalyse",
+      "url": "https://cryptonews.net/news/security/33953435/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "Nvidia veut louer ses puces et devenir aussi un fabricant de modèles d'IA",
+    "summary": "Dans un podcast publié le 22 décembre, Jensen Huang a expliqué que Nvidia pourrait louer plutôt que vendre ses puces aux clients jugés peu sûrs, en gardant la propriété du matériel pour vérifier où il se trouve et lutter contre la contrebande vers la Chine. Il veut aussi que Nvidia fournisse des modèles d'IA ouverts que des partenaires adaptent à leurs besoins.",
+    "whyLabel": "Le contexte",
+    "why": "Nvidia, premier vendeur de puces d'IA, chercherait des revenus récurrents tout en répondant à la pression politique sur les exportations.",
+    "image": "https://cdn.mos.cms.futurecdn.net/nQbdiAHvToNbJNYqXzUbqa-2000-80.jpg",
+    "links": [
+     {
+      "label": "Tom's Hardware : Nvidia veut louer son matériel et devenir un labo de modèles",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+      "lang": "EN"
+     },
+     {
+      "label": "TechSpot : Nvidia, futur « labo de modèles de pointe »",
+      "url": "https://www.techspot.com/news/115117-nvidia-jensen-huang-company-frontier-ai-model-company.html",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Chine",
+    "title": "DeepSeek et Moonshot AI se tournent vers les puces Huawei pour moins dépendre de Nvidia",
+    "summary": "Selon Nikkei Asia, les deux start-up chinoises rapprochent leur travail des puces Huawei. DeepSeek dit avoir entraîné son dernier modèle avec des accélérateurs Huawei Ascend en plus de puces Nvidia, et Moonshot a adapté son modèle Kimi K3.2 Flash aux puces de Huawei et d'Alibaba. DeepSeek ne précise pas la part de chaque fabricant.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Les restrictions américaines poussent la Chine à bâtir sa propre filière de puces d'IA, ce qui réduit l'influence de Washington à long terme.",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F2%2F2%2F3%2F7%2F13677322-1-eng-GB%2Fa242f40c0320-photo_SXM2026121800001752.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+    "links": [
+     {
+      "label": "Nikkei Asia : DeepSeek et Moonshot adoptent les puces Huawei",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "Intel viserait jusqu'à 22 milliards de dollars d'engagements d'achat de géants chinois",
+    "summary": "Selon Reuters, ByteDance, Alibaba et Tencent se seraient engagés à acheter plus de 2 millions de puces d'IA Crescent Island d'Intel, pour une valeur pouvant atteindre 22 milliards de dollars. Il ne s'agit pas de commandes fermes à ce stade, et Intel n'a pas confirmé.",
+    "whyLabel": "À savoir",
+    "why": "Intel profite du vide laissé par Nvidia en Chine, mais la nouvelle loi américaine pourrait compliquer ces ventes.",
+    "image": "https://imgproxy.divecdn.com/Omhz_ji92laGU1PizVUSLD-SmHqLwZlKo-CAK89z-oI/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9DaGluYV9BSS5qcGc=.webp",
+    "links": [
+     {
+      "label": "TechTarget : Intel et les engagements chinois (d'après Reuters)",
+      "url": "https://www.techtarget.com/news/intel-reportedly-lands-up-to-22b-in-china-ai-chip-commitments/886619/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Société",
+    "title": "Des élus sortants accélèrent des projets de centres de données avant l'arrivée de successeurs hostiles",
+    "summary": "Dans quatre États américains (Texas, Géorgie, Ohio, Alabama), des responsables sur le départ approuvent des permis et des allègements fiscaux pour des centres de données d'IA avant que leurs successeurs, qui ont promis des moratoires, ne prennent leurs fonctions. Ces informations reprennent un reportage de The Intercept, relayé par plusieurs médias.",
+    "whyLabel": "Le contexte",
+    "why": "Les centres de données sont devenus un sujet électoral : les habitants s'inquiètent de l'électricité, de l'eau et des impôts.",
+    "image": "https://images.highwise.com/stories/577990-1798391454274.jpg",
+    "links": [
+     {
+      "label": "The Frontier : permis de centres de données avant les nouvelles équipes",
+      "url": "https://wearethefrontier.org/world/us/2026/12/27/datacentre-permits-rush-before-new-administrations",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produit",
+    "title": "Claude peut désormais enregistrer vos identifiants pour se connecter à des sites",
+    "summary": "Anthropic déploie en bêta, pour les abonnés Pro, Max et Ultra aux États-Unis, une fonction qui permet à Claude de se connecter à des sites dans son navigateur cloud. Par défaut, chaque connexion demande une validation avec une clé d'accès ; le mode « Toujours autoriser » laisse Claude se connecter sans demander. Les mots de passe enregistrés expirent au bout de 90 jours.",
+    "whyLabel": "À savoir",
+    "why": "Cela rapproche les assistants IA des tâches du quotidien sur des comptes personnels, mais pose des questions de sécurité.",
+    "image": "https://assets.claude.com/d3ec40517ffa65445bbbb8c60d8ff4bfe15d9ec6.png?rect=0%2C72%2C3840%2C2016&w=2400&h=1260&fit=crop",
+    "links": [
+     {
+      "label": "Claude : identifiants enregistrés pour les tâches de navigation",
+      "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Infrastructure",
+    "title": "Une structure s'effondre sur le chantier de centre de données d'Nscale destiné à Anthropic",
+    "summary": "L'agence environnementale de Virginie-Occidentale a confirmé l'effondrement d'une charpente en acier sur le campus d'Nscale, lié à un contrat d'environ 45 milliards de dollars avec Anthropic. Le vent aurait fait tomber la structure ; personne n'était présent. Nscale a mis le chantier en pause pour finaliser son financement, qu'il espère boucler début 2027.",
+    "whyLabel": "Le contexte",
+    "why": "Les dates varient selon les sources, et Nscale n'a pas commenté l'incident.",
+    "image": "",
+    "links": [
+     {
+      "label": "The Next Web : un effondrement sur le site d'Nscale pour Anthropic",
+      "url": "https://thenextweb.com/news/nscale-data-centre-collapse-anthropic-monarch",
+      "lang": "EN"
+     }
+    ]
+   }
+  ],
+  "quick": [
+   {
+    "text": "Geoffrey Hinton réclame pour l'IA des contrôles aussi stricts que pour les médicaments avant mise sur le marché, en citant les cyberattaques.",
+    "url": "https://www.ibtimes.com.au/geoffrey-hinton-warns-ai-risks-oversight-1882016",
+    "lang": "EN"
+   },
+   {
+    "text": "Le Dow Jones a clôturé au-dessus de 50 000 points le 24 décembre, une première.",
+    "url": "https://www.kucoin.com/news/flash/u-s-markets-rise-on-christmas-eve-anthropic-hits-new-high-chip-stocks-fall",
+    "lang": "EN"
+   }
+  ],
+  "markets": {
+   "intro": "Wall Street a fini la séance écourtée du 24 décembre en hausse (Nasdaq +0,63 %, S&P 500 +0,71 %), portée par la trêve commerciale États-Unis–Chine, malgré le recul des valeurs de puces. Lundi, l'Asie recule sur les craintes autour des puces.",
+   "indices": [
+    {
+     "name": "Nasdaq Composite",
+     "region": "US",
+     "value": 25187.15,
+     "changePct": 0.63,
+     "session": "2026-12-24"
+    },
+    {
+     "name": "Nasdaq 100",
+     "region": "US",
+     "value": 28003.51,
+     "changePct": 0.5,
+     "session": "2026-12-24"
+    },
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": 7430.93,
+     "changePct": 0.71,
+     "session": "2026-12-24"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": 50539.15,
+     "changePct": 0.86,
+     "session": "2026-12-24"
+    },
+    {
+     "name": "VIX (peur)",
+     "region": "US",
+     "value": 14.82,
+     "changePct": -5.48,
+     "session": "2026-12-24"
+    },
+    {
+     "name": "CAC 40",
+     "region": "Europe",
+     "value": 8382.2,
+     "changePct": 0.32,
+     "session": "2026-12-24"
+    },
+    {
+     "name": "DAX",
+     "region": "Europe",
+     "value": 26305.62,
+     "changePct": 1.41,
+     "session": "2026-12-23"
+    },
+    {
+     "name": "Euro Stoxx 50",
+     "region": "Europe",
+     "value": 6257.19,
+     "changePct": 0.25,
+     "session": "2026-12-24"
+    },
+    {
+     "name": "Nikkei 225",
+     "region": "Asie",
+     "value": 59947.27,
+     "changePct": -0.49,
+     "session": "2026-12-28"
+    },
+    {
+     "name": "Hang Seng",
+     "region": "Asie",
+     "value": 22697.41,
+     "changePct": 0.46,
+     "session": "2026-12-24"
+    }
+   ],
+   "stocks": [
+    {
+     "ticker": "NVDA",
+     "name": "Nvidia",
+     "value": 141.83,
+     "changePct": 0.72,
+     "session": "2026-12-24"
+    },
+    {
+     "ticker": "AAPL",
+     "name": "Apple",
+     "value": 345.67,
+     "changePct": 0.95,
+     "session": "2026-12-24"
+    },
+    {
+     "ticker": "MSFT",
+     "name": "Microsoft",
+     "value": 466.63,
+     "changePct": 1.4,
+     "session": "2026-12-24"
+    },
+    {
+     "ticker": "GOOGL",
+     "name": "Alphabet",
+     "value": 292.91,
+     "changePct": 1.21,
+     "session": "2026-12-24"
+    },
+    {
+     "ticker": "AMZN",
+     "name": "Amazon",
+     "value": 274.21,
+     "changePct": 0.35,
+     "session": "2026-12-24"
+    },
+    {
+     "ticker": "META",
+     "name": "Meta",
+     "value": 736.89,
+     "changePct": 0.91,
+     "session": "2026-12-24"
+    },
+    {
+     "ticker": "TSLA",
+     "name": "Tesla",
+     "value": 393.52,
+     "changePct": -0.13,
+     "session": "2026-12-24"
+    }
+   ],
+   "stories": [
+    {
+     "category": "Nasdaq",
+     "title": "Wall Street finit la veille de Noël en hausse, mais les puces reculent",
+     "summary": "Lors de la séance écourtée du 24 décembre, le Nasdaq a gagné 0,63 %, le S&P 500 0,71 % et le Dow Jones 0,86 %, qui a clôturé au-dessus de 50 000 points pour la première fois. Les valeurs de puces ont reculé après les propos de Trump sur la loi d'exportation, ce qui a rendu la tech moins performante que les autres secteurs.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Le S&P 500 reste à environ 5 % de son record d'octobre, après une semaine de gains de 1,8 %.",
+     "image": "https://mlq.ai/media/news_images/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve.jpg",
+     "links": [
+      {
+       "label": "MLQ : le S&P 500 à son plus haut depuis le 13 novembre",
+       "url": "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Les valeurs de puces reculent, Anthropic bat un record en Bourse",
+     "summary": "Le 24 décembre, AMD a perdu 1,34 % et Micron 1,41 %, tandis que Nvidia gagnait 0,72 %. Le titre Anthropic a gagné 2,71 % pour clôturer à un record historique. Le bitcoin a dépassé 48 500 dollars, ce qui a fait grimper les valeurs liées aux cryptos (Coinbase +3,6 %).",
+     "whyLabel": "À savoir",
+     "why": "Le secteur des puces réagit à la loi sur les exportations vers la Chine, alors que les autres grands noms de la tech finissent en hausse.",
+     "image": "",
+     "links": [
+      {
+       "label": "KuCoin News : marchés de la veille de Noël",
+       "url": "https://www.kucoin.com/news/flash/u-s-markets-rise-on-christmas-eve-anthropic-hits-new-high-chip-stocks-fall",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "Washington et Pékin prolongent leur trêve commerciale jusqu'au 10 juillet 2027",
+     "summary": "Les États-Unis et la Chine ont prolongé de six mois leur trêve commerciale, ce qui maintient les droits de douane actuels. Cette annonce a soutenu l'appétit pour le risque à Wall Street le 24 décembre.",
+     "whyLabel": "Le contexte",
+     "why": "Cette trêve contraste avec la loi sur les puces, qui pourrait de nouveau tendre les relations.",
+     "image": "",
+     "links": [
+      {
+       "label": "KuCoin News : marchés de la veille de Noël",
+       "url": "https://www.kucoin.com/news/flash/u-s-markets-rise-on-christmas-eve-anthropic-hits-new-high-chip-stocks-fall",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Europe",
+     "title": "Les Bourses européennes finissent la veille de Noël sur un plus haut de cinq semaines",
+     "summary": "Le 24 décembre, le CAC 40 a gagné environ 0,3 % et l'indice STOXX 600 0,19 %, à son plus haut niveau de clôture depuis le 16 novembre. Francfort, Zurich et Milan étaient fermées : le DAX a donc affiché sa dernière clôture le 23 décembre (26 305,62 points).",
+     "whyLabel": "À savoir",
+     "why": "L'Europe progresse de 11,2 % depuis janvier, contre 7,8 % pour le S&P 500, d'après Reuters.",
+     "image": "",
+     "links": [
+      {
+       "label": "Business Recorder (Reuters) : les actions européennes à un plus haut de cinq semaines",
+       "url": "https://www.brecorder.com/news/40455268/european-shares-scale-five-week-peak-in-christmas-eve-rally",
+       "lang": "EN"
+      }
+     ],
+     "region": "Europe"
+    },
+    {
+     "category": "Asie",
+     "title": "Les Bourses asiatiques reculent lundi, les puces en tête des baisses",
+     "summary": "Lundi 28 décembre, les marchés asiatiques ont baissé après l'annonce de Trump sur la loi concernant les puces. Les sources divergent sur les clôtures exactes : le Nikkei perdait environ 0,4 %, le Hang Seng environ 1 % et le Kospi sud-coréen environ 1,6 %.",
+     "whyLabel": "Le contexte",
+     "why": "Ce sont les entreprises de puces qui ont mené les baisses dans la région.",
+     "image": "https://s.yimg.com/lo/mysterio/api/dde6381b4c641666ec9024ae4b7c5ad048bff359c0f9bdaf7dcbcbedc317ba7e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fafp.com%2F08237e7b359306ec5122e461598b9144.jpg_up.jpg",
+     "links": [
+      {
+       "label": "Yahoo Finance : les actions asiatiques chutent",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html",
+       "lang": "EN"
+      },
+      {
+       "label": "MLQ : le Hang Seng et le Kospi reculent",
+       "url": "https://mlq.ai/news/hang-seng-falls-11-and-kospi-1-as-hyundai-motor-drops-44-in-seoul/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    }
+   ],
+   "quick": [
+    {
+     "text": "Le CAC 40 a fini la veille de Noël à environ 8 382 points (+0,32 %), selon les données de marché du jour.",
+     "url": "https://www.brecorder.com/news/40455268/european-shares-scale-five-week-peak-in-christmas-eve-rally",
+     "lang": "EN"
+    },
+    {
+     "text": "Le VIX, l'indicateur de nervosité de Wall Street, est tombé à 14,82 (−5,5 %) le 24 décembre.",
+     "url": "https://www.kucoin.com/news/flash/u-s-markets-rise-on-christmas-eve-anthropic-hits-new-high-chip-stocks-fall",
+     "lang": "EN"
+    }
+   ]
+  }
+ },
+ {
   "date": "2026-12-27",
   "intro": "Dimanche sous le signe de la sécurité : Amazon retire des jouets à IA jugés dangereux en Australie, plusieurs attaques informatiques sont attribuées (ou soupçonnées) à l'IA, et Microsoft dit que des agents IA écrivent déjà du code utilisé sur des centaines de millions de PC.",
   "stories": [
