@@ -1,0 +1,374 @@
+{
+  "date": "2026-12-29",
+  "intro": "Mardi, la course aux robots s'emballe avec 840 millions de dollars levés par Robbyant en Chine, Waymo décroche son feu vert en Pennsylvanie et l'armée israélienne crée une branche dédiée à l'IA et à la robotique.",
+  "stories": [
+    {
+      "category": "Robotique",
+      "title": "Robbyant, jeune pousse de robots d'Ant Group, lève 840 millions de dollars",
+      "summary": "Robbyant, société fondée en décembre 2024 et incubée par Ant Group, annonce une levée de 6 milliards de yuans (environ 840 millions de dollars). Elle développe le « cerveau logiciel » de robots capables d'agir dans le monde réel. Plus de vingt investisseurs participent, sans être nommés, et la valorisation n'est pas dévoilée.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "C'est l'une des plus grosses levées au stade initial pour l'IA des robots en Chine, un secteur où la course s'accélère.",
+      "image": "https://insideai.news/wp-content/uploads/2026/12/2026-12-29-08-06-49-social.webp",
+      "links": [
+        {
+          "label": "InsideAI : Robbyant lève 840 millions de dollars",
+          "url": "https://insideai.news/news/robotics/robbyant-funding-round/17809/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Transport",
+      "title": "Waymo autorisé à rouler sans chauffeur en Pennsylvanie, à Philadelphie et Pittsburgh",
+      "summary": "L'autorité des transports de Pennsylvanie a autorisé lundi Waymo à faire circuler ses voitures totalement autonomes, sans conducteur de sécurité à bord : une première dans l'État. La flotte initiale compte 75 véhicules, hors autoroutes. Les trajets publics à Philadelphie nécessitent encore une licence locale, sans calendrier précis.",
+      "whyLabel": "À savoir",
+      "why": "Le service démarrera d'abord à Philadelphie ; la région de Pittsburgh est attendue plus tard en 2027.",
+      "image": "https://www.inquirer.com/resizer/v2/ZQ6AR4UGCRHFJGM67T7B5D4KXA.jpg?auth=999a9c66c765b1afcdc517d527b45a6cd414057b071474894d2d566c2e4b3434&width=760&height=507&smart=true",
+      "links": [
+        {
+          "label": "Philadelphia Inquirer : Waymo obtient le feu vert de PennDot",
+          "url": "https://www.inquirer.com/transportation/waymo-robotaxis-philadelphia-penndot-approval-20261228.html",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Défense",
+      "title": "L'armée israélienne crée une quatrième branche dédiée à la robotique et à l'IA",
+      "summary": "Tsahal met sur pied une « branche robotique, autonomie et profondeur », la première nouvelle branche depuis 1999, dirigée par le général Dan Goldfus. Elle supervisera robots et systèmes autonomes. L'armée vise d'ici deux ans environ un million de drones, 10 000 robots et 1 000 navires sans équipage.",
+      "whyLabel": "Le contexte",
+      "why": "L'IA et les machines autonomes prennent une place centrale dans la préparation des armées.",
+      "image": "https://static.jns.org/dims4/default/af4ac05/2147483647/strip/true/crop/2000x1125+0+104/resize/1440x810!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-jns-prod.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fuploads%2F2021%2F06%2F%D7%90%D7%9C%D7%91%D7%99%D7%98-20-%D7%A1%D7%99%D7%92%D7%90%D7%9C-1.jpg",
+      "links": [
+        {
+          "label": "JNS : l'armée israélienne crée une quatrième branche",
+          "url": "https://www.jns.org/news/israel-news/idf-establishes-fourth-branch-aimed-at-robotics-ai",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Emploi",
+      "title": "L'IA pèse sur les jeunes programmeurs et fait exploser les failles à corriger",
+      "summary": "Selon TechCrunch, des recherches du MIT et de Microsoft montrent que les entreprises utilisant l'IA recrutent beaucoup moins de programmeurs débutants, alors que l'embauche de profils expérimentés tient bon. Près de 19 000 failles de sécurité ont été recensées en décembre, contre environ 5 400 un an plus tôt (Epoch AI).",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "L'effet de l'IA sur l'emploi se voit surtout chez les débutants, tandis que la cybersécurité devient un métier en demande.",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801",
+      "links": [
+        {
+          "label": "TechCrunch : plus de failles à corriger en 2027",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Société",
+      "title": "Séoul renvoie 30 personnes devant la justice dans une affaire de triche aux examens américains, avec l'aide de ChatGPT",
+      "summary": "La police de Séoul a transmis le 24 décembre aux procureurs le dossier de 30 personnes (élèves, parents, responsables d'écoles de préparation et un intermédiaire). Pour les examens AP à Boston, des remplaçants photographiaient les questions et des instructeurs en Corée utilisaient ChatGPT pour trouver les réponses. Un renvoi n'est pas une condamnation.",
+      "whyLabel": "À savoir",
+      "why": "Pour les épreuves ACT, la police décrit une fuite de sujets, pas un usage de l'IA.",
+      "image": "https://objectstorage.us-ashburn-1.oraclecloud.com/n/ido7qwlr5kaw/b/casrai-news-images/o/south-korea-us-college-entrance-exam-ai-cheating-30-referred-2026-8f5c.jpg",
+      "links": [
+        {
+          "label": "CASRAI : 30 personnes renvoyées en Corée",
+          "url": "https://casrai.org/news/south-korea-us-college-entrance-exam-ai-cheating-30-referred-2026",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Régulation",
+      "title": "Corée du Sud : les entreprises restent responsables des données quand un agent IA agit à leur place",
+      "summary": "Le régulateur coréen de la vie privée rappelle que la loi existante s'applique aux agents IA qui agissent seuls. Il recommande des permissions limitées, des journaux d'actions, une mémoire que l'utilisateur peut effacer, et une validation humaine pour les actions importantes ou irréversibles.",
+      "whyLabel": "Le contexte",
+      "why": "Les agents IA, capables d'agir à notre place, obligent les autorités à préciser qui est responsable.",
+      "image": "https://www.unite.ai/wp-content/uploads/2026/12/south-koreas-pipc-issues-privacy-guidance-for-agentic-ai.webp",
+      "links": [
+        {
+          "label": "Unite.AI : les consignes coréennes sur les agents IA",
+          "url": "https://www.unite.ai/south-koreas-pipc-issues-privacy-guidance-for-agentic-ai/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Cybersécurité",
+      "title": "Des chercheurs affirment avoir fait parler l'assistant santé d'Amazon, qui conteste",
+      "summary": "Selon la société Rein Security, des « souvenirs » plantés dans l'assistant Health AI d'Amazon lui ont fait révéler ses consignes internes et utiliser des outils internes. Amazon affirme que ces affirmations déforment et exagèrent les résultats. Le rapport ne décrit aucun préjudice pour un patient, et les failles ont été corrigées.",
+      "whyLabel": "À savoir",
+      "why": "Les assistants qui mémorisent nos échanges deviennent une cible pour les pirates.",
+      "image": "",
+      "links": [
+        {
+          "label": "CASRAI : l'assistant santé d'Amazon et la mémoire",
+          "url": "https://casrai.org/news/amazon-health-ai-saved-memories-rein-security-2026",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Débat",
+      "title": "Mesurer la puissance d'une IA : OpenAI propose la « perplexité », les chercheurs ont des doutes",
+      "summary": "Le scientifique en chef d'OpenAI propose de fixer des limites communes au développement de l'IA à partir d'un indicateur appelé perplexité, qui mesure la capacité d'un modèle à deviner le mot suivant. Des analystes rappellent qu'il ignore les progrès venus de l'entraînement final et qu'un laboratoire pourrait le contourner.",
+      "whyLabel": "Le contexte",
+      "why": "Encadrer l'IA suppose d'abord de savoir mesurer sa puissance, ce qui reste difficile.",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+      "links": [
+        {
+          "label": "TechCrunch : un jeu de devinettes pour encadrer l'IA ?",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "lang": "EN"
+        }
+      ]
+    }
+  ],
+  "quick": [
+    {
+      "text": "La Corée du Sud publie ses consignes sur les agents IA et la protection des données personnelles.",
+      "url": "https://www.unite.ai/south-koreas-pipc-issues-privacy-guidance-for-agentic-ai/",
+      "lang": "EN"
+    },
+    {
+      "text": "Le Philadelphia Inquirer détaille les limites du feu vert donné à Waymo : pas d'autoroutes, ni aéroport ni gare sans autorisation séparée.",
+      "url": "https://www.inquirer.com/transportation/waymo-robotaxis-philadelphia-penndot-approval-20261228.html",
+      "lang": "EN"
+    }
+  ],
+  "markets": {
+    "intro": "Lundi, Wall Street a terminé en légère baisse dans des volumes très faibles : le Nasdaq a cédé 0,38 % et le S&P 500 0,16 %, la tech pesant sur les indices, avec en toile de fond la loi américaine sur les puces et les frappes sur Cuba. L'Europe a fini en hausse.",
+    "indices": [
+      {
+        "name": "Nasdaq Composite",
+        "region": "US",
+        "value": 25090.63,
+        "changePct": -0.38,
+        "session": "2026-12-28"
+      },
+      {
+        "name": "Nasdaq 100",
+        "region": "US",
+        "value": 27924.63,
+        "changePct": -0.28,
+        "session": "2026-12-28"
+      },
+      {
+        "name": "S&P 500",
+        "region": "US",
+        "value": 7418.97,
+        "changePct": -0.16,
+        "session": "2026-12-28"
+      },
+      {
+        "name": "Dow Jones",
+        "region": "US",
+        "value": 50481.92,
+        "changePct": -0.11,
+        "session": "2026-12-28"
+      },
+      {
+        "name": "VIX (peur)",
+        "region": "US",
+        "value": 15.43,
+        "changePct": 4.12,
+        "session": "2026-12-28"
+      },
+      {
+        "name": "CAC 40",
+        "region": "Europe",
+        "value": 8401.16,
+        "changePct": 0.23,
+        "session": "2026-12-28"
+      },
+      {
+        "name": "DAX",
+        "region": "Europe",
+        "value": 26454.58,
+        "changePct": 0.57,
+        "session": "2026-12-28"
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "region": "Europe",
+        "value": 6290.64,
+        "changePct": 0.79,
+        "session": "2026-12-28"
+      },
+      {
+        "name": "Nikkei 225",
+        "region": "Asie",
+        "value": 60755.81,
+        "changePct": 1.35,
+        "session": "2026-12-29"
+      },
+      {
+        "name": "Hang Seng",
+        "region": "Asie",
+        "value": 22383.55,
+        "changePct": -1.38,
+        "session": "2026-12-28"
+      }
+    ],
+    "stocks": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "value": 141.85,
+        "changePct": 0.01,
+        "session": "2026-12-28"
+      },
+      {
+        "ticker": "AAPL",
+        "name": "Apple",
+        "value": 343.76,
+        "changePct": -0.55,
+        "session": "2026-12-28"
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "value": 463.73,
+        "changePct": -0.62,
+        "session": "2026-12-28"
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "value": 290.16,
+        "changePct": -0.94,
+        "session": "2026-12-28"
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "value": 274.04,
+        "changePct": -0.06,
+        "session": "2026-12-28"
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "value": 729.11,
+        "changePct": -1.06,
+        "session": "2026-12-28"
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla",
+        "value": 385.83,
+        "changePct": -1.95,
+        "session": "2026-12-28"
+      }
+    ],
+    "stories": [
+      {
+        "category": "Nasdaq",
+        "region": "Amérique",
+        "title": "Wall Street termine en légère baisse, la tech en tête des reculs",
+        "summary": "Lundi, lors de la première séance après Noël, le Nasdaq Composite a cédé 0,38 % à 25 090,63 points, le S&P 500 0,16 % à 7 418,97 et le Dow Jones 0,11 % à 50 481,92. Le Nasdaq a perdu jusqu'à 1,2 % en séance avant de réduire sa baisse. Les échanges étaient très faibles.",
+        "whyLabel": "Pourquoi c'est important",
+        "why": "La tech a pesé sur les indices dans un marché calme de fin d'année.",
+        "image": "https://gsmglobalnews.com/images/news/d20261228-evening-marketclose1.jpg",
+        "links": [
+          {
+            "label": "GSM Global News : clôture de Wall Street",
+            "url": "https://gsmglobalnews.com/article/d20261228-evening-marketclose1.html",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "category": "Macro / Fed",
+        "region": "Amérique",
+        "title": "Goldman : un recul des dépenses en IA ne provoquerait pas de récession, mais la Bourse serait le maillon faible",
+        "summary": "Goldman Sachs ne s'attend pas à ce qu'un ralentissement des dépenses d'IA déclenche une récession américaine, car l'IA contribue moins à la croissance qu'on ne le croit. Dans son scénario sévère, c'est surtout une chute des actions qui ferait les dégâts.",
+        "whyLabel": "Le contexte",
+        "why": "Analyse d'une banque, pas une prévision certaine.",
+        "image": "https://investinglive.com/cms/media/Processed/Categories/featured/goldman-ai-spending-slump-fed-recession-featured-1798500687.jpg?width=960&format=webp",
+        "links": [
+          {
+            "label": "investingLive : Goldman et le risque d'un repli de l'IA",
+            "url": "https://investinglive.com/stocks/goldman-sees-no-us-recession-if-ai-spending-slumps-but-stocks-are-the-weak-link/",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "category": "Tech US",
+        "region": "Amérique",
+        "title": "Tesla, Meta et Alphabet reculent ; Nvidia stable",
+        "summary": "À la clôture de lundi, Tesla perdait 1,95 %, Meta 1,06 %, Alphabet 0,94 % et Microsoft 0,62 %, tandis que Nvidia finissait quasi inchangé (+0,01 %). Selon CNBC, Tesla et Oracle ont chacun reculé d'environ 2 %.",
+        "whyLabel": "En bref",
+        "why": "Séance de petits mouvements dans un marché peu actif.",
+        "image": "",
+        "links": [
+          {
+            "label": "CNBC : les actions en direct",
+            "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "category": "Macro / Fed",
+        "region": "Amérique",
+        "title": "Puces : la Chine promet des représailles, prochain test le 10 janvier",
+        "summary": "Pékin menace de riposter à la loi américaine sur les puces, sans avoir annoncé de mesure. Selon investingLive, la trêve commerciale court jusqu'au 10 juillet 2027, et la pause chinoise sur de nouveaux contrôles des terres rares prend fin le 10 janvier : son renouvellement sera le premier vrai test pour les marchés.",
+        "whyLabel": "Le contexte",
+        "why": "Un durcissement chinois pourrait peser sur les valeurs technologiques.",
+        "image": "https://investinglive.com/cms/media/Processed/Categories/featured/china-us-chip-law-rare-earth-deadline-featured-1798494712.jpg?width=960&format=webp",
+        "links": [
+          {
+            "label": "investingLive : la Chine et le test du 10 janvier",
+            "url": "https://investinglive.com/stocks/china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "category": "Europe",
+        "region": "Europe",
+        "title": "L'Europe termine en hausse dans des volumes réduits",
+        "summary": "Lundi, l'Euro Stoxx 50 a gagné 0,79 % à 6 290,64 points, le DAX 0,57 % à 26 454,58 et le CAC 40 0,23 % à 8 401,16. Les marchés britannique et canadien étaient fermés. Les bourses européennes étaient restées calmes à l'ouverture malgré des contrats à terme américains en baisse.",
+        "whyLabel": "En bref",
+        "why": "Dernière semaine de l'année : peu d'échanges, mouvements limités.",
+        "image": "",
+        "links": [
+          {
+            "label": "investingLive : ouverture européenne du 28 décembre",
+            "url": "https://investinglive.com/stocks/european-stock-market-open-a-cautious-start-to-the-final-trading-week-of-the-year/",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "category": "Asie",
+        "region": "Asie",
+        "title": "Asie : le Nikkei progresse, Hong Kong avait reculé la veille",
+        "summary": "Mardi, le Nikkei 225 gagnait 1,35 % à 60 755,81 points. À Hong Kong, le Hang Seng avait perdu 1,38 % lundi à 22 383,55. Selon investingLive, les Bourses asiatiques ont peu réagi aux frappes américaines sur Cuba.",
+        "whyLabel": "En bref",
+        "why": "Chiffres issus de Yahoo Finance ; séances de fin d'année peu actives.",
+        "image": "",
+        "links": [
+          {
+            "label": "investingLive : l'Asie ignore les frappes sur Cuba",
+            "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/",
+            "lang": "EN"
+          }
+        ]
+      }
+    ],
+    "quick": [
+      {
+        "text": "Le Pentagone chercherait à retirer le fabricant chinois de mémoires CXMT de sa liste d'entreprises liées à l'armée chinoise (déjà signalé lundi).",
+        "url": "https://journalarta.com/en/2026/12/28/stock-market-today-nasdaq-and-sp-500-slip-on-china-chip-curbs-and-cuba-strike/",
+        "lang": "EN"
+      },
+      {
+        "text": "Le Nasdaq a baissé jusqu'à 1,2 % en séance lundi avant de réduire ses pertes, selon l'AP.",
+        "url": "https://ktla.com/ap-business/ap-asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/",
+        "lang": "EN"
+      }
+    ]
+  }
+}
