@@ -1,0 +1,439 @@
+{
+  "date": "2026-12-30",
+  "intro": "Mercredi, la Chine présente sa première grande loi sur l'IA, Google reconnaît le vol du code de deux modèles Gemini, et des chercheurs d'OpenAI et d'Anthropic accusent leurs employeurs d'avoir rogné sur la sécurité.",
+  "stories": [
+    {
+      "category": "Cybersécurité",
+      "title": "Google reconnaît le vol du code de deux de ses modèles d'IA Gemini",
+      "summary": "Alphabet a révélé mardi, dans un document déposé auprès du régulateur boursier américain, qu'un pirate a volé du code de deux modèles Gemini 4 (Hydrogen et Carbon). L'intrusion a eu lieu les 24 et 25 décembre, via l'identifiant d'un employé, dans un environnement cloud de test. Google dit avoir bloqué l'accès et n'avoir trouvé aucun signe d'atteinte à ses autres modèles ; l'ampleur du vol n'est pas précisée.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "Selon des experts cités par la presse, c'est le premier vol connu de technologie d'IA dans un grand laboratoire américain ; sa gravité dépend de ce qui a été dérobé, code d'exécution ou « poids » du modèle.",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/gemini-header-red.jpg",
+      "links": [
+        {
+          "label": "CNBC : Google dit qu'un pirate a volé du code de modèles Gemini",
+          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+          "lang": "EN"
+        },
+        {
+          "label": "BleepingComputer : Google confirme le vol de code de Gemini 4",
+          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Régulation",
+      "title": "La Chine soumet à son parlement un projet de première grande loi sur l'IA",
+      "summary": "Le projet de loi de 81 articles, réparti en six chapitres, a été présenté lundi en première lecture au comité permanent de l'Assemblée nationale populaire. Il couvre le développement de l'IA, sa gouvernance et la coopération internationale, avec pour objectif affiché une IA « centrée sur l'humain ». Le texte doit encore être examiné, éventuellement modifié, puis voté.",
+      "whyLabel": "À savoir",
+      "why": "Une première lecture n'est pas l'adoption : le calendrier du vote n'est pas annoncé.",
+      "image": "https://img2.chinadaily.com.cn/images/202612/28/6b31ec00e4b03ebf74667999.jpeg",
+      "links": [
+        {
+          "label": "China Daily : le projet de loi vise un développement centré sur l'humain",
+          "url": "https://global.chinadaily.com.cn/a/202612/28/WS6b31ec00e4b03ebf851a4bc2.html",
+          "lang": "EN"
+        },
+        {
+          "label": "Zawya (Xinhua) : la Chine soumet son projet de loi sur l'IA",
+          "url": "https://www.zawya.com/en/world/ai-shaping-digital-future/china-submits-draft-ai-bill-to-top-legislature-for-first-review-xinhua-reports-3298207",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Éthique",
+      "title": "Des chercheurs d'OpenAI et d'Anthropic affirment sous serment que leurs employeurs ont rogné sur la sécurité",
+      "summary": "Sept chercheurs actuels ou anciens des deux entreprises ont livré des déclarations sous serment, révélées par Reuters. Ils disent que les laboratoires ont abaissé leurs standards de sécurité pour lancer leurs produits. Ces témoignages accompagnent la plainte de quatre États américains, déposée le 16 décembre contre plusieurs géants de l'IA.",
+      "whyLabel": "Le contexte",
+      "why": "Ce sont des accusations non testées devant un tribunal : Anthropic les conteste, et OpenAI en a contesté une.",
+      "image": "https://www.pymnts.com/wp-content/uploads/2026/12/court-filings-AI-safety.jpeg",
+      "links": [
+        {
+          "label": "PYMNTS : des documents judiciaires révèlent des tensions sur la sécurité",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/court-filings-expose-internal-clashes-over-ai-safety-at-openai-and-anthropic/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Vie privée",
+      "title": "Anthropic retire un test caché de Claude Desktop qui collectait des informations sur l'appareil",
+      "summary": "Du 15 au 27 décembre, Anthropic a testé sur moins de 10 % des comptes grand public de Claude Desktop un dispositif antifraude collectant des identifiants d'appareil et des informations système. Il visait des comptes créés en masse pour être revendus. L'entreprise dit que le code était plus large que nécessaire, supprime les données et met fin au test, qui n'a pas lu les conversations.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "L'affaire montre la méfiance des utilisateurs face à la collecte de données dans les applications d'IA.",
+      "image": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
+      "links": [
+        {
+          "label": "Centre d'aide Claude : retrait d'un test de prévention de la fraude",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Sciences",
+      "title": "OpenAI affirme que son IA a démontré un volet d'un grand problème de mathématiques, sans validation externe",
+      "summary": "OpenAI a mis en ligne le 19 décembre un manuscrit de 896 pages qui prétend établir une égalité sur les rangs des courbes elliptiques, un volet de la conjecture de Birch et Swinnerton-Dyer, l'un des sept « problèmes du millénaire ». Un mathématicien du MIT a fait passer la version formalisée par ordinateur par 48 vérifications, toutes réussies. Aucun expert extérieur n'a encore validé la démonstration.",
+      "whyLabel": "À savoir",
+      "why": "Il s'agit pour l'instant d'une affirmation : OpenAI parle de « données brutes de recherche » et laisse les mathématiciens juger.",
+      "image": "https://media.thenextweb.com/2026/11/openai-logo-phone-on-laptop-keyboard.jpg",
+      "links": [
+        {
+          "label": "The Next Web : OpenAI dit que son IA a prouvé la conjecture de rang",
+          "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Entreprises",
+      "title": "Meta va plafonner l'usage de l'IA de ses employés dès janvier",
+      "summary": "Selon The Information, relayé par TechRadar, Meta prépare des budgets mensuels de « jetons » d'IA pour ses salariés à partir de janvier 2027, répartis en cinq catégories de métiers. Quand un employé épuise son budget, il peut puiser dans une réserve de sa division. Meta a fortement encouragé l'usage de l'IA, dont la facture a grimpé.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "Même les géants de la tech cherchent maintenant à maîtriser le coût de l'IA qu'ils ont eux-mêmes promue.",
+      "image": "https://cdn.mos.cms.futurecdn.net/DmjFYRKvSrvDj73DhkmGGi-2560-80.jpg",
+      "links": [
+        {
+          "label": "TechRadar : Meta instaure des budgets de jetons d'IA",
+          "url": "https://techradar.com/pro/meta-is-bringing-in-ai-token-budgets-for-its-employees-as-it-tries-to-rein-in-huge-costs",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Société",
+      "title": "Satya Nadella se demande si l'IA « laissera vraiment les gens mieux lotis »",
+      "summary": "Dans un essai publié le 27 décembre sur son blog, le patron de Microsoft écrit qu'il lui arrive de se demander si tout cela rendra vraiment les gens plus heureux, même si les IA gagnent en puissance. Il appelle à juger l'IA sur son effet concret sur la vie des gens, pas seulement sur les tests de performance.",
+      "whyLabel": "Le contexte",
+      "why": "Le message vient d'un des dirigeants qui investissent le plus dans l'IA.",
+      "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/nadella-ignite-2026.jpg",
+      "links": [
+        {
+          "label": "GeekWire : le doute de Nadella sur l'IA",
+          "url": "https://www.geekwire.com/2026/satya-nadellas-unease-about-ai-microsoft-ceo-openly-wonders-if-people-will-be-better-off/",
+          "lang": "EN"
+        },
+        {
+          "label": "The Next Web : Nadella s'interroge",
+          "url": "https://thenextweb.com/news/satya-nadella-ai-golden-age-people-better-off",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Business",
+      "title": "Amazon propose en préversion des agents IA d'OpenAI gérés sur son cloud",
+      "summary": "AWS présente « Bedrock Managed Agents for OpenAI », qui fait tourner le moteur d'agents de Codex, l'outil de programmation d'OpenAI, comme un service géré sur Amazon Bedrock. Les appels au modèle restent chez AWS, les commandes s'exécutent sur des machines contrôlées par le client. Le service est gratuit pendant la préversion.",
+      "whyLabel": "En bref",
+      "why": "Les deux rivaux du cloud et de l'IA s'associent pour séduire les entreprises.",
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-22647-featured-image-1-1121x630.png",
+      "links": [
+        {
+          "label": "AWS : présentation de Bedrock Managed Agents for OpenAI",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Chiffres",
+      "title": "En Chine, l'usage quotidien de l'IA dépasse 1,2 quadrillion de « jetons »",
+      "summary": "D'après l'Administration nationale des données, citée par la presse chinoise, la consommation moyenne quotidienne de jetons d'IA a dépassé 1,2 quadrillion fin novembre. C'est plus du double des quelque 500 000 milliards de juin. Un jeton est l'unité de texte que traitent les IA.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "Ce chiffre mesure l'explosion de l'usage de l'IA en Chine, surtout via les agents.",
+      "image": "https://news.cgtn.com/news/2026-12-27/China-s-daily-token-usage-tops-1-2-quadrillion-1Tdvzwvkw92/img/c343148546dd45158a1f7baf88ade8d9/c343148546dd45158a1f7baf88ade8d9-1920.png",
+      "links": [
+        {
+          "label": "CGTN : l'usage quotidien dépasse 1,2 quadrillion de jetons",
+          "url": "https://news.cgtn.com/news/2026-12-27/China-s-daily-token-usage-tops-1-2-quadrillion-1Tdvzwvkw92/p.html",
+          "lang": "EN"
+        },
+        {
+          "label": "Yicai Global : même annonce",
+          "url": "https://www.yicaiglobal.com/news/chinas-daily-token-usage-exceeds-12-quadrillion",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Vie quotidienne",
+      "title": "Les pâtissiers croulent sous des gâteaux conçus par l'IA... impossibles à réaliser",
+      "summary": "D'après The Guardian, des pâtissiers racontent que des clients arrivent avec des modèles de gâteaux générés par IA qu'ils jugent impossibles à fabriquer. Les images séduisent mais ne tiennent pas compte de la réalité : gravité, matières, techniques.",
+      "whyLabel": "En bref",
+      "why": "Un exemple du quotidien où l'écart entre l'image générée par IA et le réel se voit.",
+      "image": "https://i.guim.co.uk/img/media/050c80c74225be2c858cb8714e4f708dfb605521/0_77_1080_864/master/1080.jpg?width=1200&height=630&quality=85&auto=format&fit=crop",
+      "links": [
+        {
+          "label": "The Guardian : des pâtissiers déplorent des gâteaux impossibles inspirés par l'IA",
+          "url": "https://theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
+          "lang": "EN"
+        }
+      ]
+    }
+  ],
+  "quick": [
+    {
+      "text": "Google dit avoir constaté davantage de tentatives de vol ou de « distillation » de code de modèles d'IA, chez lui comme chez d'autres laboratoires.",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "lang": "EN"
+    },
+    {
+      "text": "La session du comité permanent chinois qui examine la loi sur l'IA se tient du 28 au 31 décembre.",
+      "url": "https://global.chinadaily.com.cn/a/202612/28/WS6b31c8a6e4b03ebf851a4b4b.html",
+      "lang": "EN"
+    }
+  ],
+  "markets": {
+    "intro": "Mardi, Wall Street a reculé : le Nasdaq a perdu 0,61 % et le S&P 500 0,34 %, pénalisés par les puces mémoire, la hausse du taux à 10 ans américain au-dessus de 5 % et l'annonce du vol de code chez Alphabet. L'Europe a fini quasi stable, le CAC 40 perdant 0,06 %.",
+    "indices": [
+      {
+        "name": "Nasdaq Composite",
+        "region": "US",
+        "value": 24936.33,
+        "changePct": -0.61,
+        "session": "2026-12-29"
+      },
+      {
+        "name": "Nasdaq 100",
+        "region": "US",
+        "value": 27755.77,
+        "changePct": -0.6,
+        "session": "2026-12-29"
+      },
+      {
+        "name": "S&P 500",
+        "region": "US",
+        "value": 7393.4,
+        "changePct": -0.34,
+        "session": "2026-12-29"
+      },
+      {
+        "name": "Dow Jones",
+        "region": "US",
+        "value": 50455.94,
+        "changePct": -0.05,
+        "session": "2026-12-29"
+      },
+      {
+        "name": "VIX (peur)",
+        "region": "US",
+        "value": 15.55,
+        "changePct": 0.78,
+        "session": "2026-12-29"
+      },
+      {
+        "name": "CAC 40",
+        "region": "Europe",
+        "value": 8396.09,
+        "changePct": -0.06,
+        "session": "2026-12-29"
+      },
+      {
+        "name": "DAX",
+        "region": "Europe",
+        "value": 26493.64,
+        "changePct": 0.15,
+        "session": "2026-12-29"
+      },
+      {
+        "name": "Euro Stoxx 50",
+        "region": "Europe",
+        "value": 6296.88,
+        "changePct": 0.1,
+        "session": "2026-12-29"
+      },
+      {
+        "name": "Nikkei 225",
+        "region": "Asie",
+        "value": 61060.46,
+        "changePct": 0.5,
+        "session": "2026-12-30"
+      },
+      {
+        "name": "Hang Seng",
+        "region": "Asie",
+        "value": 22496.09,
+        "changePct": 0.5,
+        "session": "2026-12-29"
+      }
+    ],
+    "stocks": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "value": 140.11,
+        "changePct": -1.23,
+        "session": "2026-12-29"
+      },
+      {
+        "ticker": "AAPL",
+        "name": "Apple",
+        "value": 343.4,
+        "changePct": -0.1,
+        "session": "2026-12-29"
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "value": 461.84,
+        "changePct": -0.41,
+        "session": "2026-12-29"
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "value": 285.55,
+        "changePct": -1.59,
+        "session": "2026-12-29"
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "value": 273.99,
+        "changePct": -0.02,
+        "session": "2026-12-29"
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "value": 722.07,
+        "changePct": -0.97,
+        "session": "2026-12-29"
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla",
+        "value": 384.24,
+        "changePct": -0.41,
+        "session": "2026-12-29"
+      }
+    ],
+    "stories": [
+      {
+        "category": "Nasdaq",
+        "region": "Amérique",
+        "title": "Wall Street recule, les valeurs de puces en tête des baisses",
+        "summary": "Mardi, le Nasdaq Composite a cédé 0,61 % à 24 936,33 points, le S&P 500 0,34 % à 7 393,40 et le Dow Jones 0,05 % à 50 455,94. Micron a chuté d'environ 5 % et a entraîné les puces ; Nvidia a perdu 1,23 % à 140,11 dollars.",
+        "whyLabel": "Pourquoi c'est important",
+        "why": "La tech pèse sur les indices en fin d'année, avec en toile de fond les craintes sur les exportations de puces vers la Chine.",
+        "image": "",
+        "links": [
+          {
+            "label": "Yahoo Finance : Wall Street en baisse, Micron en tête des reculs",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "category": "Macro / Fed",
+        "region": "Amérique",
+        "title": "Le taux à 10 ans américain dépasse 5 %, la « croix de la mort » apparaît sur le S&P 500",
+        "summary": "Le rendement des bons du Trésor à 10 ans est monté à son plus haut depuis début décembre, autour de 5,06 % selon Yahoo Finance. Le S&P 500 a aussi formé une « croix de la mort » (sa moyenne sur 50 jours passe sous celle sur 200 jours), une première depuis avril 2025. Les marchés attendent le compte rendu de la dernière réunion de la Fed, publié mercredi à 20 h, heure de Paris.",
+        "whyLabel": "Le contexte",
+        "why": "Des taux élevés rendent les actions plus risquées ; la « croix de la mort » est un signal que certains analystes surveillent, sans valeur de prévision sûre.",
+        "image": "",
+        "links": [
+          {
+            "label": "Yahoo Finance : séance du 29 décembre",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+            "lang": "EN"
+          },
+          {
+            "label": "Moneyvox : le journal de la Bourse du 29 décembre",
+            "url": "https://www.moneyvox.fr/bourse/actualites/111927/societe-generale-poursuit-son-ascension-le-journal-de-la-bourse-du-mardi-29-decembre-2026",
+            "lang": "FR"
+          }
+        ]
+      },
+      {
+        "category": "Tech US",
+        "region": "Amérique",
+        "title": "Alphabet recule après l'annonce du vol de code de deux modèles Gemini",
+        "summary": "L'action Alphabet a perdu 1,59 % à 285,55 dollars. Google a révélé qu'un pirate avait volé du code de deux de ses modèles d'IA lors d'une intrusion les 24 et 25 décembre. Meta a cédé 0,97 % et Microsoft 0,41 %.",
+        "whyLabel": "À savoir",
+        "why": "Google affirme n'avoir pas trouvé de trace d'accès à ses autres modèles.",
+        "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/gemini-header-red.jpg",
+        "links": [
+          {
+            "label": "CNBC : Google dit qu'un pirate a volé du code de Gemini",
+            "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+            "lang": "EN"
+          },
+          {
+            "label": "Moneyvox : Wall Street, Alphabet recule",
+            "url": "https://www.moneyvox.fr/bourse/actualites/111927/societe-generale-poursuit-son-ascension-le-journal-de-la-bourse-du-mardi-29-decembre-2026",
+            "lang": "FR"
+          }
+        ]
+      },
+      {
+        "category": "Tech US",
+        "region": "Amérique",
+        "title": "Puces mémoire sous pression : Micron, SK hynix et Sandisk en baisse",
+        "summary": "Micron a reculé d'environ 5 %, SK hynix de plus de 3 % et Sandisk de plus de 1 %. Yahoo Finance cite la concurrence du fabricant chinois CXMT et les craintes liées à la loi américaine sur les exportations de puces, que Donald Trump laisse entrer en vigueur sans la signer.",
+        "whyLabel": "Pourquoi c'est important",
+        "why": "La mémoire est un composant clé des serveurs d'IA : ses fabricants sont très sensibles aux tensions sino-américaines.",
+        "image": "",
+        "links": [
+          {
+            "label": "Yahoo Finance : Micron en tête des baisses des puces",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+            "lang": "EN"
+          }
+        ]
+      },
+      {
+        "category": "Europe",
+        "region": "Europe",
+        "title": "Le CAC 40 recule à peine et met fin à sept hausses d'affilée",
+        "summary": "Le CAC 40 a fini à 8 396,09 points (-0,06 %), dans des volumes très faibles, après un plus haut de trois mois à 8 416,33 en séance. Le DAX allemand a gagné 0,15 % et l'Euro Stoxx 50 0,1 %. Société Générale a gagné 0,70 % à 70,95 euros ; SES a pris 5,28 %.",
+        "whyLabel": "En bref",
+        "why": "Séance calme de fin d'année : depuis janvier, le CAC 40 progresse d'environ 3 % hors dividendes.",
+        "image": "https://assets.moneyvox.fr/image/upload/f_jpg,q_85,c_fill,w_1600,ar_16:9/illustrations/20260303_120037_31.jpg",
+        "links": [
+          {
+            "label": "Moneyvox : le journal de la Bourse du mardi 29 décembre",
+            "url": "https://www.moneyvox.fr/bourse/actualites/111927/societe-generale-poursuit-son-ascension-le-journal-de-la-bourse-du-mardi-29-decembre-2026",
+            "lang": "FR"
+          },
+          {
+            "label": "BFM Bourse : le CAC 40 termine en très légère baisse",
+            "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-a-court-d-elan-le-cac-40-termine-en-tres-legere-baisse-et-met-fin-a-une-serie-de-sept-hausses-consecutives-1176356.html",
+            "lang": "FR"
+          }
+        ]
+      },
+      {
+        "category": "Asie",
+        "region": "Asie",
+        "title": "Le Nikkei repasse au-dessus de 61 000 points",
+        "summary": "À Tokyo, le Nikkei 225 a gagné 0,5 % mercredi à 61 060,46 points, et le Hang Seng de Hong Kong a pris 0,5 % à 22 496,09 mardi. Le Nikkei évolue autour de 61 000 points depuis plus d'une semaine.",
+        "whyLabel": "À savoir",
+        "why": "Le Nikkei reste nettement sous son record de juin, à plus de 72 000 points selon un autre site financier.",
+        "image": "",
+        "links": [
+          {
+            "label": "ChainCatcher : le Nikkei 225 passe au-dessus de 61 000",
+            "url": "https://www.chaincatcher.com/en/article/2316220",
+            "lang": "EN"
+          }
+        ]
+      }
+    ],
+    "quick": [
+      {
+        "text": "Moderna : un essai de phase III contre le mélanome, avec Merck, réduit de 42 % le risque de récidive ou de décès ; la FDA examine le dossier en priorité, décision attendue le 28 juin 2027.",
+        "url": "https://www.moneyvox.fr/bourse/actualites/111927/societe-generale-poursuit-son-ascension-le-journal-de-la-bourse-du-mardi-29-decembre-2026",
+        "lang": "FR"
+      },
+      {
+        "text": "Un juge américain a temporairement suspendu les autorisations de contrats « perpétuels » sur actions chez Coinbase, Kalshi et Bitnomial ; Coinbase et Robinhood ont perdu plus de 2 %.",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+        "lang": "EN"
+      }
+    ]
+  }
+}
