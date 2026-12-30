@@ -1,7 +1,7 @@
 window.EDITIONS = [
  {
   "date": "2026-12-30",
-  "intro": "Mercredi, la Chine présente sa première grande loi sur l'IA, Google reconnaît le vol du code de deux modèles Gemini, et des chercheurs d'OpenAI et d'Anthropic accusent leurs employeurs d'avoir rogné sur la sécurité.",
+  "intro": "Mercredi, la Chine présente sa première grande loi sur l'IA, Google reconnaît le vol du code de deux modèles Gemini, et des chercheurs d'OpenAI et d'Anthropic accusent leurs employeurs d'avoir rogné sur la sécurité. Mise à jour du soir : le patron de l'IA de Meta est piégé par un enregistrement, cinq grands patrons de la tech iront s'expliquer devant le Congrès américain, Oracle emprunterait 16 milliards pour des puces d'OpenAI et la filiale robotique d'Ant Group lève des milliards.",
   "stories": [
    {
     "category": "Cybersécurité",
@@ -54,6 +54,76 @@ window.EDITIONS = [
      {
       "label": "PYMNTS : des documents judiciaires révèlent des tensions sur la sécurité",
       "url": "https://www.pymnts.com/news/artificial-intelligence/2026/court-filings-expose-internal-clashes-over-ai-safety-at-openai-and-anthropic/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Société",
+    "title": "Le patron de l'IA de Meta, enregistré à son insu, prédit que l'IA remplacera les travailleurs",
+    "summary": "Un enregistrement révélé le 29 décembre montre Alexandr Wang, responsable de l'IA chez Meta, prédire devant de jeunes entrepreneurs que l'IA remplacera les travailleurs humains et construira des entreprises mieux qu'eux. Il y juge aussi que les États pourraient redistribuer les richesses créées. Wang affirme que des extraits ont été sortis de leur contexte.",
+    "whyLabel": "Le contexte",
+    "why": "Ces propos contrastent avec le discours public de Mark Zuckerberg, pour qui l'IA doit aider les gens à lancer leur entreprise.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+    "links": [
+     {
+      "label": "The Verge : l'enregistrement du patron de l'IA de Meta",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Régulation",
+    "title": "Cinq patrons de la tech acceptent de témoigner sur la sécurité de l'IA devant la Chambre des représentants",
+    "summary": "Dario Amodei (Anthropic), Sundar Pichai (Google), Mark Zuckerberg (Meta), Sam Altman (OpenAI) et Elon Musk (SpaceX) ont accepté de comparaître le 9 février devant la commission Énergie et Commerce de la Chambre américaine. Les élus devraient les interroger sur la sécurité de l'IA et sur d'éventuelles nouvelles règles.",
+    "whyLabel": "À savoir",
+    "why": "Ce sera l'une des premières grandes auditions du nouveau Congrès sur l'IA.",
+    "image": "https://politicalwire.com/wp-content/uploads/pw-social-cards/2029787-edfefa0c.png",
+    "links": [
+     {
+      "label": "Political Wire : des dirigeants de la tech vont témoigner sur la sécurité de l'IA",
+      "url": "https://politicalwire.com/2026/12/29/tech-executives-to-testify-on-ai-safety/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "Oracle emprunterait jusqu'à 16 milliards de dollars pour acheter des puces conçues avec OpenAI",
+    "summary": "Selon The Information, Oracle emprunterait jusqu'à 16 milliards de dollars pour acheter « Jalapeño », une puce développée par OpenAI avec Broadcom, qui aurait accepté de garantir l'essentiel du financement. Le Financial Times rapporte de son côté que des prêteurs veulent raccourcir les prêts liés au matériel d'OpenAI.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Cela montre à quel point l'équipement en puces d'OpenAI dépend de la dette, un sujet de méfiance croissant sur les marchés.",
+    "image": "https://247wallst.com/wp-content/uploads/2026/12/why-broadcom-is-stepping-in-as-lenders-tighten-the-leash-on-openai-broa-9e068500.jpg",
+    "links": [
+     {
+      "label": "The Information : Oracle emprunte 16 milliards pour les puces Jalapeño d'OpenAI",
+      "url": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips",
+      "lang": "EN"
+     },
+     {
+      "label": "24/7 Wall St : pourquoi Broadcom aide OpenAI face aux prêteurs",
+      "url": "https://247wallst.com/investing/2026/12/21/why-broadcom-is-stepping-in-as-lenders-tighten-the-leash-on-openai/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Robotique",
+    "title": "Robbyant, la filiale robotique d'Ant Group, lève environ 6 milliards de yuans pour ses robots humanoïdes",
+    "summary": "Robbyant, issue du groupe chinois Ant Group, a annoncé le 29 décembre une levée d'environ 6 milliards de yuans auprès de plus de 20 investisseurs. L'argent doit surtout servir à développer des modèles d'IA pour robots et à les commercialiser plus vite. Sa valorisation n'est pas dévoilée.",
+    "whyLabel": "En bref",
+    "why": "La course aux robots humanoïdes attire des financements massifs en Chine.",
+    "image": "https://dam.mediacorp.sg/image/upload/s--WUM9CSwp--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-29T020652Z_2_LYNXMPEMBS038_RTROPTP_3_CHINA-TECH-ROBOT.JPG?itok=Q56x8ufF",
+    "links": [
+     {
+      "label": "Reuters via CNA : Robbyant lève 840 millions de dollars",
+      "url": "https://www.channelnewsasia.com/business/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-6740536",
+      "lang": "EN"
+     },
+     {
+      "label": "Bloomberg : Robbyant lève 898 millions de dollars",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/ant-unit-robbyant-raises-898-million-for-humanoid-expansion",
       "lang": "EN"
      }
     ]
@@ -184,10 +254,20 @@ window.EDITIONS = [
     "text": "La session du comité permanent chinois qui examine la loi sur l'IA se tient du 28 au 31 décembre.",
     "url": "https://global.chinadaily.com.cn/a/202612/28/WS6b31c8a6e4b03ebf851a4b4b.html",
     "lang": "EN"
+   },
+   {
+    "text": "La Banque centrale d'Inde (RBI) demande dans son rapport annuel qui est responsable quand un agent d'IA autonome se trompe dans une banque.",
+    "url": "https://www.aiaffairs.com/government/rbi-autonomous-ai-agents-banking-accountability/",
+    "lang": "EN"
+   },
+   {
+    "text": "Le chinois Moore Threads présente un système de 256 puces pour l'entraînement d'IA, qu'il dit 6 % plus rapide que le Blackwell NVL72 de Nvidia (affirmation de l'entreprise).",
+    "url": "https://www.aiaffairs.com/technology/moore-threads-256-chip-ai-training-supernode/",
+    "lang": "EN"
    }
   ],
   "markets": {
-   "intro": "Mardi, Wall Street a reculé : le Nasdaq a perdu 0,61 % et le S&P 500 0,34 %, pénalisés par les puces mémoire, la hausse du taux à 10 ans américain au-dessus de 5 % et l'annonce du vol de code chez Alphabet. L'Europe a fini quasi stable, le CAC 40 perdant 0,06 %.",
+   "intro": "Mercredi, Wall Street baisse encore en séance : vers 18 h, le Nasdaq et le S&P 500 perdaient chacun environ 0,7 %, entre taux américains à 10 ans autour de 5,08 % et attente des minutes de la Fed, tandis que l'Europe termine en légère hausse (CAC 40 +0,11 %) ; mardi, le Nasdaq avait déjà cédé 0,61 %.",
    "indices": [
     {
      "name": "Nasdaq Composite",
@@ -227,30 +307,30 @@ window.EDITIONS = [
     {
      "name": "CAC 40",
      "region": "Europe",
-     "value": 8396.09,
-     "changePct": -0.06,
-     "session": "2026-12-29"
+     "value": 8405.01,
+     "changePct": 0.11,
+     "session": "2026-12-30"
     },
     {
      "name": "DAX",
      "region": "Europe",
-     "value": 26493.64,
-     "changePct": 0.15,
-     "session": "2026-12-29"
+     "value": 26585.06,
+     "changePct": 0.35,
+     "session": "2026-12-30"
     },
     {
      "name": "Euro Stoxx 50",
      "region": "Europe",
-     "value": 6296.88,
-     "changePct": 0.1,
-     "session": "2026-12-29"
+     "value": 6311.32,
+     "changePct": 0.23,
+     "session": "2026-12-30"
     },
     {
      "name": "Nikkei 225",
      "region": "Asie",
-     "value": 61060.46,
-     "changePct": 0.5,
-     "session": "2026-12-30"
+     "value": 60755.81,
+     "changePct": 1.35,
+     "session": "2026-12-29"
     },
     {
      "name": "Hang Seng",
@@ -312,6 +392,91 @@ window.EDITIONS = [
     }
    ],
    "stories": [
+    {
+     "region": "Amérique",
+     "category": "Nasdaq",
+     "title": "Mercredi : Wall Street recule encore en séance, troisième baisse d'affilée",
+     "summary": "Vers 18 h, heure de Paris, le Nasdaq Composite et le S&P 500 perdaient chacun environ 0,7 % et le Dow Jones 356 points (0,7 %), selon CNBC. Nvidia cédait près de 2 %, Alphabet et Apple plus de 1 %, Micron et Qualcomm environ 1 %.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Le Nasdaq a effacé tous ses gains depuis mercredi dernier, et l'espoir d'une hausse de fin d'année s'éloigne.",
+     "image": "",
+     "links": [
+      {
+       "label": "CNBC : Wall Street en direct",
+       "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+       "lang": "EN"
+      }
+     ]
+    },
+    {
+     "region": "Amérique",
+     "category": "Tech US",
+     "title": "Mercredi : le piratage de Gemini fait bondir les valeurs de la cybersécurité",
+     "summary": "Après l'annonce d'une intrusion dans l'environnement de test des modèles Gemini d'Alphabet, CrowdStrike gagnait près de 6 %, Palo Alto Networks près de 5 % et Fortinet plus de 5 %. L'ETF Global X Cybersecurity progressait de plus de 6 %, à un record. Alphabet reculait de plus de 1 %.",
+     "whyLabel": "Le contexte",
+     "why": "Les investisseurs parient que les cyberattaques visant l'IA vont faire grimper les dépenses de sécurité.",
+     "image": "",
+     "links": [
+      {
+       "label": "CNBC : Wall Street en direct",
+       "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+       "lang": "EN"
+      }
+     ]
+    },
+    {
+     "region": "Amérique",
+     "category": "Macro / Fed",
+     "title": "Mercredi : taux à 10 ans autour de 5,08 % et dollar au plus haut depuis mars 2025, avant les minutes de la Fed",
+     "summary": "Le rendement à 10 ans américain montait d'environ 1 point de base à 5,0785 %, celui à 30 ans à 5,4793 %. L'indice du dollar atteignait 106,937, son plus haut depuis mars 2025. Les investisseurs attendaient à 14 h (heure de New York) les minutes de la réunion de décembre, où la Fed a relevé ses taux de 0,25 point à 4 %-4,25 %.",
+     "whyLabel": "À savoir",
+     "why": "Des taux qui montent pèsent sur les actions technologiques, dont les profits attendus sont lointains.",
+     "image": "https://wimg.sedaily.com/news/cms/2026/12/30/news-p.v1.20261230.f605fd6b19af49b6bc9ad93fe30eb5de_P1.jpg",
+     "links": [
+      {
+       "label": "CNBC : Wall Street en direct",
+       "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+       "lang": "EN"
+      },
+      {
+       "label": "Seoul Economic Daily : le taux américain dépasse 5 %",
+       "url": "https://en.sedaily.com/world/2026/12/30/us-treasury-yield-tops-5-percent-on-ai-investment-worries",
+       "lang": "EN"
+      }
+     ]
+    },
+    {
+     "region": "Europe",
+     "category": "Europe",
+     "title": "Mercredi : l'Europe termine en légère hausse, Kering recule d'environ 2 %",
+     "summary": "Selon les données de marché de 18 h, le CAC 40 gagnait 0,11 % à 8 405,01 points, le DAX 0,35 % à 26 585,06 et l'Euro Stoxx 50 0,23 %. À Paris, Kering perdait environ 2 % après des propos de son directeur général, Luca de Meo, sur ses plus gros clients, pour lesquels il s'est ensuite excusé.",
+     "whyLabel": "En bref",
+     "why": "Séance calme de fin d'année, avec peu d'échanges, avant la dernière séance de 2026 jeudi.",
+     "image": "https://s.yimg.com/lo/mysterio/api/1dcd571f83194a590a94e626f7892abb584f67e78fcfdfa055e7e75fa959cb2d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fafp.com%2F656e6aa01cd730a343b59bf9312d4c43.jpg_up.jpg",
+     "links": [
+      {
+       "label": "Yahoo Finance (AFP) : Bourses asiatiques et Kering",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-traders-weigh-022749184.html",
+       "lang": "EN"
+      }
+     ]
+    },
+    {
+     "region": "Asie",
+     "category": "Asie",
+     "title": "Mercredi : Tokyo et Hong Kong progressent, Séoul recule de 1,2 %",
+     "summary": "Le Nikkei 225 a gagné 0,5 % à 61 060,46 points, le Hang Seng 1,0 % à 22 723,81 et l'indice de Shanghai 0,6 % à 3 583,57. Le Kospi sud-coréen a perdu 1,2 % à 5 177,80. Le Japon et la Corée du Sud finissent l'année avec plus de 20 % de hausse.",
+     "whyLabel": "Le contexte",
+     "why": "De nouvelles limites américaines à l'exportation de puces irritent la Chine et font craindre un nouveau bras de fer commercial.",
+     "image": "",
+     "links": [
+      {
+       "label": "Yahoo Finance (AFP) : les Bourses asiatiques",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-traders-weigh-022749184.html",
+       "lang": "EN"
+      }
+     ]
+    },
     {
      "category": "Nasdaq",
      "region": "Amérique",
@@ -425,6 +590,16 @@ window.EDITIONS = [
     }
    ],
    "quick": [
+    {
+     "text": "SpaceX perdait environ 3 % en séance après un article du New York Times selon lequel Anthropic a coupé l'accès de ses IA aux employés de SpaceX et de Tesla.",
+     "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+     "lang": "EN"
+    },
+    {
+     "text": "NRG Energy gagnait 2,3 % après un accord d'alimentation d'un gigawatt pour de nouveaux centres de données au Texas.",
+     "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+     "lang": "EN"
+    },
     {
      "text": "Moderna : un essai de phase III contre le mélanome, avec Merck, réduit de 42 % le risque de récidive ou de décès ; la FDA examine le dossier en priorité, décision attendue le 28 juin 2027.",
      "url": "https://www.moneyvox.fr/bourse/actualites/111927/societe-generale-poursuit-son-ascension-le-journal-de-la-bourse-du-mardi-29-decembre-2026",
