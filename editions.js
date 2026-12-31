@@ -1,5 +1,435 @@
 window.EDITIONS = [
  {
+  "date": "2026-12-31",
+  "intro": "Jeudi, les autorités américaines nomment les méthodes de chiffrement menacées par l'IA, SpaceX aurait utilisé Claude pour entraîner Grok, et le patron d'Anthropic fait de la sécurité sa priorité de 2027.",
+  "stories": [
+   {
+    "category": "Cybersécurité",
+    "title": "Les autorités américaines nomment les méthodes de chiffrement menacées par les découvertes de l'IA",
+    "summary": "Mercredi, des responsables américains ont demandé de sécuriser sans attendre des systèmes qui reposent sur quatre familles de chiffrement, jugées vulnérables à des découvertes mathématiques faites par des laboratoires d'IA américains. Trois familles sont prioritaires, dont la signature électronique DSA. Les courbes P-384 et P-521 restent jugées fiables.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "C'est la première fois que les autorités désignent ensemble les méthodes touchées ; le chiffrement protège les paiements, les messageries et les sites web.",
+    "image": "https://cdn.nextgov.com/media/img/cd/2026/12/30/GettyImages_2283773175/open-graph.jpg",
+    "links": [
+     {
+      "label": "Nextgov : les responsables détaillent les chiffrements les plus à risque",
+      "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Entreprises",
+    "title": "SpaceX aurait utilisé en cachette Claude d'Anthropic pour entraîner Grok pendant plus d'un an",
+    "summary": "Selon le New York Times, relayé par Electrek, des ingénieurs de SpaceX ont contourné les blocages d'Anthropic pour utiliser ses modèles et améliorer Grok. Quand Anthropic s'est plaint, SpaceX a coupé l'accès de ses employés, et ceux de Tesla ont aussi perdu Claude quelques jours. Les ingénieurs concernés sont définitivement exclus, et Anthropic peut désormais auditer l'usage de SpaceX.",
+    "whyLabel": "Le contexte",
+    "why": "Entraîner une IA sur les réponses d'une autre (la « distillation ») est courant, mais les conditions d'Anthropic l'interdisent. Ni SpaceX ni Tesla n'ont répondu au journal.",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/01/Elon-Musk-self-dealing-Tesla-Spa.jpg?quality=82&strip=all&resize=1200,628",
+    "links": [
+     {
+      "label": "Electrek : Tesla a perdu l'accès à Claude après l'usage qu'en a fait SpaceX",
+      "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Entreprises",
+    "title": "Le patron d'Anthropic fait de la sécurité sa priorité numéro un pour 2027",
+    "summary": "Dario Amodei a annoncé sur X qu'Anthropic placera la cybersécurité en tête de ses priorités, quitte à ralentir le développement de ses modèles. Des spécialistes ont déjà été déplacés vers la sécurité et le mouvement doit s'accélérer en janvier. Il appelle les autres laboratoires à une « course vers le haut » sur la protection.",
+    "whyLabel": "En bref",
+    "why": "Selon lui, avoir de l'avance ne sert à rien si les modèles peuvent être volés. Il dit qu'Anthropic n'a pas été compromise lors de la vague d'attaques de cette semaine.",
+    "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b35b7e06b041-amodei-has-also-argued-for-pairing-domestic-governance-with-stricter-export-controls-on-advanced-chi-31031188-16x9.png",
+    "links": [
+     {
+      "label": "Business Today : « Avoir de l'avance est inutile si les modèles peuvent être volés »",
+      "url": "https://www.businesstoday.in/technology/story/having-a-lead-is-pointless-if-models-can-be-stolen-anthropic-ceo-calls-for-ai-security-overhaul-576517-2026-12-31",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Vie privée",
+    "title": "Claude Desktop : des utilisateurs découvrent deux autres outils de collecte de données",
+    "summary": "Après le retrait du test caché « Umber Finch », des développeurs ont repéré deux autres composants dans l'application : un script de Sift, une société américaine de détection de fraude, et un module d'Anthropic nommé Glistening Summit. Ils peuvent créer une empreinte de l'appareil (taille d'écran, fuseau horaire...). Aucun code lisant le micro, la caméra ou le clavier n'a été trouvé.",
+    "whyLabel": "À savoir",
+    "why": "Sift figure dans la liste publique des sous-traitants d'Anthropic, mais la page de retrait du test ne mentionne aucun des deux outils.",
+    "image": "",
+    "links": [
+     {
+      "label": "OfficeChai : après Umber Finch, deux autres outils dans Claude Desktop",
+      "url": "https://officechai.com/ai/after-umber-finch-users-find-two-more-data-collection-tools-sift-and-glistening-summit-in-claude-desktop/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Régulation",
+    "title": "Cinq gouverneurs démocrates américains appellent les États à encadrer l'IA",
+    "summary": "Dans une tribune au Washington Post, les gouverneurs de Pennsylvanie, du New Jersey, du Maryland, du Delaware et de Virginie estiment que les États doivent agir en l'absence de politique fédérale. Ils veulent protéger les habitants des risques, notamment en cybersécurité, sans freiner les avancées en médecine ou sur le climat.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "« Si Washington ne montre pas la voie, les États doivent le faire », écrivent-ils ; l'IA devrait compter parmi les grands sujets de la présidentielle de 2028.",
+    "image": "https://www.inquirer.com/resizer/v2/U3KGTYOBWNH2DDJ72KVXBMX3JI.jpg?auth=b5aee8b872043f0b8083a44286581d9170d7dbc52ad08305f93a669d80bb6991&width=760&height=507&smart=true",
+    "links": [
+     {
+      "label": "Philadelphia Inquirer : Shapiro et Sherrill appellent les États à agir sur l'IA",
+      "url": "https://www.inquirer.com/politics/pennsylvania/josh-shapiro-governor-ai-state-protections-20261230.html",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Politique publique",
+    "title": "La Corée du Sud investit 4,6 milliards de wons dans une entreprise publique-privée d'IA",
+    "summary": "Le gouvernement sud-coréen a approuvé mercredi le projet « Frontier AI » : 4 645 milliards de wons en 2027 pour créer une société chargée de développer un modèle d'IA de premier plan, avec un lancement visé en juillet 2027. Elle serait détenue à moins de 30 % par l'État et à plus de 70 % par le privé.",
+    "whyLabel": "Le contexte",
+    "why": "Séoul craint une dépendance aux modèles étrangers comme Claude, ChatGPT ou Gemini, dont l'accès peut être restreint ou coûteux.",
+    "image": "https://wimg.sedaily.com/news/cms/2026/12/30/rcv.YNA.20261230.PYH2026123013130001300_P1.jpg",
+    "links": [
+     {
+      "label": "Seoul Economic Daily : la Corée investit dans une entreprise d'IA publique-privée",
+      "url": "https://en.sedaily.com/business/2026/12/30/korea-to-invest-46-trillion-won-in-public-private-ai-venture",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Business",
+    "title": "Huawei annonce des ventes record de 1 000 milliards de yuans en 2026",
+    "summary": "Dans ses vœux au personnel, le président tournant Eric Xu affirme que Huawei a atteint environ 150 milliards de dollars de ventes. Il dit que les puces d'IA Ascend 950 servent désormais des clients « à grande échelle » et que l'entreprise investira pour contourner les tensions d'approvisionnement en semi-conducteurs.",
+    "whyLabel": "À savoir",
+    "why": "Huawei est le champion chinois de la fabrication de puces sans technologie américaine ; l'IA et le cloud seront ses priorités en 2027.",
+    "image": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/22abda8c-88c8-4261-a9b8-2120878f9f53-Ascend-950-AI-1-.jpg",
+    "links": [
+     {
+      "label": "Free Malaysia Today : Huawei vante un record de ventes et une forte demande de puces d'IA",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/huawei-touts-sales-record-and-massive-ai-chip-demand",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Puces",
+    "title": "Le chinois Moore Threads dévoile une nouvelle puce d'IA et vise un réseau de 100 000 processeurs",
+    "summary": "Lors de sa conférence annuelle à Pékin, le fabricant de processeurs graphiques a présenté sa puce MTT S6000, un nouveau serveur d'IA et un système reliant 256 processeurs. Il prépare aussi un projet de calcul de 100 000 processeurs, pour proposer une alternative locale à Nvidia.",
+    "whyLabel": "En bref",
+    "why": "Selon Caixin, ce grand projet doit encore être validé commercialement.",
+    "image": "https://img.caixin.com/2026-12-29/179852867778554_560_373.jpg",
+    "links": [
+     {
+      "label": "Caixin : Moore Threads dévoile une puce d'IA et un projet de 100 000 processeurs",
+      "url": "https://www.caixinglobal.com/2026-12-29/chinas-moore-threads-unveils-new-ai-chip-100000-gpu-cluster-plan-102520232.html",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Travail",
+    "title": "Microsoft : les premiers départs volontaires prennent effet le 31 décembre",
+    "summary": "Microsoft avait proposé en octobre une première offre de départ volontaire à environ 60 000 salariés de plusieurs pays, dont des équipes Windows, Xbox, Copilot et « expériences IA ». Les départs acceptés sont programmés pour le 31 décembre ; moins de 3 000 personnes devraient partir, selon les informations rapportées.",
+    "whyLabel": "Le contexte",
+    "why": "Aucun âge ni ancienneté minimum n'était exigé, et recevoir l'offre ne contraignait personne à partir.",
+    "image": "https://techgenyz.com/wp-content/uploads/2026/12/image-4-17.webp",
+    "links": [
+     {
+      "label": "Techgenyz : ce que le 31 décembre signifie pour l'offre de départ de Microsoft",
+      "url": "https://techgenyz.com/business/microsoft-voluntary-exit-offer/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Économie",
+    "title": "La Fed range les dépenses des centres de données d'IA parmi les risques d'inflation",
+    "summary": "Les comptes rendus de la réunion des 8 et 9 décembre, publiés mercredi, montrent que presque tous les responsables s'inquiètent d'une inflation persistante. Ils citent les droits de douane, l'énergie et le coût croissant des centres de données d'IA. Certains envisageaient une hausse plus forte des taux.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "La facture de l'IA pèse désormais dans les décisions des banquiers centraux, donc sur le crédit et la Bourse.",
+    "image": "https://repute-today.b-cdn.net/wp-content/uploads/2026/12/2026-12-31-09-45-37.png",
+    "links": [
+     {
+      "label": "Repute Today : Wall Street prolonge sa baisse après les minutes de la Fed",
+      "url": "https://www.reputetoday.com/business/wall-street-extends-year-end-slide-as-dow-falls-nearly-500-points-on-fed-rate-fears/14802/",
+      "lang": "EN"
+     }
+    ]
+   }
+  ],
+  "quick": [
+   {
+    "text": "L'Inde a autorisé des modèles d'IA du programme IndiaAI à fonctionner sur les réseaux sécurisés de l'administration (informatique du ministère MeitY).",
+    "url": "https://egov.eletsonline.com/2026/12/indiaai-models-government-networks/",
+    "lang": "EN"
+   },
+   {
+    "text": "Les valeurs de cybersécurité Okta (+4,8 %) et CrowdStrike (+3,4 %) ont grimpé mercredi après l'intrusion signalée dans les modèles Gemini 4 de Google.",
+    "url": "https://tldrdailynews.com/news/business/business/wall-street-extends-2026-slide-as-tech-sells-off-and-fed-minutes-signal-rate-hikes-dwpaxp7jni",
+    "lang": "EN"
+   }
+  ],
+  "markets": {
+   "intro": "Mercredi, Wall Street a reculé pour la troisième séance de suite : le Nasdaq a perdu 0,83 % et le S&P 500 0,84 %, après des comptes rendus de la Fed qui renforcent la crainte de nouvelles hausses de taux, avec la tech et les puces en tête de la baisse.",
+   "indices": [
+    {
+     "name": "Nasdaq Composite",
+     "region": "US",
+     "value": 24729.82,
+     "changePct": -0.83,
+     "session": "2026-12-30"
+    },
+    {
+     "name": "Nasdaq 100",
+     "region": "US",
+     "value": 27555.18,
+     "changePct": -0.72,
+     "session": "2026-12-30"
+    },
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": 7331.44,
+     "changePct": -0.84,
+     "session": "2026-12-30"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": 49962.51,
+     "changePct": -0.98,
+     "session": "2026-12-30"
+    },
+    {
+     "name": "VIX (peur)",
+     "region": "US",
+     "value": 16.82,
+     "changePct": 8.17,
+     "session": "2026-12-30"
+    },
+    {
+     "name": "CAC 40",
+     "region": "Europe",
+     "value": 8405.01,
+     "changePct": 0.11,
+     "session": "2026-12-30"
+    },
+    {
+     "name": "DAX",
+     "region": "Europe",
+     "value": 26585.06,
+     "changePct": 0.35,
+     "session": "2026-12-30"
+    },
+    {
+     "name": "Euro Stoxx 50",
+     "region": "Europe",
+     "value": 6311.32,
+     "changePct": 0.23,
+     "session": "2026-12-30"
+    },
+    {
+     "name": "Nikkei 225",
+     "region": "Asie",
+     "value": 61060.46,
+     "changePct": 0.5,
+     "session": "2026-12-30"
+    },
+    {
+     "name": "Hang Seng",
+     "region": "Asie",
+     "value": 22773.48,
+     "changePct": 0.22,
+     "session": "2026-12-31"
+    }
+   ],
+   "stocks": [
+    {
+     "ticker": "NVDA",
+     "name": "Nvidia",
+     "value": 136.67,
+     "changePct": -2.46,
+     "session": "2026-12-30"
+    },
+    {
+     "ticker": "AAPL",
+     "name": "Apple",
+     "value": 339.98,
+     "changePct": -1.0,
+     "session": "2026-12-30"
+    },
+    {
+     "ticker": "MSFT",
+     "name": "Microsoft",
+     "value": 462.17,
+     "changePct": 0.07,
+     "session": "2026-12-30"
+    },
+    {
+     "ticker": "GOOGL",
+     "name": "Alphabet",
+     "value": 282.05,
+     "changePct": -1.23,
+     "session": "2026-12-30"
+    },
+    {
+     "ticker": "AMZN",
+     "name": "Amazon",
+     "value": 271.84,
+     "changePct": -0.78,
+     "session": "2026-12-30"
+    },
+    {
+     "ticker": "META",
+     "name": "Meta",
+     "value": 705.19,
+     "changePct": -2.34,
+     "session": "2026-12-30"
+    },
+    {
+     "ticker": "TSLA",
+     "name": "Tesla",
+     "value": 387.54,
+     "changePct": 0.86,
+     "session": "2026-12-30"
+    }
+   ],
+   "stories": [
+    {
+     "category": "Nasdaq",
+     "title": "Wall Street recule pour la troisième séance de suite, la tech en tête",
+     "summary": "Mercredi, le Nasdaq Composite a perdu 0,83 % à 24 729,82 points et le S&P 500 0,84 % à 7 331,44, son plus bas niveau de clôture depuis le 22 décembre. Le Dow Jones est passé sous les 50 000 points (-0,98 %). Les volumes étaient faibles, comme souvent en fin d'année.",
+     "whyLabel": "En bref",
+     "why": "Environ 86 % des valeurs du S&P 500 ont reculé ; l'indice reste en hausse d'environ 7 % sur 2026 mais s'oriente vers un quatrième mois de baisse.",
+     "image": "https://repute-today.b-cdn.net/wp-media-folder-repute-today/wp-content/uploads/2026/12/2026-12-31-09-45-37.png",
+     "links": [
+      {
+       "label": "Repute Today : le Dow perd près de 500 points sur les craintes de hausse des taux",
+       "url": "https://www.reputetoday.com/business/wall-street-extends-year-end-slide-as-dow-falls-nearly-500-points-on-fed-rate-fears/14802/",
+       "lang": "EN"
+      },
+      {
+       "label": "TLDR Daily News (d'après AP) : Wall Street prolonge sa baisse",
+       "url": "https://tldrdailynews.com/news/business/business/wall-street-extends-2026-slide-as-tech-sells-off-and-fed-minutes-signal-rate-hikes-dwpaxp7jni",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "Les comptes rendus de la Fed renforcent la crainte de nouvelles hausses de taux",
+     "summary": "La Fed avait relevé ses taux de 0,25 point en décembre. Selon les comptes rendus publiés mercredi, certains responsables avaient envisagé 0,50 point et la plupart voient l'inflation comme un risque. Les marchés donnent environ 85 % de chances à une nouvelle hausse de 0,25 point fin janvier, contre 63 % il y a un mois.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Des taux plus élevés pèsent surtout sur les valeurs technologiques, dont la valorisation repose sur des bénéfices futurs.",
+     "image": "https://repute-today.b-cdn.net/wp-media-folder-repute-today/wp-content/uploads/2026/12/2026-12-31-09-45-37.png",
+     "links": [
+      {
+       "label": "Repute Today : Wall Street prolonge sa baisse en fin d'année",
+       "url": "https://www.reputetoday.com/business/wall-street-extends-year-end-slide-as-dow-falls-nearly-500-points-on-fed-rate-fears/14802/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Nvidia (-2,5 %), Meta (-2,3 %) et Apple (-1 %) tirent le marché vers le bas",
+     "summary": "Les géants de la tech ont pesé sur les indices. Les puces ont particulièrement souffert : les fonds cotés sur les semi-conducteurs ont perdu environ 1,5 %, avec Nvidia, Broadcom et Micron en baisse.",
+     "whyLabel": "À savoir",
+     "why": "Nvidia cède environ 25 % depuis le début de l'année, selon la presse financière.",
+     "image": "https://s.yimg.com/lo/mysterio/api/db45d13d9c9e0e623865cd43c5892f16fae21632368a80c61496e746f49e84af/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F6b667afe09c16d7f5ad86b465fd24278.jpg",
+     "links": [
+      {
+       "label": "Yahoo Finance (Stocktwits) : le S&P 500 et le Nasdaq reculent pour la troisième séance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-drop-third-235120943.html",
+       "lang": "EN"
+      },
+      {
+       "label": "TLDR Daily News (d'après AP) : la tech et l'IA en baisse",
+       "url": "https://tldrdailynews.com/news/business/business/wall-street-extends-2026-slide-as-tech-sells-off-and-fed-minutes-signal-rate-hikes-dwpaxp7jni",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "La cybersécurité résiste : Okta et CrowdStrike gagnent, Snap bondit",
+     "summary": "Après l'intrusion signalée dans les modèles Gemini 4 de Google, Okta a pris 4,8 % et CrowdStrike 3,4 %. Snap a gagné 5,7 % après avoir accepté de verser environ 350 millions de dollars pour régler des plaintes d'États américains sur les fonctions addictives pour les enfants.",
+     "whyLabel": "En bref",
+     "why": "Peu de valeurs ont progressé dans un marché très orienté à la baisse.",
+     "image": "https://repute-today.b-cdn.net/wp-media-folder-repute-today/wp-content/uploads/2026/12/2026-12-31-09-45-37.png",
+     "links": [
+      {
+       "label": "TLDR Daily News (d'après AP) : Wall Street prolonge sa baisse",
+       "url": "https://tldrdailynews.com/news/business/business/wall-street-extends-2026-slide-as-tech-sells-off-and-fed-minutes-signal-rate-hikes-dwpaxp7jni",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Europe",
+     "title": "Les Bourses européennes finissent presque stables, RS Group chute après une cyberattaque",
+     "summary": "Le Stoxx 600 a gagné 0,13 % à 662,90 points et le FTSE 100 0,03 %. À Paris, le CAC 40 a pris 0,11 % et à Francfort le DAX 0,35 %. Le britannique RS Group a plongé de 7,71 % après avoir averti qu'un incident de cybersécurité réduirait ses bénéfices et son chiffre d'affaires de l'exercice 2027.",
+     "whyLabel": "À savoir",
+     "why": "Le 31 décembre, Londres et plusieurs places Euronext (dont Paris) ne tiennent qu'une demi-séance.",
+     "image": "https://mlq.ai/media/news_images/stoxx-600-edges-up-into-year-end-as-rs-group-sinks-77-on-cyberattack.jpg",
+     "links": [
+      {
+       "label": "MLQ.ai : le Stoxx 600 progresse en fin d'année, RS Group plonge",
+       "url": "https://mlq.ai/news/stoxx-600-edges-up-into-year-end-as-rs-group-sinks-77-on-cyberattack/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Europe"
+    },
+    {
+     "category": "Asie",
+     "title": "Huawei annonce un record de ventes porté par les puces d'IA",
+     "summary": "Le groupe chinois dit avoir atteint 1 000 milliards de yuans de ventes en 2026 et affirme que ses puces Ascend 950 servent des clients à grande échelle. En Asie, le Nikkei a fini en hausse de 0,5 % mercredi et le Hang Seng a gagné 0,22 % jeudi.",
+     "whyLabel": "Le contexte",
+     "why": "Les restrictions américaines sur les puces poussent la Chine à développer ses propres fournisseurs.",
+     "image": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/22abda8c-88c8-4261-a9b8-2120878f9f53-Ascend-950-AI-1-.jpg",
+     "links": [
+      {
+       "label": "Free Malaysia Today : Huawei vante un record de ventes",
+       "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/huawei-touts-sales-record-and-massive-ai-chip-demand",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    },
+    {
+     "category": "Asie",
+     "title": "La Corée du Sud débloque des fonds publics pour une entreprise d'IA nationale",
+     "summary": "Séoul prévoit 4 645 milliards de wons en 2027 pour une société d'IA détenue à plus de 70 % par le privé, afin de réduire sa dépendance aux modèles étrangers.",
+     "whyLabel": "En bref",
+     "why": "Lancement visé en juillet 2027.",
+     "image": "https://wimg.sedaily.com/news/cms/2026/12/30/rcv.YNA.20261230.PYH2026123013130001300_P1.jpg",
+     "links": [
+      {
+       "label": "Seoul Economic Daily : la Corée investit dans une entreprise d'IA",
+       "url": "https://en.sedaily.com/business/2026/12/30/korea-to-invest-46-trillion-won-in-public-private-ai-venture",
+       "lang": "EN"
+      }
+     ],
+     "region": "Asie"
+    }
+   ],
+   "quick": [
+    {
+     "text": "Wall Street sera fermée vendredi pour le Nouvel An ; les volumes restent faibles en fin d'année.",
+     "url": "https://tldrdailynews.com/news/business/business/wall-street-extends-2026-slide-as-tech-sells-off-and-fed-minutes-signal-rate-hikes-dwpaxp7jni",
+     "lang": "EN"
+    },
+    {
+     "text": "Le 31 décembre, la Bourse de Londres et plusieurs places Euronext ne tiennent qu'une demi-séance.",
+     "url": "https://mlq.ai/news/stoxx-600-edges-up-into-year-end-as-rs-group-sinks-77-on-cyberattack/",
+     "lang": "EN"
+    }
+   ]
+  }
+ },
+ {
   "date": "2026-12-30",
   "intro": "Mercredi, la Chine présente sa première grande loi sur l'IA, Google reconnaît le vol du code de deux modèles Gemini, et des chercheurs d'OpenAI et d'Anthropic accusent leurs employeurs d'avoir rogné sur la sécurité. Mise à jour du soir : le patron de l'IA de Meta est piégé par un enregistrement, cinq grands patrons de la tech iront s'expliquer devant le Congrès américain, Oracle emprunterait 16 milliards pour des puces d'OpenAI et la filiale robotique d'Ant Group lève des milliards.",
   "stories": [
