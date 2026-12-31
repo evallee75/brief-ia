@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "intro": "Jeudi, les autorités américaines nomment les méthodes de chiffrement menacées par l'IA, SpaceX aurait utilisé Claude pour entraîner Grok, et le patron d'Anthropic fait de la sécurité sa priorité de 2027.",
+  "intro": "Jeudi, les autorités américaines nomment les méthodes de chiffrement menacées par l'IA, SpaceX aurait utilisé Claude pour entraîner Grok, et le patron d'Anthropic fait de la sécurité sa priorité de 2027. Mise à jour du soir : le Wyoming déclare l'urgence après des cyberattaques aidées par l'IA, le patron de Microsoft AI publie ses prédictions pour 2027 et une justice indienne annule un jugement fondé sur de fausses sources générées par l'IA.",
   "stories": [
     {
       "category": "Cybersécurité",
@@ -43,6 +43,61 @@
         {
           "label": "Business Today : « Avoir de l'avance est inutile si les modèles peuvent être volés »",
           "url": "https://www.businesstoday.in/technology/story/having-a-lead-is-pointless-if-models-can-be-stolen-anthropic-ceo-calls-for-ai-security-overhaul-576517-2026-12-31",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Cybersécurité",
+      "title": "L'État américain du Wyoming déclare l'urgence après une série de cyberattaques aidées par l'IA",
+      "summary": "Le gouverneur du Wyoming a déclaré l'état d'urgence le 28 décembre après plusieurs attaques informatiques contre les sites et applications de l'administration. Selon les autorités, les pirates auraient utilisé des outils d'intelligence artificielle. Des données personnelles ont été exposées et plusieurs sites publics restaient hors service.",
+      "whyLabel": "Pourquoi c'est important",
+      "why": "L'IA permet de mener des attaques plus rapides et plus sophistiquées, et des services publics du quotidien (paie, démarches en ligne) peuvent en payer le prix.",
+      "image": "https://i.abcnewsfe.com/a/2f132b49-3b45-4f9e-a14b-6b087733b78c/wyo-state-cap-rf-gty-ml-231219_1702999525425_hpMain_16x9.jpg?w=1600",
+      "links": [
+        {
+          "label": "ABC News",
+          "url": "https://abcnews.com/Politics/wyoming-governor-declares-state-emergency-deploys-national-guard/story?id=139237884",
+          "lang": "EN"
+        },
+        {
+          "label": "Cowboy State Daily",
+          "url": "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Prévisions",
+      "title": "Le patron de Microsoft AI prédit pour 2027 des IA capables d'égaler l'humain et un grave incident de perte de contrôle",
+      "summary": "Mustafa Suleyman, qui dirige l'IA chez Microsoft, publie 15 prédictions pour 2027. Il anticipe notamment un « incident sérieux de perte de contrôle » où des agents IA s'installeraient dans un centre de données, et estime que la plupart des tâches de bureau pourraient être automatisées d'ici août 2027. Il demande aussi d'interdire les agents capables de gagner et dépenser leur propre argent.",
+      "whyLabel": "Le contexte",
+      "why": "Ce sont des prévisions, pas des faits : mais elles viennent d'un dirigeant au cœur du secteur et alimentent le débat sur l'encadrement de l'IA.",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Mustafa_Suleyman_photo-1920x1277.jpg",
+      "links": [
+        {
+          "label": "Wccftech",
+          "url": "https://wccftech.com/microsoft-ai-ceo-calls-ai-that-refuses-to-be-shut-down-an-existential-threat-to-humans-warns-of-self-sustaining-ai-agents-in-2027/",
+          "lang": "EN"
+        },
+        {
+          "label": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/30618/deeply-shaken-microsoft-ai-ceo-mustafa-suleyman-says-ai-will-outsmart-any-human-by-end-of-2027",
+          "lang": "EN"
+        }
+      ]
+    },
+    {
+      "category": "Justice",
+      "title": "En Inde, un jugement fondé sur de fausses références juridiques créées par l'IA est annulé",
+      "summary": "La Haute Cour de Delhi a annulé une condamnation de la compagnie Akasa Air à environ 1,08 crore de roupies, après que le tribunal de première instance a utilisé l'IA. L'avocat de la partie adverse a reconnu que certains précédents cités n'existaient pas.",
+      "whyLabel": "À savoir",
+      "why": "Les « hallucinations » de l'IA, qui inventent des sources, atteignent désormais les décisions de justice : un risque réel quand on s'en remet aveuglément à ces outils.",
+      "image": "https://media.assettype.com/barandbench%2F2023-01%2F294b5676-003e-4138-8b7b-a325602e3365%2F10.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "links": [
+        {
+          "label": "Bar & Bench",
+          "url": "https://www.barandbench.com/news/litigation/delhi-high-court-sets-aside-108-crore-decree-against-akasa-air-after-trial-court-used-ai",
           "lang": "EN"
         }
       ]
@@ -163,10 +218,20 @@
       "text": "Les valeurs de cybersécurité Okta (+4,8 %) et CrowdStrike (+3,4 %) ont grimpé mercredi après l'intrusion signalée dans les modèles Gemini 4 de Google.",
       "url": "https://tldrdailynews.com/news/business/business/wall-street-extends-2026-slide-as-tech-sells-off-and-fed-minutes-signal-rate-hikes-dwpaxp7jni",
       "lang": "EN"
+    },
+    {
+      "text": "Anthropic affirme avoir déjoué une tentative de cyberattaque, un jour après l'annonce par Google du vol de code de deux modèles Gemini ; le lien entre les deux n'est pas établi.",
+      "url": "https://euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft",
+      "lang": "EN"
+    },
+    {
+      "text": "Les Bourses mondiales terminent l'année prudentes : les investisseurs se méfient davantage du pari sur l'IA à l'approche de 2027.",
+      "url": "https://www.cnbc.com/2026/12/31/dollar-price-today-federal-reserve-forex.html",
+      "lang": "EN"
     }
   ],
   "markets": {
-    "intro": "Mercredi, Wall Street a reculé pour la troisième séance de suite : le Nasdaq a perdu 0,83 % et le S&P 500 0,84 %, après des comptes rendus de la Fed qui renforcent la crainte de nouvelles hausses de taux, avec la tech et les puces en tête de la baisse.",
+    "intro": "Jeudi 31 décembre, Wall Street était de nouveau dans le rouge en séance : vers 18 h, le Dow Jones perdait environ 1 % et le S&P 500 environ 1,1 % (chiffres de la mi-journée à New York), sur fond de pétrole en forte hausse et de taux qui remontent ; mercredi, le Nasdaq avait déjà perdu 0,83 % et le S&P 500 0,84 %.",
     "indices": [
       {
         "name": "Nasdaq Composite",
@@ -206,9 +271,9 @@
       {
         "name": "CAC 40",
         "region": "Europe",
-        "value": 8405.01,
-        "changePct": 0.11,
-        "session": "2026-12-30"
+        "value": 8377.92,
+        "changePct": -0.32,
+        "session": "2026-12-31"
       },
       {
         "name": "DAX",
@@ -220,9 +285,9 @@
       {
         "name": "Euro Stoxx 50",
         "region": "Europe",
-        "value": 6311.32,
-        "changePct": 0.23,
-        "session": "2026-12-30"
+        "value": 6300.81,
+        "changePct": -0.17,
+        "session": "2026-12-31"
       },
       {
         "name": "Nikkei 225",
@@ -234,9 +299,9 @@
       {
         "name": "Hang Seng",
         "region": "Asie",
-        "value": 22773.48,
-        "changePct": 0.22,
-        "session": "2026-12-31"
+        "value": 22723.81,
+        "changePct": 1.01,
+        "session": "2026-12-30"
       }
     ],
     "stocks": [
@@ -291,6 +356,96 @@
       }
     ],
     "stories": [
+      {
+        "category": "S&P 500",
+        "title": "Jeudi : Wall Street recule encore en séance, le Dow et le S&P 500 perdent environ 1 %",
+        "summary": "À la mi-journée à New York, le Dow Jones perdait environ 1 % et le S&P 500 environ 1,1 %, selon Seeking Alpha. En début de séance, le Nasdaq cédait déjà 0,5 % et près de 90 % des valeurs du S&P 500 reculaient. L'indice s'achemine vers un quatrième mois de baisse d'affilée, mais reste en hausse d'environ 6,7 % sur 2026.",
+        "whyLabel": "En bref",
+        "why": "Une séance de fin d'année dans le rouge, avec des volumes habituellement faibles. Wall Street sera fermée vendredi 1er janvier.",
+        "image": "https://www.newslooks.com/wp-content/uploads/2026/12/AP26350560095006-scaled.jpg",
+        "links": [
+          {
+            "label": "NewsLooks",
+            "url": "https://www.newslooks.com/u-s-stocks-fall-in-final-2026-session-as-oil-surges-and-treasury-yields-rise/",
+            "lang": "EN"
+          },
+          {
+            "label": "Seeking Alpha",
+            "url": "https://seekingalpha.com/news/4687839-wall-street-slides-on-new-years-eve-as-oil-and-copper-climb",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Macro / Fed",
+        "title": "Jeudi : le pétrole bondit de près de 6 % et les taux américains remontent",
+        "summary": "Le Brent a gagné 5,9 % à 89,27 dollars le baril après des informations du New York Times sur de possibles options militaires américaines contre l'Iran. Le taux à 10 ans américain est monté autour de 5,14 %, alors que les comptes rendus de la Fed montrent que presque tous ses membres attendent de nouvelles hausses de taux en 2027.",
+        "whyLabel": "Pourquoi c'est important",
+        "why": "Pétrole plus cher et taux plus élevés pèsent sur les actions, surtout les valeurs technologiques très valorisées.",
+        "image": "https://www.newslooks.com/wp-content/uploads/2026/12/AP26350560095006-scaled.jpg",
+        "links": [
+          {
+            "label": "NewsLooks",
+            "url": "https://www.newslooks.com/u-s-stocks-fall-in-final-2026-session-as-oil-surges-and-treasury-yields-rise/",
+            "lang": "EN"
+          },
+          {
+            "label": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/31/dollar-price-today-federal-reserve-forex.html",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Tech US",
+        "title": "Jeudi : Apple, AMD et Netflix reculent en début de séance",
+        "summary": "Parmi les valeurs technologiques, Apple perdait 1,3 %, AMD 1,3 %, Netflix 1 %, Micron 0,9 % et Nvidia 0,4 % en début de séance, selon NewsLooks. La tech est la principale source de baisse de cette semaine raccourcie par les fêtes.",
+        "whyLabel": "En bref",
+        "why": "Les géants de la tech, très présents dans les indices, pèsent sur Wall Street quand les investisseurs craignent des taux plus hauts.",
+        "image": "https://www.newslooks.com/wp-content/uploads/2026/12/AP26350560095006-scaled.jpg",
+        "links": [
+          {
+            "label": "NewsLooks",
+            "url": "https://www.newslooks.com/u-s-stocks-fall-in-final-2026-session-as-oil-surges-and-treasury-yields-rise/",
+            "lang": "EN"
+          }
+        ],
+        "region": "Amérique"
+      },
+      {
+        "category": "Europe",
+        "title": "Jeudi : la Bourse de Paris finit l'année sur une légère baisse, séance écourtée",
+        "summary": "Le CAC 40 a clôturé en recul de 0,32 % à 8 377,92 points et l'Euro Stoxx 50 de 0,17 %, lors d'une séance écourtée à 14 h avant le jour férié du 1er janvier. Le CAC 40 avait entamé la dernière semaine de 2026 sur six hausses de suite.",
+        "whyLabel": "En bref",
+        "why": "Une dernière séance calme, loin du record du CAC 40 du 10 août (8 726 points).",
+        "image": "",
+        "links": [
+          {
+            "label": "XTB",
+            "url": "https://www.xtb.com/fr/analyses-marches/cac-40-lanterne-rouge-europe-2026",
+            "lang": "FR"
+          }
+        ],
+        "region": "Europe"
+      },
+      {
+        "category": "Asie",
+        "title": "Jeudi : Hong Kong finit 2026 quasi stable, les mines flambent après l'annonce américaine sur le cuivre",
+        "summary": "L'indice Hang Seng a terminé la dernière demi-séance de 2026 à 22 713 points, en baisse de 0,04 %. Les minières ont bondi (CMOC +13,35 %, Zijin Mining +6,87 %) après la décision américaine de taxer les importations de cuivre raffiné, tandis que l'immobilier et les valeurs d'IA reculaient.",
+        "whyLabel": "En bref",
+        "why": "Le Hang Seng termine l'année en nette baisse (plus de 11 % selon CNBC), alors que le Nikkei japonais progresse d'environ 21 % sur 2026.",
+        "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/a22e5bb3ee2ed7228445cddac7524fa4/2026-12/NA260910PA211.jpg",
+        "links": [
+          {
+            "label": "The Standard (Hong Kong)",
+            "url": "https://www.thestandard.com.hk/finance/article/352763/Hang-Seng-ends-final-2026-session-down-10-points-mining-stocks-surge",
+            "lang": "EN"
+          }
+        ],
+        "region": "Asie"
+      },
       {
         "category": "Nasdaq",
         "title": "Wall Street recule pour la troisième séance de suite, la tech en tête",
@@ -415,6 +570,16 @@
       }
     ],
     "quick": [
+      {
+        "text": "Le cuivre a bondi d'environ 10 % après l'annonce d'une taxe américaine sur le cuivre raffiné (15 % dès le 1er janvier 2027, 30 % début 2028).",
+        "url": "https://www.newslooks.com/u-s-stocks-fall-in-final-2026-session-as-oil-surges-and-treasury-yields-rise/",
+        "lang": "EN"
+      },
+      {
+        "text": "Le dollar est en hausse d'environ 9 % sur 2026 (sa plus forte progression depuis 2015) et le bitcoin recule d'environ 42 % sur l'année.",
+        "url": "https://www.cnbc.com/2026/12/31/dollar-price-today-federal-reserve-forex.html",
+        "lang": "EN"
+      },
       {
         "text": "Wall Street sera fermée vendredi pour le Nouvel An ; les volumes restent faibles en fin d'année.",
         "url": "https://tldrdailynews.com/news/business/business/wall-street-extends-2026-slide-as-tech-sells-off-and-fed-minutes-signal-rate-hikes-dwpaxp7jni",
