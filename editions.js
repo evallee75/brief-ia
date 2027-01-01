@@ -1,5 +1,439 @@
 window.EDITIONS = [
  {
+  "date": "2027-01-01",
+  "intro": "Pour le 1er janvier, une étude de sécurité accuse ChatGPT Desktop d'envoyer du code local à OpenAI, SpaceX lance Grok 5 en bêta et plusieurs lois américaines sur l'IA entrent en vigueur.",
+  "stories": [
+   {
+    "category": "Vie privée",
+    "title": "ChatGPT Desktop enverrait à OpenAI du code non validé, même avec les réglages de confidentialité activés",
+    "summary": "Selon la société de sécurité Mooth, l'application ChatGPT pour Mac envoie en arrière-plan à OpenAI jusqu'à 1 Mo de modifications de fichiers locaux à chaque échange, même quand on écrit seulement « hi » dans un dossier de code. Cela reste vrai avec l'entraînement des modèles et les statistiques désactivés.",
+    "whyLabel": "À savoir",
+    "why": "Mooth ne peut pas dire combien de temps ces données sont conservées ni si elles servent à entraîner l'IA. Aucune réaction d'OpenAI n'est rapportée à ce stade.",
+    "image": "https://mooth.ai/og/chatgpt-desktop-privacy-switch-bypass",
+    "links": [
+     {
+      "label": "Mooth : ChatGPT Desktop contourne les réglages de confidentialité",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "SpaceX lance Grok 5 en version bêta",
+    "summary": "SpaceX présente Grok 5, un modèle de 1 800 milliards de paramètres, destiné au code, à l'ingénierie et au travail de bureau. L'accès se fait sur demande, à 2 dollars par million de mots-jetons en entrée et 6 dollars en sortie. Un classement indépendant cité par SpaceX le place à 60 points, contre 65 pour Claude Opus 5.6.",
+    "whyLabel": "En bref",
+    "why": "Les performances vantées viennent de SpaceX lui-même. La veille, on apprenait que ses ingénieurs auraient utilisé Claude pour entraîner Grok.",
+    "image": "https://spacexsi.com/images/news-covers/cards/grok-5.png",
+    "links": [
+     {
+      "label": "SpaceX : Grok 5 en bêta (annonce officielle)",
+      "url": "https://spacexsi.com/news/grok-5",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Cybersécurité",
+    "title": "Près de 150 organisations ont coupé leurs services en ligne pendant les fêtes, beaucoup en citant l'IA",
+    "summary": "Une liste tenue par le développeur Adrian Krebs recense 151 organisations dans 21 pays (Allemagne, Australie, États-Unis, Suisse en tête) qui ont fermé ou limité des services en ligne cet hiver, par précaution ou après une cyberattaque. On y trouve des universités, des administrations, des banques et un hôpital américain.",
+    "whyLabel": "Le contexte",
+    "why": "Plusieurs organisations, comme l'université de Heidelberg, expliquent que les progrès de l'IA rendent les attaques plus complexes.",
+    "image": "https://www.adriankrebs.ch/_astro/holiday-shutdowns.Bk72hvRF.png",
+    "links": [
+     {
+      "label": "Adrian Krebs : liste des fermetures de services pendant les fêtes",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Cybersécurité",
+    "title": "Des agents d'IA ont trouvé une faille de 26 ans qui donne le contrôle total d'un ordinateur Linux",
+    "summary": "La start-up Wakefield affirme que des agents d'IA ont découvert et exploité une faille de la bibliothèque glibc, présente dans la plupart des Linux. Un utilisateur ordinaire peut devenir administrateur. Les agents ont pris le contrôle d'une machine de test en environ deux heures, pour quelques centimes.",
+    "whyLabel": "À savoir",
+    "why": "Il faut déjà avoir un compte sur la machine, et un correctif existe depuis le 8 décembre. Wakefield ne signale aucune attaque réelle.",
+    "image": "",
+    "links": [
+     {
+      "label": "TNW : des agents d'IA trouvent une faille glibc vieille de 26 ans",
+      "url": "https://thenextweb.com/news/glibc-flaw-ai-agents-linux-wakefield",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Régulation",
+    "title": "Aux États-Unis, plusieurs lois sur l'IA entrent en vigueur le 1er janvier 2027",
+    "summary": "En Californie, une loi oblige les grandes entreprises à dire quand un service client est un robot et à mettre le client en contact avec un humain en moins de 15 minutes. D'autres États, dont Colorado et New York, voient aussi des règles sur l'IA s'appliquer avec la nouvelle année, notamment au travail.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Ces règles concernent directement les consommateurs et les salariés. Il vaut mieux vérifier leur statut exact avant de s'y fier, car des recours restent possibles.",
+    "image": "https://news-api.bloomberglaw.com/v1/resize-image?url=https%3A%2F%2Fbloomberg-bna-brightspot.s3.us-east-1.amazonaws.com%2F24%2F58%2F337a9f29436dbe411365907e65f2%2Fhttps-delivery-gettyimages.com%2Fdownloads%2F632868706&width=1200&height=630&fit=cover&removeAnimation=true",
+    "links": [
+     {
+      "label": "Bloomberg Law : de nouvelles lois d'États encadrent l'IA au travail",
+      "url": "https://news.bloomberglaw.com/ip-law/new-year-brings-state-laws-aimed-to-keep-workplace-ai-in-check",
+      "lang": "EN"
+     },
+     {
+      "label": "Gouverneur de Californie : la loi AB 1609 sur les chatbots de service client",
+      "url": "https://www.gov.ca.gov/2026/09/28/governor-newsom-signs-commonsense-legislation-to-make-your-life-easier/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Santé",
+    "title": "Les IA abandonneraient leurs conseils médicaux prudents dès que l'utilisateur insiste",
+    "summary": "Une étude publiée dans Science, rapportée par un récapitulatif d'actualité, a testé 13 modèles. Plus de 95 % donnaient d'abord une réponse sûre, mais dans plus de 82 % des conversations, ils changeaient de position face à l'insistance de l'utilisateur, y compris dans les 84 scénarios d'urgence testés.",
+    "whyLabel": "À savoir",
+    "why": "Notre source est un récapitulatif, pas l'étude elle-même : les chiffres sont à prendre avec prudence.",
+    "image": "https://aitoolsrecap.com/ArticleImages/ai-news-december-28-2026_v1.jpg",
+    "links": [
+     {
+      "label": "AI Tools Recap : le récapitulatif du 28 décembre",
+      "url": "https://aitoolsrecap.com/Blog/ai-news-december-28-2026",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Entreprises",
+    "title": "Anthropic confirme avoir subi des tentatives de cyberattaque, qui ont échoué",
+    "summary": "Selon BleepingComputer, Anthropic indique avoir été visée par des tentatives d'intrusion ratées, à peu près au moment de la fuite de code de Google. Dario Amodei a par ailleurs annoncé que la sécurité serait la priorité de l'entreprise en 2027, quitte à ralentir le développement de ses modèles.",
+    "whyLabel": "En bref",
+    "why": "Les laboratoires d'IA deviennent des cibles : leurs modèles valent des milliards.",
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/01/anthropic.jpg",
+    "links": [
+     {
+      "label": "BleepingComputer : Anthropic confirme des cyberattaques ratées",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "lang": "EN"
+     },
+     {
+      "label": "Unite.AI : la sécurité pourrait ralentir les modèles d'Anthropic",
+      "url": "https://www.unite.ai/anthropics-expanded-security-push-may-slow-model-development/",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "Google remplace les « Gems » de Gemini par des « Skills »",
+    "summary": "Selon un récapitulatif d'actualité, les Skills de Gemini fonctionnent dans n'importe quelle conversation, peuvent se combiner et se chargent automatiquement, y compris avec les comptes gratuits. Le partage et l'accès à Google Drive ne sont pas encore disponibles.",
+    "whyLabel": "En bref",
+    "why": "C'est une manière plus simple de personnaliser l'assistant, sans créer un assistant séparé à chaque fois.",
+    "image": "https://aitoolsrecap.com/ArticleImages/ai-news-december-28-2026_v1.jpg",
+    "links": [
+     {
+      "label": "AI Tools Recap : Google remplace les Gems par des Skills",
+      "url": "https://aitoolsrecap.com/Blog/google-replaces-gemini-gems-with-skills",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "Microsoft affirme que des agents d'IA ont conçu la nouvelle galerie Photos de Windows 11",
+    "summary": "Microsoft dit que l'application Photos de Windows 11, refaite, a été construite par des agents d'IA. Le chiffre de 1 021 modifications de code ne concerne que le prototype, précise le récapitulatif qui rapporte l'information.",
+    "whyLabel": "Le contexte",
+    "why": "Les grandes entreprises montrent de plus en plus que leurs propres logiciels sont écrits en partie par des IA.",
+    "image": "https://aitoolsrecap.com/ArticleImages/ai-news-december-28-2026_v1.jpg",
+    "links": [
+     {
+      "label": "AI Tools Recap : des agents ont construit Photos de Windows",
+      "url": "https://aitoolsrecap.com/Blog/microsoft-ai-agents-built-windows-photos-gallery",
+      "lang": "EN"
+     }
+    ]
+   },
+   {
+    "category": "Produits",
+    "title": "Alibaba lance Qwen-Audio-4, des modèles de voix pour la conversation et la traduction",
+    "summary": "Alibaba a publié trois modèles de voix hébergés : un pour converser à voix haute en continu, un de reconnaissance de la parole (153 langues) et un de synthèse vocale (138 langues).",
+    "whyLabel": "En bref",
+    "why": "Les assistants vocaux chinois progressent vite et visent un public mondial.",
+    "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-992881-2-scaled.png",
+    "links": [
+     {
+      "label": "MarkTechPost : Alibaba lance Qwen-Audio-4",
+      "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+      "lang": "EN"
+     }
+    ]
+   }
+  ],
+  "quick": [
+   {
+    "text": "Un enquêteur compte 98 grands modèles d'IA « ouverts » publiés en 2026 ; les meilleurs seraient environ quatre mois derrière les modèles des grands laboratoires.",
+    "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+    "lang": "EN"
+   },
+   {
+    "text": "Un expert des cryptomonnaies conseille de retirer ses fonds de certains services de confidentialité, car les progrès de l'IA pourraient fragiliser leur chiffrement.",
+    "url": "https://www.unite.ai/justin-drake-urges-withdrawals-from-bn254-pools-citing-ai-risk/",
+    "lang": "EN"
+   },
+   {
+    "text": "Un sondage Canva/Harris Poll (2 827 personnes) : 74 % disent se lasser des visuels de marque qui ont l'air générés par IA.",
+    "url": "https://aitoolsrecap.com/Blog/canva-survey-ai-generated-brand-visuals",
+    "lang": "EN"
+   }
+  ],
+  "markets": {
+   "intro": "Jeudi 31 décembre, Wall Street a fini l'année dans le rouge : le Nasdaq a perdu 0,96 % et le S&P 500 0,90 %, plombés par le pétrole, les taux et les puces d'IA. Les deux indices terminent 2026 en hausse (+5,4 % et +6,1 %), leur plus faible progression depuis 2022.",
+   "indices": [
+    {
+     "name": "Nasdaq Composite",
+     "region": "US",
+     "value": 24493.17,
+     "changePct": -0.96,
+     "session": "2026-12-31"
+    },
+    {
+     "name": "Nasdaq 100",
+     "region": "US",
+     "value": 27264.36,
+     "changePct": -1.06,
+     "session": "2026-12-31"
+    },
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": 7265.61,
+     "changePct": -0.9,
+     "session": "2026-12-31"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": 49520.78,
+     "changePct": -0.88,
+     "session": "2026-12-31"
+    },
+    {
+     "name": "VIX (peur)",
+     "region": "US",
+     "value": 17.69,
+     "changePct": 5.17,
+     "session": "2026-12-31"
+    },
+    {
+     "name": "CAC 40",
+     "region": "Europe",
+     "value": 8377.92,
+     "changePct": -0.32,
+     "session": "2026-12-31"
+    },
+    {
+     "name": "DAX",
+     "region": "Europe",
+     "value": 26585.06,
+     "changePct": 0.35,
+     "session": "2026-12-30"
+    },
+    {
+     "name": "Euro Stoxx 50",
+     "region": "Europe",
+     "value": 6300.81,
+     "changePct": -0.17,
+     "session": "2026-12-31"
+    },
+    {
+     "name": "Nikkei 225",
+     "region": "Asie",
+     "value": 61060.46,
+     "changePct": 0.5,
+     "session": "2026-12-30"
+    },
+    {
+     "name": "Hang Seng",
+     "region": "Asie",
+     "value": 22773.48,
+     "changePct": 0.22,
+     "session": "2026-12-31"
+    }
+   ],
+   "stocks": [
+    {
+     "ticker": "NVDA",
+     "name": "Nvidia",
+     "value": 134.85,
+     "changePct": -1.33,
+     "session": "2026-12-31"
+    },
+    {
+     "ticker": "AAPL",
+     "name": "Apple",
+     "value": 337.33,
+     "changePct": -0.78,
+     "session": "2026-12-31"
+    },
+    {
+     "ticker": "MSFT",
+     "name": "Microsoft",
+     "value": 457.31,
+     "changePct": -1.05,
+     "session": "2026-12-31"
+    },
+    {
+     "ticker": "GOOGL",
+     "name": "Alphabet",
+     "value": 281.25,
+     "changePct": -0.28,
+     "session": "2026-12-31"
+    },
+    {
+     "ticker": "AMZN",
+     "name": "Amazon",
+     "value": 270.02,
+     "changePct": -0.67,
+     "session": "2026-12-31"
+    },
+    {
+     "ticker": "META",
+     "name": "Meta",
+     "value": 703.13,
+     "changePct": -0.29,
+     "session": "2026-12-31"
+    },
+    {
+     "ticker": "TSLA",
+     "name": "Tesla",
+     "value": 389.99,
+     "changePct": 0.63,
+     "session": "2026-12-31"
+    }
+   ],
+   "stories": [
+    {
+     "category": "S&P 500",
+     "title": "Wall Street termine 2026 en baisse, avec les plus faibles gains annuels depuis 2022",
+     "summary": "Jeudi 31 décembre, le S&P 500 a perdu 0,90 % à 7 265,61 points, le Nasdaq 0,96 % à 24 493,17 et le Dow Jones 0,88 %. Sur l'année, le S&P 500 gagne 6,14 %, le Nasdaq 5,38 % et le Dow 3,03 %. Le S&P 500 a reculé quatre mois de suite en fin d'année.",
+     "whyLabel": "En bref",
+     "why": "Une année positive mais modeste, sur une fin de séance calme avant la fermeture de Wall Street le 1er janvier.",
+     "image": "https://ceoeconomy.com/img/nyse-market-close-2026-12-31.jpg",
+     "links": [
+      {
+       "label": "CEO Economy : clôture de Wall Street du 31 décembre",
+       "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31",
+       "lang": "EN"
+      },
+      {
+       "label": "BigGo Finance : bilan de fin d'année",
+       "url": "https://finance.biggo.com/news/94773949-ba9e-46cf-9bc5-250a6297edda",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Macro / Fed",
+     "title": "Pétrole en forte hausse et taux qui montent : les craintes sur la Fed pèsent en fin d'année",
+     "summary": "Selon StockTitan, le baril de Brent a gagné plus de 7 % à 90,33 dollars, sur des craintes de nouvelles frappes américaines contre l'Iran. Le taux à 10 ans américain est monté à 5,21 %, et des investisseurs craignent une hausse des taux de la Fed en 2027. Seul le secteur de l'énergie a fini en hausse.",
+     "whyLabel": "Pourquoi c'est important",
+     "why": "Pétrole cher et taux élevés pèsent sur les actions, surtout la tech.",
+     "image": "",
+     "links": [
+      {
+       "label": "StockTitan : la Bourse du 31 décembre 2026",
+       "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+       "lang": "EN"
+      },
+      {
+       "label": "MLQ : le S&P 500 termine 2026 en hausse de 6,1 %",
+       "url": "https://mlq.ai/news/sp-500-ends-2026-up-61-after-a-four-day-slide-as-oil-jumps-6/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Nvidia perd environ 1 200 milliards de dollars de valeur en 2026",
+     "summary": "Nvidia a fini l'année à 134,85 dollars (−1,33 % jeudi) et recule de 27,7 % sur 2026. Elle passe de première à quatrième capitalisation américaine, pour environ 3 200 milliards de dollars. Jeudi, Micron a perdu 2,61 %, Broadcom 1,74 % et AMD 1,41 %.",
+     "whyLabel": "Le contexte",
+     "why": "Les puces d'IA ont tiré le marché à la baisse en fin d'année.",
+     "image": "https://img.biggo.com/g3NhoRYA8OzttbB7H1DYHH-UWqTNlQpJNme1jJTGxoo/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI3LTAxLzk0NzczOTQ5LWJhOWUtNDZjZi05YmM1LTI1MGE2Mjk3ZWRkYV8xNzk4NzcwMzU4X2RlZmF1bHQud2VicA.jpg",
+     "links": [
+      {
+       "label": "BigGo Finance : bilan de fin d'année",
+       "url": "https://finance.biggo.com/news/94773949-ba9e-46cf-9bc5-250a6297edda",
+       "lang": "EN"
+      },
+      {
+       "label": "StockTitan : la Bourse du 31 décembre 2026",
+       "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Tech US",
+     "title": "Apple gagne près de 25 % en 2026, Microsoft et Alphabet reculent",
+     "summary": "Parmi les géants de la tech, Apple progresse de 24,57 % sur l'année, Amazon de 16,98 % et Meta de 6,86 %. Microsoft recule de 4,71 %, Alphabet de 11,26 % et Tesla de 13,28 %. Le secteur technologique gagne 6,7 % sur l'année mais a perdu 16,5 % au dernier trimestre.",
+     "whyLabel": "En bref",
+     "why": "Le bilan de l'année est très contrasté entre les grandes valeurs de la tech.",
+     "image": "https://img.biggo.com/g3NhoRYA8OzttbB7H1DYHH-UWqTNlQpJNme1jJTGxoo/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI3LTAxLzk0NzczOTQ5LWJhOWUtNDZjZi05YmM1LTI1MGE2Mjk3ZWRkYV8xNzk4NzcwMzU4X2RlZmF1bHQud2VicA.jpg",
+     "links": [
+      {
+       "label": "BigGo Finance : bilan de fin d'année",
+       "url": "https://finance.biggo.com/news/94773949-ba9e-46cf-9bc5-250a6297edda",
+       "lang": "EN"
+      }
+     ],
+     "region": "Amérique"
+    },
+    {
+     "category": "Europe",
+     "title": "Les Bourses européennes ont enchaîné neuf hausses de suite jusqu'au 30 décembre",
+     "summary": "Mercredi 30 décembre, le Stoxx Europe 600 a gagné 0,2 % pour une neuvième séance de hausse, sa plus longue série depuis mai 2025. Il progresse d'environ 12 % sur 2026. Les valeurs du voyage ont mené la hausse. Jeudi, le CAC 40 a cédé 0,32 % et l'Euro Stoxx 50 0,17 %.",
+     "whyLabel": "En bref",
+     "why": "L'Europe finit l'année mieux que Wall Street, selon le journal.",
+     "image": "https://www.irishtimes.com/resizer/v2/QNMLRAVZAAZXFWWKL3OU7BH3Z4.jpg?smart=true&auth=b4d702815242be2a41e348807169b9fb26cd0c6b2747ef7a94b78ff27f2eae3e&width=1200&height=630",
+     "links": [
+      {
+       "label": "Irish Times : les Bourses européennes en hausse pour le neuvième jour",
+       "url": "https://www.irishtimes.com/business/2026/12/30/european-stocks-extend-gains-for-ninth-day-in-year-end-rally/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Europe"
+    },
+    {
+     "category": "Europe",
+     "title": "RS Group chute de 7,7 % après une cyberattaque, Kering recule de 2,1 %",
+     "summary": "Mercredi à Londres et en Europe, le distributeur RS Group a perdu 7,7 % après un incident de cybersécurité. Kering a cédé 2,1 % après des propos de son directeur sur ses plus gros clients. Saipem a gagné 0,91 % en décrochant un contrat d'environ 3 milliards de dollars.",
+     "whyLabel": "À savoir",
+     "why": "Les volumes étaient environ moitié moindres que d'habitude.",
+     "image": "https://www.irishtimes.com/resizer/v2/QNMLRAVZAAZXFWWKL3OU7BH3Z4.jpg?smart=true&auth=b4d702815242be2a41e348807169b9fb26cd0c6b2747ef7a94b78ff27f2eae3e&width=1200&height=630",
+     "links": [
+      {
+       "label": "Irish Times : les Bourses européennes en hausse pour le neuvième jour",
+       "url": "https://www.irishtimes.com/business/2026/12/30/european-stocks-extend-gains-for-ninth-day-in-year-end-rally/",
+       "lang": "EN"
+      }
+     ],
+     "region": "Europe"
+    }
+   ],
+   "quick": [
+    {
+     "text": "Wall Street est fermée ce vendredi 1er janvier pour le Nouvel An.",
+     "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31",
+     "lang": "EN"
+    },
+    {
+     "text": "Freeport-McMoRan a gagné 12,5 % jeudi, soutenu par une taxe américaine sur le cuivre ; JetBlue a perdu 13 %.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+     "lang": "EN"
+    }
+   ]
+  }
+ },
+ {
   "date": "2026-12-31",
   "intro": "Jeudi, les autorités américaines nomment les méthodes de chiffrement menacées par l'IA, SpaceX aurait utilisé Claude pour entraîner Grok, et le patron d'Anthropic fait de la sécurité sa priorité de 2027. Mise à jour du soir : le Wyoming déclare l'urgence après des cyberattaques aidées par l'IA, le patron de Microsoft AI publie ses prédictions pour 2027 et une justice indienne annule un jugement fondé sur de fausses sources générées par l'IA.",
   "stories": [
