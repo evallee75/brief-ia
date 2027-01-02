@@ -1,0 +1,414 @@
+{
+ "date": "2027-01-02",
+ "intro": "Samedi 2 janvier : la loi RAISE de New York oblige les géants de l'IA à signaler leurs incidents sous 72 heures, des banques européennes sont frappées par des cyberattaques assistées par l'IA, et les start-up américaines ont levé un record de 618 milliards de dollars en 2026.",
+ "stories": [
+  {
+   "category": "Régulation",
+   "title": "La loi new-yorkaise RAISE Act entre en vigueur : les géants de l'IA doivent signaler tout incident grave sous 72 heures",
+   "summary": "Depuis le 1er janvier 2027, les développeurs d'IA les plus puissants doivent prévenir l'État de New York de tout « incident de sécurité critique » dans les 72 heures, et dans les 24 heures aux services de secours si un danger physique est imminent. Six entreprises se sont enregistrées : Anthropic, Google, Meta, Microsoft, OpenAI et SpaceX Super Intelligence (ex-xAI).",
+   "whyLabel": "Pourquoi c'est important",
+   "why": "Le délai est bien plus court qu'en Californie (15 jours). Une loi de l'Illinois entre aussi en vigueur, avec des audits indépendants d'ici 2028.",
+   "image": "",
+   "links": [
+    {
+     "label": "CNBC : la loi RAISE de New York entre en vigueur",
+     "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Cybersécurité",
+   "title": "Des banques européennes limitent leurs services en ligne après des cyberattaques aidées par l'IA",
+   "summary": "En deux semaines, des dizaines de banques européennes ont restreint leurs services en ligne, les Pays-Bas étant les plus touchés. En Italie, une attaque contre CSE, qui gère l'informatique de 223 banques, a privé environ cinq millions de clients de banque en ligne pendant la semaine de Noël.",
+   "whyLabel": "Le contexte",
+   "why": "Les autorités italiennes observent que l'exploitation de failles représente 60,6 % des attaques, contre 7,1 % auparavant. Le recours à des prestataires communs est une cause récurrente.",
+   "image": "https://securityaffairs.com/wp-content/uploads/2027/01/image.png",
+   "links": [
+    {
+     "label": "Security Affairs : cyberattaques contre des banques européennes",
+     "url": "https://securityaffairs.com/206979/cyber-crime/cyberattacks-disrupt-services-of-european-banks.html",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Géopolitique",
+   "title": "Trump signe une loi qui bloque pour des décennies les voitures connectées chinoises aux États-Unis",
+   "summary": "Le Connected Vehicle Security Act interdit en grande partie la vente de véhicules venant de Chine et d'autres pays jugés adversaires jusqu'aux années 2040. Il vise aussi les logiciels et composants : une voiture fabriquée ailleurs peut être exclue si sa technologie vient d'un de ces pays.",
+   "whyLabel": "En bref",
+   "why": "Le texte reprend et élargit des mesures de l'ère Biden. La Chine dit « fermement rejeter » cette loi, votée à large majorité par le Congrès.",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b367e82-1798733442.jpg?resize=1920%2C1440",
+   "links": [
+    {
+     "label": "Al Jazeera : Trump signe la loi sur les véhicules connectés",
+     "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Business",
+   "title": "Les start-up américaines ont levé un record de 618,5 milliards de dollars en 2026, dont 80 % pour l'IA",
+   "summary": "Selon les premières estimations de PitchBook, ce total est presque le double de celui de 2025. L'essentiel de l'argent est arrivé tôt dans l'année, avec d'énormes tours de table d'OpenAI, d'Anthropic et de quelques autres ; le financement a ralenti au quatrième trimestre.",
+   "whyLabel": "À savoir",
+   "why": "Peu d'acteurs captent l'essentiel des fonds. L'entrée en Bourse d'Anthropic en novembre pèse 89 % de la valeur des sorties mondiales du trimestre.",
+   "image": "",
+   "links": [
+    {
+     "label": "The Next Web : record de financement des start-up en 2026",
+     "url": "https://thenextweb.com/news/us-startups-record-618-5-billion-2026-ai-80-percent-pitchbook",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Espace",
+   "title": "Les États-Unis autorisent Starcloud à déployer 88 000 satellites pour des centres de données en orbite",
+   "summary": "La FCC a approuvé le projet de constellation de Starcloud, répartie sur cinq couches entre 600 et 850 km d'altitude. Le premier satellite doit être lancé d'ici fin 2033, et 10 % de la constellation d'ici 2035.",
+   "whyLabel": "Le contexte",
+   "why": "C'est la deuxième autorisation du genre après celle de SpaceX en novembre. Des organisations comme Dark Sky International s'inquiètent de l'échelle du projet.",
+   "image": "https://www.satellitetoday.com/wp-content/uploads/2026/12/Starcloud-1-Separation-800x420.png",
+   "links": [
+    {
+     "label": "Via Satellite : la FCC approuve la constellation de Starcloud",
+     "url": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Justice",
+   "title": "En Inde, la Haute Cour du Telangana interdit aux fonctionnaires de confier à l'IA des décisions sur les terres",
+   "summary": "En examinant huit recours, la cour a annulé près de 30 décisions foncières qui semblaient rédigées par une IA sans réel examen. L'IA reste permise pour corriger un texte, résumer ou faire des recherches préliminaires, mais plus pour décider des droits, des fautes ou des sanctions.",
+   "whyLabel": "Pourquoi c'est important",
+   "why": "Le service concerné doit former ses agents et imposer une liste de vérification. Le collecteur du district assure pourtant ne pas avoir utilisé d'IA.",
+   "image": "https://cdn.siasat.com/wp-content/uploads/2026/12/Telangana-High-Court-1.jpg",
+   "links": [
+    {
+     "label": "Siasat : la Haute Cour du Telangana encadre l'usage de l'IA",
+     "url": "https://www.siasat.com/telangana-high-court-bars-ai-use-in-deciding-land-rights-penalties-3612047/",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Cybersécurité",
+   "title": "Zapier reconnaît une fuite de données touchant des dossiers clients et des configurations d'automatisations",
+   "summary": "Une personne non autorisée a utilisé le compte d'un employé pour interroger l'outil d'analyse de Zapier entre le 30 mars et le 27 juillet 2026. Noms, e-mails, mots de passe chiffrés et une partie du contenu de tickets d'assistance ont été consultés.",
+   "whyLabel": "À savoir",
+   "why": "Les identifiants saisis directement dans les étapes d'un « Zap » sont à considérer comme exposés. Zapier n'a pas précisé le nombre de personnes touchées.",
+   "image": "",
+   "links": [
+    {
+     "label": "The Hacker News : fuite chez Zapier",
+     "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Politique",
+   "title": "Un élu américain réclame une pause dans le développement des IA les plus avancées",
+   "summary": "Le démocrate Ro Khanna demande à Mark Zuckerberg de s'excuser pour les propos d'Alexandr Wang, son responsable IA, et de l'écarter des travaux d'IA de Meta. Il exhorte aussi le Congrès et Donald Trump à suspendre les nouveaux modèles d'IA de pointe.",
+   "whyLabel": "Le contexte",
+   "why": "Le New York Times avait rapporté des propos de M. Wang sur le remplacement des emplois par l'IA ; il s'est excusé en parlant de propos sortis de leur contexte.",
+   "image": "https://s.yimg.com/lo/mysterio/api/4ece6657624562f3f7f2a9aae8cfdde2ba7e244e7a5b078ea84397b0d8291ade/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F3d0c7374c0bfc159049307eb89b453ec.jpg",
+   "links": [
+    {
+     "label": "Yahoo News : Ro Khanna appelle à contrôler l'IA",
+     "url": "https://www.yahoo.com/news/politics/articles/control-congressman-ro-khanna-calls-063718153.html",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Business",
+   "title": "Nvidia investirait environ 6,75 milliards de dollars chez Samsung Electro-Mechanics pour ses puces d'IA",
+   "summary": "Selon le Korea Economic Daily, Nvidia prévoit d'injecter environ 9 000 milliards de wons pour accroître la production de substrats, des supports indispensables aux puces d'IA. Un accord pourrait être signé dès janvier 2027.",
+   "whyLabel": "À savoir",
+   "why": "Ni Nvidia ni Samsung n'ont confirmé ce montant. Seul le rôle de fournisseur de substrats, annoncé en octobre, est confirmé.",
+   "image": "https://coingape.com/wp-content/uploads/2026/12/Nvidia-Plans-6.75B-Investment-in-South-Korean-Chip-Substrate-Plants-in-January-.png",
+   "links": [
+    {
+     "label": "CoinGape : Nvidia et Samsung Electro-Mechanics",
+     "url": "https://coingape.com/nvidia-plans-6-75b-investment-in-south-korean-chip-substrate-plants/",
+     "lang": "EN"
+    }
+   ]
+  },
+  {
+   "category": "Transports",
+   "title": "Les autorités américaines de l'aviation prendraient jusqu'à 10 % d'une start-up d'IA du contrôle aérien",
+   "summary": "Selon le Wall Street Journal, la FAA a finalisé un accord lui permettant d'acquérir jusqu'à 10 % d'Air Space Intelligence, dont l'outil aide à gérer le trafic aérien. L'annonce officielle était attendue le 31 décembre.",
+   "whyLabel": "En bref",
+   "why": "L'information vient d'une source de presse ; elle n'a pas été confirmée par un texte officiel lu ici.",
+   "image": "https://s.yimg.com/lo/mysterio/api/57168e249ecd04325880c56f09ca6d02727fd92c42d9aa3c83d851f3d0875f30/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F8b8c959ebe4e677ce31ac8b7e79693a2.jpg_up.jpg",
+   "links": [
+    {
+     "label": "Yahoo Finance : la FAA et Air Space Intelligence",
+     "url": "https://finance.yahoo.com/news/faa-finalizes-deal-potential-10-191733116.html",
+     "lang": "EN"
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "text": "Tesla a publié des démonstrations de son robot Optimus Gen 3 (football, canapés, tri de courses), qu'elle dit réalisées sans téléopération.",
+   "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/",
+   "lang": "EN"
+  },
+  {
+   "text": "Le bilan 2026 de Simon Willison décrit l'année comme celle des IA qui utilisent des outils « en boucle ».",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "lang": "EN"
+  }
+ ],
+ "markets": {
+  "intro": "Les marchés sont fermés ce week-end. Vendredi 1er janvier, Wall Street était fermée ; la dernière séance, jeudi 31 décembre, s'est achevée en baisse (Nasdaq -0,96 %, S&P 500 -0,90 %) sur fond de pétrole en hausse et de taux plus élevés, avec une année 2026 positive mais modeste.",
+  "indices": [
+   {
+    "name": "Nasdaq Composite",
+    "region": "US",
+    "value": 24493.17,
+    "changePct": -0.96,
+    "session": "2026-12-31"
+   },
+   {
+    "name": "Nasdaq 100",
+    "region": "US",
+    "value": 27264.36,
+    "changePct": -1.06,
+    "session": "2026-12-31"
+   },
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": 7265.61,
+    "changePct": -0.9,
+    "session": "2026-12-31"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": 49520.78,
+    "changePct": -0.88,
+    "session": "2026-12-31"
+   },
+   {
+    "name": "VIX (peur)",
+    "region": "US",
+    "value": 17.69,
+    "changePct": 5.17,
+    "session": "2026-12-31"
+   },
+   {
+    "name": "CAC 40",
+    "region": "Europe",
+    "value": 8377.92,
+    "changePct": -0.32,
+    "session": "2026-12-31"
+   },
+   {
+    "name": "DAX",
+    "region": "Europe",
+    "value": 26585.06,
+    "changePct": 0.35,
+    "session": "2026-12-30"
+   },
+   {
+    "name": "Euro Stoxx 50",
+    "region": "Europe",
+    "value": 6300.81,
+    "changePct": -0.17,
+    "session": "2026-12-31"
+   },
+   {
+    "name": "Nikkei 225",
+    "region": "Asie",
+    "value": 61060.46,
+    "changePct": 0.5,
+    "session": "2026-12-30"
+   },
+   {
+    "name": "Hang Seng",
+    "region": "Asie",
+    "value": 22773.48,
+    "changePct": 0.22,
+    "session": "2026-12-31"
+   }
+  ],
+  "stocks": [
+   {
+    "ticker": "NVDA",
+    "name": "Nvidia",
+    "value": 134.85,
+    "changePct": -1.33,
+    "session": "2026-12-31"
+   },
+   {
+    "ticker": "AAPL",
+    "name": "Apple",
+    "value": 337.33,
+    "changePct": -0.78,
+    "session": "2026-12-31"
+   },
+   {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "value": 457.31,
+    "changePct": -1.05,
+    "session": "2026-12-31"
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "value": 281.25,
+    "changePct": -0.28,
+    "session": "2026-12-31"
+   },
+   {
+    "ticker": "AMZN",
+    "name": "Amazon",
+    "value": 270.02,
+    "changePct": -0.67,
+    "session": "2026-12-31"
+   },
+   {
+    "ticker": "META",
+    "name": "Meta",
+    "value": 703.13,
+    "changePct": -0.29,
+    "session": "2026-12-31"
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "value": 389.99,
+    "changePct": 0.63,
+    "session": "2026-12-31"
+   }
+  ],
+  "stories": [
+   {
+    "category": "Macro / Fed",
+    "title": "Les marchés parient sur de nouvelles hausses de taux de la Fed en 2027",
+    "summary": "Selon CNBC, la médiane des prévisions de la Fed en décembre voit deux hausses de 0,25 point en 2027, et l'outil FedWatch du CME donne plus de 85 % de chances d'une hausse dès janvier. Goldman Sachs table sur une hausse suivie d'une baisse, et juge la Fed « moins restrictive que le marché ne le pense ».",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Des taux plus hauts pèsent sur les valeurs technologiques : le taux à 10 ans américain a gagné plus de 14 points de base lors de la dernière séance de 2026.",
+    "image": "",
+    "links": [
+     {
+      "label": "CNBC : clôture de Wall Street du 31 décembre",
+      "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+      "lang": "EN"
+     }
+    ],
+    "region": "Amérique"
+   },
+   {
+    "category": "Macro / Fed",
+    "title": "Le pétrole bondit sur la crainte de nouvelles frappes américaines contre l'Iran",
+    "summary": "Le Brent a gagné 3,8 % à 90,33 dollars le baril et le WTI 5,9 % à 80,87 dollars, après des informations de presse sur d'éventuelles nouvelles frappes. Les deux terminent l'année en hausse de plus de 40 %.",
+    "whyLabel": "Le contexte",
+    "why": "Le détroit d'Ormuz est restreint depuis les frappes de février. Le pétrole cher alimente la crainte d'inflation, donc de taux élevés.",
+    "image": "https://s.yimg.com/lo/mysterio/api/e070b2c9f3839f975e3bcc6c1b5a18f64e7920b4d3532ed60888a1557bc2af64/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fafp.com%2F5db7541d52831877c65d1ec7884e1c52.jpg_up.jpg",
+    "links": [
+     {
+      "label": "Yahoo Finance : les Bourses terminent l'année, le pétrole bondit",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-022641780.html",
+      "lang": "EN"
+     }
+    ],
+    "region": "Amérique"
+   },
+   {
+    "category": "Tech US",
+    "title": "Anthropic, CoreWeave et Datadog reculent dans une tech sous pression",
+    "summary": "Pour la dernière séance de 2026, Anthropic a cédé plus de 6 %, CoreWeave 4 % et Datadog environ 4 % après des informations de The Information sur un piratage. Les valeurs de cybersécurité ont reculé, l'ETF BUG perdant 2 %.",
+    "whyLabel": "En bref",
+    "why": "Les investisseurs doutent de la durabilité du pari sur l'IA. L'indice Nasdaq Composite finit 2026 à +5,4 %.",
+    "image": "",
+    "links": [
+     {
+      "label": "CNBC : clôture de Wall Street du 31 décembre",
+      "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+      "lang": "EN"
+     }
+    ],
+    "region": "Amérique"
+   },
+   {
+    "category": "Europe",
+    "title": "Les Bourses européennes finissent 2026 sur de solides gains annuels, sauf Paris",
+    "summary": "Le FTSE 100 termine stable et gagne 10,3 % sur l'année ; le Stoxx 600 progresse d'environ 12 %. Paris s'en sort avec +2,8 %. Francfort était fermée.",
+    "whyLabel": "À savoir",
+    "why": "La fin d'année reste marquée par le pétrole, la remontée des taux et le dollar à son plus haut face à l'euro depuis début 2025.",
+    "image": "",
+    "links": [
+     {
+      "label": "Yahoo Finance : les Bourses terminent l'année, le pétrole bondit",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-022641780.html",
+      "lang": "EN"
+     },
+     {
+      "label": "CNBC : clôture de Wall Street du 31 décembre",
+      "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+      "lang": "EN"
+     }
+    ],
+    "region": "Europe"
+   },
+   {
+    "category": "Asie",
+    "title": "Le Hang Seng perd 11 % en 2026",
+    "summary": "Le 31 décembre, l'indice de Hong Kong a gagné 0,2 % à 22 773 points, mais finit l'année 11,15 % plus bas. L'indice Hang Seng Tech a pris 0,09 % à 3 528 et Shanghai 0,8 %.",
+    "whyLabel": "Le contexte",
+    "why": "RTHK cite les tensions sino-américaines et les inquiétudes géopolitiques. Le CSI 300 chinois perd près de 14 à 15 % sur l'année.",
+    "image": "https://newsstatic.rthk.hk/images/mfile_1883513_2_M_20261231124624.jpg",
+    "links": [
+     {
+      "label": "RTHK : le Hang Seng clôt l'année",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1883513-20261231.htm",
+      "lang": "EN"
+     },
+     {
+      "label": "CNBC : clôture de Wall Street du 31 décembre",
+      "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+      "lang": "EN"
+     }
+    ],
+    "region": "Asie"
+   },
+   {
+    "category": "Asie",
+    "title": "Tokyo et Séoul, portés par l'IA, gagnent plus de 20 % en 2026 mais ont faibli en fin d'année",
+    "summary": "Le Nikkei progresse de plus de 21 % et le Kospi de près de 23 % sur l'année. Tokyo et Séoul étaient fermées le 31 décembre.",
+    "whyLabel": "Pourquoi c'est important",
+    "why": "Selon RTHK, les investisseurs craignent les dépenses financées par la dette, des coûts de financement plus élevés et des contrôles à l'exportation de puces plus stricts.",
+    "image": "",
+    "links": [
+     {
+      "label": "RTHK : le Hang Seng clôt l'année",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1883513-20261231.htm",
+      "lang": "EN"
+     }
+    ],
+    "region": "Asie"
+   }
+  ],
+  "quick": [
+   {
+    "text": "Wall Street, fermée le 1er janvier, rouvre lundi 4 janvier après quatre séances de baisse d'affilée.",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-022641780.html",
+    "lang": "EN"
+   },
+   {
+    "text": "Le S&P 500 a terminé 2026 avec quatre mois de baisse d'affilée, une première depuis 1957 selon Share Talk.",
+    "url": "https://www.share-talk.com/wall-street-ends-2026-with-fourth-straight-loss/",
+    "lang": "EN"
+   }
+  ]
+ }
+}
